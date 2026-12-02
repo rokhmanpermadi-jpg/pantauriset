@@ -124,6 +124,1102 @@
   "relevance": 21
  },
  {
+  "id": "W7148998357",
+  "doi": "10.3389/fsufs.2026.1922528",
+  "title": "Digital agriculture and farmers’ access to agricultural credit: empirical evidence from China",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Mingdong Zhou",
+   "Rashid Latief",
+   "Wenqin Guo",
+   "Lei Zhang"
+  ],
+  "abstract": "Introduction Digital agriculture is a key enabler of rural financial inclusion, but empirical evidence linking it to farmers’ agricultural credit access remains limited. This study investigates whether and how digital agriculture affects the volume of agricultural credit obtained by farm households in China. Methods We use 2023 survey data of 585 farm households in Jiangsu Province. Baseline regressions are validated by alternative index-weighting schemes. Instrumental variable estimation provides suggestive causal evidence, conditional on the untestable exclusion restriction. We test two mechanisms and conduct heterogeneity analysis across bank types and digital agriculture practices. Results Digital agriculture is positively associated with farmers’ agricultural credit volume. The main channel is reduced credit transaction costs; we find no support for the resource-allocation-efficiency channel. The credit-enhancing effect is stronger for loans from large banks than small banks. Digitized agricultural sales and adoption of digital equipment (smart machinery, management software) exert the largest positive effects. Discussion Digital agriculture facilitates farm credit primarily by cutting transaction costs rather than improving resource allocation efficiency. Policies should prioritize agricultural sales digitalization and smart farming equipment, and foster tailored lending cooperation between large banks and farmers.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1922528",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1922528",
+   "https://www.preprints.org/frontend/manuscript/f6d7d5e8c76dc26c565cdbc527631192/download_pub",
+   "https://doi.org/10.20944/preprints202604.0176.v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "digital agriculture",
+   "access to credit",
+   "information and communication technologies",
+   "family farms",
+   "agricultural resource allocation",
+   "smallholder farmers",
+   "bank lending",
+   "agricultural product sales"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 46
+ },
+ {
+  "id": "W7241965788",
+  "doi": "10.1186/s12939-026-02946-4",
+  "title": "Quality of healthcare in rural communities and small urban localities in Ecuador",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "International Journal for Equity in Health",
+  "issn": "14759276",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Ayana Alvear-Granda",
+   "Erika Quishpe-Narváez",
+   "Hugo Pereira Olmos",
+   "Sabrina Allen",
+   "Kaylie Anstead",
+   "Mario J. Grijalva"
+  ],
+  "abstract": "Background Primary Health Care (PHC) plays a central role in both a country’s healthcare system and the social and economic development of a community. As the first point of contact between individuals, families, and the health system, PHC should be accessible and located as close as possible to where people live and work, ensuring continuous and appropriate care. Evaluating the quality of PHC is therefore essential to identify gaps in its core functions. This study aimed to assess the quality of primary health care for people living in rural communities and small localities in Pichincha and Loja provinces, based on the key pillars of Accessibility, Continuity, Coordination, and Integrality, between July and October 2023. Methods A descriptive cross-sectional study was conducted using the validated Spanish version of the Primary Care Assessment Tool (PCAT) modified by the authors. The survey was administered to individuals using public or private health centers and residing in Nayón, Pichincha Province and Calvas in Loja Province of Ecuador. Participants were selected through door-to-door visits and direct encounters in public spaces. The calculated target sample size was 300 individuals in each province. Data was digitized using OpenClinica. Analyses were performed using the Epi Info, R, R Studio, and R Commander software. Results A total of 590 surveys were collected (98% of the planned sample), mostly from individuals living rural communities (63%), women (64%), and individuals of mestizo ethnicity (88%). Those sampled were aged between 18 and 100 years with a mean age of 47. Regarding the four fundamental pillars of primary health care, respondents considered accessibility (59%) and continuity (64%) to be acceptable, while coordination (54%) and integrality (52.5%) were perceived as not acceptable. Bivariate analysis revealed higher acceptability of geographic accessibility in small urban localities and greater acceptance of longitudinal continuity in rural communities, whereas transversal continuity was not accepted in small localities. Exploratory multivariable logistic regression analyses showed that receiving care in the public sector was associated with lower odds of acceptable accessibility (aOR 0.22; 95% CI 0.11–0.41), continuity (aOR 0.15; 95% CI 0.07–0.29), coordination (aOR 0.33; 95% CI 0.19–0.55), and integrality (aOR 0.37; 95% CI 0.22–0.62). Higher education was associated with greater odds of acceptable accessibility (higher education vs. secondary education: aOR 1.72; 95% CI 1.07–2.80). Conclusions While accessibility and continuity were perceived as acceptable, coordination and integrality were identified as areas needing improvement, highlighting the importance of targeted interventions to enhance primary healthcare delivery.",
+  "oa_url": "https://doi.org/10.1186/s12939-026-02946-4",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12939-026-02946-4"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7241981925",
+  "doi": "10.1038/s41598-026-81564-0",
+  "title": "National diet quality indicators mask subnational dietary heterogeneity in the Eastern Gangetic Plains of South Asia",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Scientific Reports",
+  "issn": "20452322",
+  "publisher": "Nature Portfolio",
+  "authors": [
+   "Ravi Nandi",
+   "Arunava Ghosh",
+   "Mustafa Kamal",
+   "Tamara M. Jackson",
+   "Arifa Jannat",
+   "Pashupati Pokhrel"
+  ],
+  "abstract": "Nationally calibrated dietary monitoring tools are widely used for nutrition policies in South Asia, yet their correspondence with sub-national rural dietary patterns remains largely untested. This cross-sectional study assessed diet quality among 1757 smallholder farm households in the Eastern Gangetic Plains (EGP), spanning Cooch Behar (India), Koshi Province (Nepal), and Rangpur Division (Bangladesh), using the Diet Quality Questionnaire (DQQ). Validated indicators, Minimum Dietary Diversity for Women (MDD-W), Food Group Diversity Score (FGDS), NCD-Protect, NCD-Risk, Global Dietary Recommendations (GDR) score, and All-5 were calculated and benchmarked against nationally representative DQQ estimates. Koshi and Cooch Behar demonstrated higher dietary diversity and stronger protective food consumption than Rangpur, where women showed particularly severe inadequacies: only 41.2% met the MDD-W threshold (vs. 58.8% nationally) and 40.0% consumed no fruit or vegetable on the reference day. Conversely, subnational dietary adequacy in Cooch Behar (India) and Koshi (Nepal) substantially exceeded national averages (MDD-W: 71.6% vs. 40.6% in India; 79.5% vs. 63.9% in Nepal). Kruskal-Wallis tests confirmed significant cross-site differences across all indicators (p < 0.01), with nutritional disparities most severe in Rangpur (Bangladesh). These findings indicate that national diet quality estimates diverge from subnational dietary realities in opposite directions, with the largest discordance in micronutrient-related indicators and for women. Subnational dietary surveillance and gender-disaggregated monitoring are essential for effective nutrition policy in South Asia.",
+  "oa_url": "https://doi.org/10.1038/s41598-026-81564-0",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1038/s41598-026-81564-0"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 51
+ },
+ {
+  "id": "W7155557209",
+  "doi": "10.1016/j.agsy.2026.105097",
+  "title": "Narrowing yield gaps in Armenia and Georgia wheat-based systems for food security in times of war",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Agricultural Systems",
+  "issn": "0308521X",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Jorge Romero Soler",
+   "Patricio Grassini",
+   "Antonina Broyaka",
+   "Isabela Bulegon Pilecco",
+   "Nicolas Giordano",
+   "Kelsey Andersen Onofre",
+   "Marty  A. Draper",
+   "Vito Wagner",
+   "Goga Talakhadze",
+   "Demna Dzirkvadze",
+   "Aleksan Shanoyan",
+   "Shawn Thiele"
+  ],
+  "abstract": "",
+  "oa_url": "https://doi.org/10.2139/ssrn.6641586",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.2139/ssrn.6641586"
+  ],
+  "oa_status": "green",
+  "cited_by": 1,
+  "keywords": [
+   "wheat yield gap",
+   "food security",
+   "Russian invasion of Ukraine",
+   "wheat self-sufficiency",
+   "climate zones",
+   "smallholder farmers",
+   "management practices",
+   "row spacing"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 48
+ },
+ {
+  "id": "W7242005751",
+  "doi": "10.69968/ijisem.2026v5i4396-402",
+  "title": "Prospects for Sustainable Agricultural Production and Allied Sectors in Afghanistan",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "International Journal of Innovations in Science Engineering and Management.",
+  "issn": "25837117",
+  "publisher": "",
+  "authors": [
+   "Rohullah Popalzai",
+   "Ashok Chauhan"
+  ],
+  "abstract": "Agriculture remains central to Afghanistan’s rural livelihoods, employment and food security, yet its potential to support sustainable economic development is constrained by low productivity, climate vulnerability, weak infrastructure and underdeveloped agricultural value chains. This study critically examines the prospects for sustainable agricultural production and allied sectors in Afghanistan and identifies policy pathways for strengthening agricultural resilience and rural economic development. It adopts a qualitative descriptive and critical review approach, drawing on peer-reviewed studies, government statistical yearbooks, policy documents and reports from international organisations. The evidence indicates that agriculture’s increasing share of GDP during 2012–2021 did not correspond to substantial growth in its current-dollar value added. Cereal production also exhibited considerable fluctuations, with a particularly sharp decline in 2018, while the contraction in rainfed cultivated area highlights the sector’s exposure to rainfall variability. Horticulture offers opportunities for agricultural diversification, but expansion in fruit-crop area does not necessarily translate into higher farm incomes without improved storage, processing and market access. Livestock remains important to rural livelihoods, although available indicators suggest limited growth. The study argues that sustainable agricultural development requires an integrated policy approach combining efficient water management, climate-resilient technologies, stronger research and extension services, improved livestock and rangeland management, value-chain infrastructure and reliable agricultural statistics. Such an approach should prioritise productivity, resource conservation and resilience rather than production expansion alone.",
+  "oa_url": "https://ijisem.com/journal/index.php/ijisem/article/view/prospects-for-sustainable-agricultural-production-and-allied",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://ijisem.com/journal/index.php/ijisem/article/view/prospects-for-sustainable-agricultural-production-and-allied"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 46
+ },
+ {
+  "id": "W7241973920",
+  "doi": "10.3390/su182312268",
+  "title": "Livelihood Shocks, Dietary Diversity and Food Consumption Scores in Cameroon: Implications for Food Access Sustainability",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Sustainability",
+  "issn": "20711050",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Abayomi Samuel Oyekale",
+   "Thonaeng Charity Molelekoa"
+  ],
+  "abstract": "Hunger and food insecurity in rural Cameroon are associated with different income and livelihood shocks that disrupt food production systems and access patterns. Also, limited empirical evidence exists on the impacts of such shocks on dietary diversity and food consumption scores. This study adds to existing knowledge by analyzing the impacts of livelihood shocks on dietary diversity and food consumption scores in rural Cameroon with emphasis on food access sustainability. The data were from rounds 4 and 5 of the Data in Emergency Monitoring (DIEM) surveys, which were conducted by the Food and Agriculture Organization (FAO). The food consumption score (FCS) and household dietary diversity score (HDDS) were the selected indicators of household consumption. The data were analyzed with negative binomial and Poisson regression models. The potential outcome framework was used to compute the average treatment effects (ATEs) and average treatment effects on the treated (ATETs) based on the regression adjustment (RA) and inverse probability weighting (IPW) estimators. The results showed that household shocks affected 34.4%, while cereals were the most consumed food group (82.7%). The regression showed that the increase in the number of agricultural, environmental, and household shocks reduced FCS and HDDS (p < 0.05). In addition, households that were in the livestock enterprise had higher FCS and HDDS (p < 0.05), while those in crops had lower. Male-headed households and the attainment of higher education also increased FCS and HDDS. Based on the ATE for IPW, exposure to agricultural and household shocks significantly reduced FCS. ATET for IPW and RA also showed that compared to never having been exposed, environmental, agricultural and household shocks reduced FCS and HDDS. The findings showed that livelihood and income shocks undermine food consumption and dietary diversity. The findings underscore the need for shock-responsive social protection interventions that are gender-sensitive to promote food utilization stability and nutritional sustainability.",
+  "oa_url": "https://doi.org/10.3390/su182312268",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/su182312268"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 41
+ },
+ {
+  "id": "W7241969332",
+  "doi": "10.3390/su182312280",
+  "title": "Towards Water-Sensitive Women’s Empowerment in Agriculture Index: A Conceptual Framework and Proposed Diagnostic Module for Assessing Water Management Responsibilities and Decision-Making Authority",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Sustainability",
+  "issn": "20711050",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Aayushee Swaraj",
+   "Maria Estela Varua",
+   "Basant L. Maheshwari"
+  ],
+  "abstract": "Women’s empowerment in agriculture is shaped by access to productive resources, decision-making opportunities and the distribution of authority within households and institutions. The Women’s Empowerment in Agriculture Index (WEAI) provides an established multidimensional approach to measuring agricultural empowerment, but its existing indicators may not fully capture how women’s specific water management responsibilities relate to their influence over associated decisions. This paper proposes WEAI+W as a water-sensitive conceptual framework and a preliminary supplementary diagnostic module for examining these relationships alongside existing agricultural empowerment measures. Drawing on empowerment theory, agricultural empowerment measurement, and gendered water governance scholarship, the framework distinguishes four interconnected constructs: water access and reliability, water-related responsibilities and labor demands, household and agricultural water-related decision-making authority, and influence within collective water governance. Its proposed analytical contribution is to pair responsibility for identifiable water management activities with authority over corresponding decisions, while separately examining voluntariness, negotiation and the ability to act on expressed preferences. This approach is intended to identify differences in water-related agency that may remain obscured when responsibilities and decision-making are assessed independently or summarized through aggregate empowerment scores. For sustainable agricultural water governance, the proposed assessment could help distinguish women’s practical water management obligations from their influence over allocation and infrastructure decisions, subject to empirical validation. The paper develops candidate measurement items, outlines their proposed comparison with existing instruments and illustrates how different responsibility–authority configurations could be interpreted without treating alignment as evidence of empowerment. Climate variability is considered a contextual condition, while climate awareness is treated as a potential informational resource rather than an empowerment indicator. WEAI+W remains an unvalidated conceptual and measurement proposal. Its incremental value, measurement properties and suitability for any future composite index require empirical assessment. The proposed diagnostic approach may support the assessment of gender-responsive sustainable agricultural water governance, although its practical and environmental effects require empirical evaluation.",
+  "oa_url": "https://doi.org/10.3390/su182312280",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/su182312280"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 39
+ },
+ {
+  "id": "W7241604573",
+  "doi": "10.1186/s44365-026-00053-7",
+  "title": "Fish consumption patterns and economic significance of inland fisheries: the case of Maji District, West Omo Zone, Southwestern Ethiopia",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Aquaculture Science and Management.",
+  "issn": "30050723",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Bahiru Melese",
+   "Mekash Yirga",
+   "Abel Mandefro",
+   "Muluye Asnakew",
+   "Tsegay Fisseha",
+   "Hana Melese"
+  ],
+  "abstract": "This study evaluated fish consumption patterns, socio-economic determinants, and the commercial significance of inland fisheries in Maji District, West Omo Zone, Southwest Ethiopia. Despite Ethiopia’s vast inland water resources and potential fish production, fish consumption and marketing remain underdeveloped in many peripheral regions. The study aimed to assess community attitudes toward fish consumption, examine the economic significance of fish production, and identify structural constraints facing local fisheries development. A cross-sectional mixed-methods design was employed using a sample of N = 328 respondents across the Dega ( n = 110), Kushanta ( n = 96), and Genbab ( n = 122) kebeles. Primary data were collected via structured household questionnaires, key informant interviews, and focus group discussions, and analyzed using descriptive statistics and thematic synthesis. The demographic profile revealed a predominantly young and educated workforce, with 58.84% male and 41.16% female respondents, 77.4% aged between 16 and 40 years, and over 86% possessing formal schooling. Despite this favorable human capital base, consumption remains critically low: 88.08% of males and 80.00% of females consume fish only a few times a year, with zero daily or weekly consumers. Structural barriers severely constrain the sector, with 85.67% of respondents highlighting inadequate local production and 85.97% citing unfavorable market costs. Furthermore, 53.66% reported failing to earn optimum profits from fish-related activities due to poor post-harvest handling, absence of cold chains, and weak value-chain integration. Unlocking the region’s fishery potential requires evidence-based interventions, specifically the establishment of small-scale model aquaculture demonstration sites, structured farmer training in hatchery and broodstock management, and localized market infrastructure development to improve rural food security and livelihoods.",
+  "oa_url": "https://link.springer.com/content/pdf/10.1186/s44365-026-00053-7.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1186/s44365-026-00053-7.pdf",
+  "pdf_urls": [
+   "https://link.springer.com/content/pdf/10.1186/s44365-026-00053-7.pdf",
+   "https://doi.org/10.1186/s44365-026-00053-7"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "fish consumption patterns",
+   "inland fisheries",
+   "fish consumption",
+   "household food security"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
+  "id": "W7241981523",
+  "doi": "10.1016/j.jafr.2026.103484",
+  "title": "Distinct Superiorities of Wall Materials in Emulsion-based Beta-Carotene from Red Palm Oil Encapsulation Systems",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Journal of Agriculture and Food Research",
+  "issn": "26661543",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Dian Shofinita",
+   "Rediana A Azizah",
+   "Reisa Nopianti",
+   "Soo Rin Kim",
+   "Grace Evelina",
+   "Burhannudin Sutisna",
+   "Made Tri Ari Penia Kresnowati"
+  ],
+  "abstract": "Red palm oil (RPO) is a valuable natural source of β-carotene. However, its application in food products is limited by the susceptibility of β-carotene to degradation during processing, storage, and digestion. Spray-drying microencapsulation offers a potential approach to improve its stability and digestive performance, although the selection of a suitable wall material remains a key challenge. This study aimed to systematically compare the effects of four wall materials, namely maltodextrin (MD), whey protein concentrate (WPC), soy protein isolate (SPI), and inulin (IN), on the physicochemical properties, particle morphology, storage stability, and in vitro digestive behavior of spray-dried β-carotene microcapsules. MD exhibited the highest drying yield (77.52%) and powder solubility (92%), while IN achieved the highest encapsulation efficiency (82.57%) and the lowest moisture content (4.77%). WPC provided the greatest storage stability, with the longest estimated β-carotene half-life of 12.13 weeks. In addition, microencapsulation improved β-carotene bioaccessibility and total recovery after in vitro digestion compared with unencapsulated RPO. Among the wall materials, IN achieved the highest bioaccessibility (67.41%) and total recovery (94.52%). These findings demonstrate that different wall materials offer distinct advantages in processing, storage, and digestive performance. The comparative evaluation provides a basis for selecting suitable wall materials for RPO-based β-carotene microcapsules, supporting their potential application as functional food ingredients.",
+  "oa_url": "https://doi.org/10.1016/j.jafr.2026.103484",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.jafr.2026.103484"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
+  "id": "W7241960875",
+  "doi": "10.1016/j.jrurstud.2026.104546",
+  "title": "Family farm and sustainability: Farmer identity formation beyond farming models in two contrasting regions of Spain",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Journal of Rural Studies",
+  "issn": "07430167",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Carmen C Capdevila",
+   "Jolien Klok",
+   "Elsa Varela",
+   "Alberto Martín-Pérez"
+  ],
+  "abstract": "This paper examines how farmers’ professional identities are formed, focusing on two dimensions that emerged in the analysis: identification with family farming and engagement with environmental sustainability. Moving beyond fixed typologies of farming, we explore how these dimensions take shape in relation to personal values and experiences, institutional frameworks, and market pressures. Drawing on 31 in-depth interviews in two contrasting Spanish regions, Bajo Cinca, a rural, export-oriented agricultural area, and Baix Llobregat, a peri-urban area characterized by diversified production and marketing channels, we examine how farmers understand these identity dimensions across different agricultural contexts. Findings show that identification with family farming involves not only inherited responsibilities and family continuity but also individual choices, vocation, and entrepreneurial aspirations. Environmental sustainability is understood through two orientations: sustainable intensification, associated with efficiency, quality standards, and market requirements, and sustainability as transformation, linked to alternative farming practices and broader environmental commitments. Both orientations appear in both regions, though their meanings vary with specific market and institutional conditions. The study contributes to the literature on farmers' identity by offering a comparative account of how these dimensions are constructed and negotiated across contrasting agricultural contexts, without necessarily aligning with specific farming models.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0743016726005486/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0743016726005486/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0743016726005486/pdf",
+   "https://doi.org/10.1016/j.jrurstud.2026.104546"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 31
+ },
+ {
+  "id": "W7241960202",
+  "doi": "10.56578/ijei090604",
+  "title": "Surviving Climate Uncertainty Through Adaptation Strategies Among Small-Scale Farmers in O.R. Tambo District, South Africa",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "International Journal of Environmental Impacts",
+  "issn": "23982640",
+  "publisher": "WIT Press",
+  "authors": [
+   "Lwanda Matiso"
+  ],
+  "abstract": "Climate change poses significant challenges to agricultural systems, especially for small-scale farmers who rely heavily on rainfed agriculture and have limited resources to cope with changing climatic conditions. The aim of the study is to understand the adaptation strategies adopted by small-scale farmers and the factors influencing their adoption to improve resilience and sustainable agricultural practices. The study uses a quantitative approach where 200 participants from three local communities were selected through random sampling. This was done using questionnaires, which were analysed using Statistical Package for the Social Sciences (SPSS). The results show that smallholder farmers in the selected communities are aware of the impact of climate change on their agricultural activities. Changing rainfall patterns, longer periods of drought, the increasing frequency of extreme weather events and rising temperatures are cited as the main challenges posed by climate change. The findings indicate that 88.5% of small-scale farmers have adopted various adaptation measures to address the challenges posed by climate change. In contrast, 11.5% reported not having adopted any strategies to cope with climate change. The results also indicate that calendar redefinition (81.5%) and fertiliser application (84.5%) were the most employed climate change adaptation measures. The number of years spent in the area practicing crop farming was a significant indicator of small-scale farmers’ ability to adapt to climate change. The study emphasises the need for tailored and context-specific support mechanisms to prepare smallholder farmers for climate change. Policymakers should enhance targeted agricultural extension services, deliver timely climate information, and improve smallholder farmers’ access to affordable inputs and climate-resilient farming technologies to increase adaptive capacity and promote sustainable farming practices.",
+  "oa_url": "https://library.acadlore.com/IJEI/2026/9/6/IJEI_09.06_04.pdf",
+  "pdf_url": "https://library.acadlore.com/IJEI/2026/9/6/IJEI_09.06_04.pdf",
+  "pdf_urls": [
+   "https://library.acadlore.com/IJEI/2026/9/6/IJEI_09.06_04.pdf",
+   "https://doi.org/10.56578/ijei090604"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7242028231",
+  "doi": "10.59978/ar04040021",
+  "title": "Farming for Food? Agricultural Engagement and Household Food Security in Rural South Africa",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Agricultural & Rural Studies",
+  "issn": "29599784",
+  "publisher": "SCC Press Limited",
+  "authors": [
+   "Olaitan Ayotunde Shemfe",
+   "Lateef Olalekan Bello"
+  ],
+  "abstract": "Background: In one of the world’s most unequal societies, millions of households continue to experience food insecurity despite living in a middle-income economy. In South Africa, small-scale agricultural engagement, often through home gardening or semi-subsistence farming, remains a common strategy among households seeking to strengthen their livelihoods. Yet whether this engagement meaningfully improves food security remains an open question. Methods: Using nationally representative data from 7,286 rural households in the 2024 General Household Survey, this study examines the relationship between agricultural engagement and food insecurity among households primarily dependent on non-agricultural income. Food insecurity is measured using the Food Insecurity Experience Scale (FIES). Endogenous Treatment Effect Regression (ETER) is employed to address potential selection into agriculture, complemented by a control-function approach for robustness checks. Results: Agricultural engagement is associated with significantly lower FIES scores, with estimated reductions of 0.93 points in overall food insecurity, 0.36 points in mild, 0.44 points in moderate, and 0.24 points in severe food insecurity. The control-function estimates support these negative associations across all food insecurity measures. Conclusions: Small-scale agricultural engagement is associated with improved household food access across different levels of food insecurity among rural households primarily dependent on non-agricultural income. The findings highlight the importance of integrating support for small-scale agriculture into broader rural development and household welfare strategies to improve food security in South Africa.",
+  "oa_url": "https://sccpress.com/ars/article/download/306/502",
+  "pdf_url": "https://sccpress.com/ars/article/download/306/502",
+  "pdf_urls": [
+   "https://sccpress.com/ars/article/download/306/502",
+   "https://doi.org/10.59978/ar04040021"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7241952881",
+  "doi": "10.1177/11786302261512939",
+  "title": "COM-B Model-Based Behavioral Intervention to Improve Safe Pesticide Use and Food Safety Practices Among Smallholder Farmers in Northwestern Ethiopia: Study Protocol for a Cluster-Randomized Controlled Trial",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Environmental Health Insights",
+  "issn": "11786302",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Amsalu Birara",
+   "Achenef Motbainor",
+   "Dereje Birhanu Abitew",
+   "Argaw Ambelu"
+  ],
+  "abstract": "Introduction Unsafe pesticide use is a major public health and environmental concern in low- and middle-income countries, including Ethiopia. Smallholder farmers are frequently exposed to health risks due to inadequate knowledge, limited resources, and poor adherence to safe pesticide handling and food safety practices. Evidence on theory-driven behavioral interventions to address these challenges remains limited. This study aims to evaluate the effectiveness of a COM-B model-based behavioral intervention in improving safe pesticide use and food safety practices among smallholder farmers in Ethiopia. Methods A parallel, two-arm cluster randomized controlled trial will be conducted among 572 smallholder farmers in the Fogera and North Mecha districts of the Amhara Region, Ethiopia. Twenty-two villages (clusters) will be randomly selected and allocated in a 1:1 ratio to intervention and control arms using a computer-generated randomization sequence. The intervention will be delivered over three monthly cycles and will comprise COM-B-based education, practical skills training, supportive supervision, and behavioral reinforcement, totaling 48 contact hours. Participants in the control arm will receive routine agricultural and health extension services. The primary outcome is a composite safe pesticide use score (0–31), and the secondary outcome is a food safety practice score (0–19). Outcomes will be assessed at baseline and one month after completion of the intervention. Intervention effects will be evaluated using intention-to-treat analyses with regression models that account for clustering and repeated measurements. Discussion This trial is expected to provide robust evidence on the effectiveness of a theory-informed behavioral intervention for improving safe pesticide use and food safety practices among smallholder farmers. The findings will contribute to the evidence base for behavioral interventions and may inform agricultural extension programs, occupational health strategies, and food safety policies in Ethiopia and other low-resource settings. Ethics and dissemination Ethical approval has been obtained from the Institutional Review Board of Bahir Dar University (Ref: 4005/2025). The trial is registered at ClinicalTrials.gov (NCT07507994). Study findings will be disseminated through peer-reviewed publications, conference presentations, and policy briefs.",
+  "oa_url": "https://doi.org/10.1177/11786302261512939",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1177/11786302261512939"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7241987773",
+  "doi": "10.3390/plants15233761",
+  "title": "Carbon Budgets of Moringa oleifera: A Critical Evidence Assessment of Carbon Sinks, Emissions Mitigation, and the Materials-to-Accounting Gap",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Plants",
+  "issn": "22237747",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Mingxia Xiao",
+   "Leng Wang",
+   "Jiming Long",
+   "Zhao ChunPan",
+   "Zubing Zhang",
+   "Haiquan Li",
+   "Baocai Gao"
+  ],
+  "abstract": "Moringa oleifera, often called the “miracle tree” for its food, feed, bioenergy and climate uses, is widely claimed to be carbon neutral, but this claim has never been tested within a consistent accounting framework. We reviewed 145 records covering biochar, biodiesel and biogas; plantation and agroforestry carbon sinks; coppiced fodder systems; product life-cycle assessment (LCA); and enteric methane and climate adaptation and audited five carbon registries. To structure the assessment, we developed two tools: the carbon-claim ladder, which assigns every claim to one of six distinct categories (material carbon, fossil substitution, biomass storage, soil organic carbon removal, avoided emissions and tradable credits), and dual-track accounting, which separates never-coppiced plantations from repeatedly coppiced fodder banks. The review shows that Moringa’s carbon-relevant evidence is uneven. Materials studies dominate the corpus and are technically mature—activated carbon reaches specific surface areas of 734–1300 m2 g−1 and biodiesel conversion is 94%—but they report performance rather than carbon. Field data are scarce and come from young, single-site stands: a five-species Benin trial stored 0.6–4.3 Mg C ha−1 after 15 months (≈0.62 Mg C ha−1 yr−1 stem carbon), and a Pakistani survey recorded 1.26 Mg C ha−1 (≈4.63 Mg CO2 ha−1). In coppiced fodder systems, measured harvest export (≈2.4–3.7 Mg C ha−1 yr−1) exceeds measured litter return (≈0.4–0.53 Mg C ha−1 yr−1). Among six product-level LCA-type studies (four peer-reviewed full LCAs), boundary choices flip the sign of greenhouse-gas results, and methane evidence is mainly in vitro. Taken together, the evidence does not demonstrate that Moringa is carbon neutral or carbon negative for any single use, let alone for all uses of the species; the bottleneck is measurement, reporting and verification (MRV), not biomass potential. We close by specifying the minimum MRV architecture and a phased, smallholder-compatible measurement strategy for testing the carbon-neutrality hypothesis.",
+  "oa_url": "https://doi.org/10.3390/plants15233761",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/plants15233761"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7242011602",
+  "doi": "10.46557/001c.175377",
+  "title": "Digital Divide and Learning Outcomes Across Bloom’s Taxonomy: Post-Pandemic Evidence From Uttarakhand",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Asian Economics Letters",
+  "issn": "26528681",
+  "publisher": "Asia-Pacific Applied Economics Association",
+  "authors": [
+   "Shanchhith Singh Nayak",
+   "Vipin Valiyattoor",
+   "Sreenath VS"
+  ],
+  "abstract": "This paper analyzes the post-pandemic effects of the digital divide on learning outcomes across Bloom’s cognitive domains using data collected from 450 students in Uttarakhand in January–February 2023. Using OLS and quantile regressions, we find that device access and prior digital familiarity are strongly associated with higher-order skills; girls and students in Durgam schools lag behind. These inequalities persist after accounting for household background and school-type controls, suggesting that digital opportunities reinforce pre-existing gender and geographic disparities. Policies must pair device provision with rural ICT infrastructure, teacher support, and gender-responsive programming so that marginalized students can convert digital access into durable gains in higher-order cognition.",
+  "oa_url": "https://a-e-l.scholasticahq.com/article/175377.pdf",
+  "pdf_url": "https://a-e-l.scholasticahq.com/article/175377.pdf",
+  "pdf_urls": [
+   "https://a-e-l.scholasticahq.com/article/175377.pdf",
+   "https://doi.org/10.46557/001c.175377"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 28
+ },
+ {
+  "id": "W7241976466",
+  "doi": "10.48175/ijarsct-41260",
+  "title": "Effect of Pesticides on Human Health: A Review",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Prasanna Prakash Chaudhari and Juned Kasam Bhawaniwale"
+  ],
+  "abstract": "Pesticides are widely used to protect crops and control disease vectors; however, exposure may pose risks to human health. People may be exposed through inhalation, ingestion, dermal absorption and contact with contaminated environments. The severity of toxicity depends on the pesticide, dose, route and duration of exposure, as well as individual susceptibility. Acute poisoning can produce gastrointestinal, respiratory, neurological and dermatological symptoms, while repeated or prolonged exposure to certain pesticides has been associated with adverse neurological, reproductive, endocrine and carcinogenic outcomes. Agricultural workers, pesticide applicators, children and pregnant women may be particularly vulnerable. This review summarizes major pesticide classes, routes of human exposure, toxicological mechanisms and reported health effects. It also discusses clinical principles for managing suspected poisoning and practical measures to reduce exposure, including appropriate personal protective equipment, safe storage, regulation and integrated pest management. A balanced approach is required to retain the benefits of pest control while minimizing preventable risks to human health.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-41260",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-41260",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-41260"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 24
+ },
+ {
+  "id": "W7154963085",
+  "doi": "10.1016/j.rset.2026.100177",
+  "title": "Who Decides? Gendered Authority over Household Energy Decision-Making in Rural Madagascar",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Renewable and Sustainable Energy Transition",
+  "issn": "2667095X",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Federica Longi",
+   "L Schmid",
+   "Boris Heinz"
+  ],
+  "abstract": "Energy decisions within households are embedded in gendered power relations that shape the distribution of authority, yet the factors underlying this distribution remain underexplored in the gender–energy literature. This study investigates how gender structures household (HH) authority over energy decision-making in rural Madagascar and how this dynamic is conditioned by household structure, energy conditions, energy labor division, and perceived gender roles. Drawing on survey data from 663 households in the Diana region, four nested multinomial logistic regression models are estimated that examine the likelihood of male-only, female-only, and joint decision-making authority. Results reveal a pronounced gender asymmetry in the recognition of decision-making power with male respondents significantly less likely than women to attribute sole authority to women. This gap remains stable and pronounced across all model specifications, indicating that women’s authority remains contested and subject to normative beliefs. In contrast, male authority is structurally mediated and operates primarily through the organization of energy-related labor. Additionally, higher energy burden, connection status and more days spent on firewood collection increase the likelihood of centralized decision-making in both male-only and female-only authority, while children’s participation in firewood collection is associated with more joint decision-making. Together, these findings provide novel quantitative evidence on the intra-household dynamics and normative structures that shape who is recognized as a legitimate decision-maker, underscoring the need for gender-responsive energy interventions to look beyond access and resource allocation to understand and address the gendered distribution of power within HHs.",
+  "oa_url": "https://doi.org/10.1016/j.rset.2026.100177",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.rset.2026.100177",
+   "https://doi.org/10.2139/ssrn.6528861"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "gendered authority",
+   "firewood collection",
+   "energy burden",
+   "gender roles",
+   "inclusive energy transition",
+   "rural households",
+   "Madagascar"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7242023428",
+  "doi": "10.1371/journal.pgph.0007685",
+  "title": "Predictors of internet utilization during pregnancy in selected Sub-Saharan African countries: Evidence from multilevel and machine learning analyses",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "PLOS Global Public Health",
+  "issn": "27673375",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Alemneh Tadesse Kassie",
+   "Astewil Moges Bazezew",
+   "Gebreeyesus Abera Zeleke",
+   "Alemu Teshale Bicha",
+   "Demiss Mulatu Gebru",
+   "Daniel Asefa Gonete",
+   "Fikremariam Endeshaw",
+   "Andualem Enyew Gedefaw"
+  ],
+  "abstract": "Utilization of the Internet during pregnancy is crucial for reducing complications and enhancing maternal knowledge. Access to timely and credible online information empowers women to make informed decisions, supports engagement with healthcare providers, and strengthens prenatal care outcomes. This study analyzed Demographic and Health Surveys (DHS) conducted between 2020 and 2024 in six Selected Sub-Saharan African (SSA) countries. A weighted sample of 7,512 pregnant women was included. The outcome variable was Internet Non‑Utilization (INU), derived from the DHS Individual Record dataset. Multilevel mixed‑effects logistic regression was employed to identify associated factors, accounting for the hierarchical survey structure. Statistical significance was set at p < 0.05, with results reported as adjusted odds ratios (AORs) and 95% confidence intervals (CIs). Internet utilization was low, with only one‑fifth of pregnant women reporting use. Individual‑level determinants included wealth, education, occupation, parity, mobile phone ownership, and electricity access. Community‑level factors included rural residence, with notable country‑level variations observed in Madagascar (AOR = 4.91, 95% CI: 3.68–6.57) and Mozambique (AOR = 1.99, 95% CI: 1.48–2.68). The prevalence of INU was 78% overall, disproportionately affecting rural women distributions (80% vs. 20% in urban areas). Machine learning analyses confirmed these determinants, with Gradient Boosting achieving the highest predictive performance (Accuracy 83.3%, Recall 0.85, AUC 0.914). SHAP analysis identified mobile phone ownership, maternal education, wealth index, and community media exposure as the most influential predictors. Internet utilization among pregnant women in SSA Countries remains critically low, with four in five excluded from digital resources. Predictive modeling shows that without targeted interventions, rural women, limited education, and households lacking mobile access will continue to face the greatest risk of exclusion. Expanding mobile connectivity, strengthening digital literacy, and tailoring interventions to vulnerable groups are essential to enhance maternal knowledge, reduce pregnancy‑related complications, and promote more equitable health systems.",
+  "oa_url": "https://doi.org/10.1371/journal.pgph.0007685",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pgph.0007685"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7241986203",
+  "doi": "10.3389/fpls.2026.1990809",
+  "title": "Unlocking soil-microbe-crop alliance to enhance grain legumes and dryland cereals productivity and nutrition in Sub-Saharan Africa",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Frontiers in Plant Science",
+  "issn": "1664462X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Jevenary Nassoro Lukeye",
+   "Phlorentin P. Lagwen",
+   "George Karwani",
+   "Syed Vahida Rehman",
+   "Mahalingam Govindaraj",
+   "Subramaniam Gopalakrishnan"
+  ],
+  "abstract": "Grain legumes and dryland cereals (GLDC) are essential for food security and livelihoods in sub-Saharan Africa (SSA). Low productivity of these crops in SSA is due to soil degradation, erratic rainfall, climate change, and biotic stress from plant pathogens and insect pests. Among these factors, biotic stress plays a major role and can be managed using beneficial plant growth-promoting (PGP) microbes. Beneficial PGP microbes enhance agricultural productivity, soil health, and plant health, making them a promising strategy for sustainable agriculture. This review emphasizes how PGP microbes can improve grain yield and soil fertility, enhance host-plant resistance, and improved grain nutrition in GLDC crops in SSA. We introduce a novel term, Soil-Microbe-Crop Alliance (SMCA), to explain how beneficial PGP microbes can be integrated with agronomy practices and breeding technologies as an attractive strategy for sustainable crop production. SMCA offers a promising pathway to sustainably improving soil fertility, nutrient use efficiency and crop yields of GLDC under the climate-vulnerable conditions. The review highlights three strategic priorities: (i) developing region-specific and climate-adapted beneficial PGP microbial formulations; (ii) integrating microbial bio-stimulants into biofortified and intercropping systems; and (iii) strengthening farmer training, awareness, and enabling policy frameworks. Aligning research, innovation, and delivery systems through Public–Private Partnerships will accelerate the safe adoption of microbial technologies. Ultimately, unlocking the potential of beneficial microbial bio-stimulants as an SMCA can transform SSA’s dryland farming systems toward greater productivity, resilience, and nutritional security. However, heterogeneous microbial responses/performance in marginal soils, a lack of well‑adapted strains, infrastructure, cost, and logistical issues remain significant constraints in SSA. Thus, there is a need for coordinated research on indigenous microbial bio-stimulant with a focus on crop nutrition to contribute to genetic biofortification by increasing the uptake and accumulation of micronutrients, such as iron and zinc, in edible plant parts; long-term experiments to validate efficacy over time, an appropriate local adaptation framework; and extension and policy support. To effectively reduce malnutrition in SSA, future crop production should integrate microbial solutions with genetic and agronomic biofortification strategies.",
+  "oa_url": "https://doi.org/10.3389/fpls.2026.1990809",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fpls.2026.1990809"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 22
+ },
+ {
+  "id": "W7241957501",
+  "doi": "10.1016/j.clwas.2026.100604",
+  "title": "Designing Adaptive Value Chains for Bioplastics Production in Africa",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Cleaner Waste Systems",
+  "issn": "27729125",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "A. Telukdarie",
+   "M. Munsamy",
+   "Noluthando V. Gamede",
+   "G. Adelowotan"
+  ],
+  "abstract": "Africa is encountering an increasing burden of plastic and microplastics, exacerbated by inadequate waste management systems, inconsistent implementation of policies, and insufficient recycling facilities. Biodegradable bioplastics, such as polylactic acid (PLA) and polyhydroxyalkanoates (PHA), are frequently suggested as potential solutions; however, their efficacy is highly context-specific, and the majority of techno-economic assessments (TEAs) concentrate on single-feedstock systems within industrialized zones, providing limited assistance to African policymakers who are working with constrained resources, skills and fluctuating conditions. This paper introduces an adaptive value-chain framework for localized bioplastics (PLA and PHA) and bioenergy production in Africa, utilizing agricultural byproducts and used cooking oil (UCO). The studyprovides a techno-economic mapping for three distinct pathways:Drawing on Global Value Chain and organizational interdependence theories, we evaluate feedstock availability across three country archetypes (South Africa, Nigeria, Ghana) and develop a scenario-based TEA over a 20-year project horizon across three core configurations: UCO to biodiesel (10,000 t/year; Pathway B), crude glycerol to PHA (2,000 t/year; Pathway A), and agricultural residues to PLA (50,000 t/year; Pathway C). As preliminary screening-level estimates, the baseline results establish a distinct techno-economic hierarchy: Pathway B delivers a competitive total unit cost of US$1.13/kg with a stable 9.6% gross margin; Pathway C leverages substantial economies of scale to achieve a unit cost of US$1.66/kg and a 20.0% gross margin; whereas standalone Pathway A faces severe utility penalties, resulting in an unviable unit cost of US$8.40/kg and a −34.5% gross margin. Rather than prescribing a single technology, this framework identifies the critical variables feedstock price, capacity utilization, and conversion yield required to make adaptive bioplastic value chains commercially credible in diverse African settings.",
+  "oa_url": "https://doi.org/10.1016/j.clwas.2026.100604",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.clwas.2026.100604"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7241940286",
+  "doi": "10.18331/brj2026.13.4.4",
+  "title": "From food–feed–fuel competition to human health: a critical review of climate change and biofuel production",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Biofuel Research Journal",
+  "issn": "22928782",
+  "publisher": "Green Wave Publishing of Canada",
+  "authors": [
+   "Sidra Aftab Uzair",
+   "Mahdi Hejazi Laein",
+   "Mojtaba Shafiee",
+   "Monidipa Tisha Saha",
+   "Kedir Teji Roba",
+   "Hassan Vatanparast"
+  ],
+  "abstract": "Climate change and biofuel expansion increasingly compete for the crops, land, and water that sustain food systems, yet their combined consequences for human health remain poorly understood. This critical review examines how climate change and first- to fourth-generation biofuel feedstock pathways reshape food-feed-fuel competition, how the resulting disruptions to food security impact nutrition and health outcomes, and how far bioenergy governance accounts for these effects. The evidence shows that climate shocks and rigid biofuel demand put pressure on the same staple crops, especially maize, and that binding blending mandates exacerbate climate-driven price volatility. Food-crop biofuels act mainly through food prices, whereas non-food feedstocks shift pressure onto land, water, and crop residues used by poor households. Food security emerges as the key pathway linking this competition to undernutrition, micronutrient deficiencies, and diet-related chronic diseases, alongside direct effects through heat, infectious disease, and pollution. These burdens disproportionately affect low-income net food buyers and climate-exposed regions. However, evidence on biofuel-related nutrition and health outcomes is largely inferred rather than measured, and sustainability criteria rarely consider nutrition or diet quality. We therefore propose a food-feed-fuel-climate-health nexus framework that treats human health as a core domain and recommend flexible mandates, health-sensitive sustainability criteria, and integrated monitoring to guide bioenergy and climate policy.",
+  "oa_url": "https://doi.org/10.18331/brj2026.13.4.4",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18331/brj2026.13.4.4"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7241964923",
+  "doi": "10.3390/sci8120385",
+  "title": "Relationships Among Bunch, Fruit, and Oil Yield-Related Traits and Selected Oil Quality Indicators in Four Oil Palm Cultivars Across Ripening Stages Using Multivariate Analysis",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Sci",
+  "issn": "24134155",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Merisa Suksawaeng",
+   "Chandrasekhar Manikala",
+   "Thanet Khomphet",
+   "Shams Shaila Islam",
+   "Rosida"
+  ],
+  "abstract": "Understanding the relationships between bunch, oil yield, and oil quality is essential for improving oil palm productivity. This study evaluated four oil palm cultivars at three ripening stages by assessing bunch and fruit components, oil yield, and oil quality. Correlation, path, and multivariate analyses (PCA, CDA, and PLSR) were used to identify trait relationships and variables associated with oil quality. Factorial linear mixed-effects model analysis revealed significant cultivar differences in several fruit composition, oil yield, and oil quality traits, while ripening stage significantly affected total fruit weight, dry mesocarp per fruit percentage, total dry mesocarp weight, oil per fruit percentage, oil per bunch percentage, and carotenoid content. Significant cultivar × ripening-stage interactions were observed for endocarp per fruit percentage and carotenoid content, indicating cultivar-dependent responses to fruit maturity for these traits. Correlation analysis across ripening stages showed strong positive associations of dry mesocarp weight (DMW) with fruit weight (FW; r = 0.92), deterioration of bleachability index (DOBI; r = 0.90), and iodine value (IV; r = 0.99). However, the correlation between DMW and OPB was moderate (r = 0.40). Path coefficient analysis using a reduced regression model showed a positive conditional association between dry mesocarp weight (DMW) and oil per bunch percentage (OPB) (standardized regression coefficient, β = 0.411, p = 0.022). The model explained 21.8% of the variation in OPB (R2 = 0.218; adjusted R2 = 0.134), although the overall model was not statistically significant (F = 2.60, p = 0.072). PCA showed that the first two principal components explained 54.7% of the total variation (PC1 = 32.6%; PC2 = 22.1%), separating mesocarp-related traits from seed-related traits. CDA achieved an overall classification accuracy of 76.6% for ripening stages. Partial least squares regression identified fresh mesocarp weight (FMW) and dry mesocarp weight (DMW) as the most important variables associated with DOBI and IV. The mesocarp-related traits were strongly associated with several oil quality indicators, while their relationship with OPB was weaker. These findings provide information for cultivar evaluation and further studies of the relationships among fruit composition, oil yield, and oil quality in oil palm.",
+  "oa_url": "https://doi.org/10.3390/sci8120385",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/sci8120385"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7241957142",
+  "doi": "10.1016/j.sftr.2026.102244",
+  "title": "Institutions, informality and agricultural transformation: Why women’s work fails to translate into economic value in South Asia and Sub-Saharan Africa",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Sustainable Futures",
+  "issn": "26661888",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Chalinda Karunarathne",
+   "Maleesha Amarasinghe",
+   "Roshani Sooriyarathne",
+   "Vidura Tennakoon",
+   "Wisura Daksith Weerathunga",
+   "Heshan Sameera Kankanam Pathiranage"
+  ],
+  "abstract": "This study examines the structural determinants of women’s contribution to agricultural GDP (WGDP) across 22 countries in South Asia and Sub-Saharan Africa over the period 2002–2023. Drawing on Gender and Development Economics, Labor Market Segmentation Theory, and Institutional Economics, the analysis investigates the effects of the female-to-male labor force participation ratio (FMLFPR), the salaried worker gender gap (SWGAP), informal employment (INFEMP), and government agricultural investment (AGINV) on women’s measured contribution to agricultural GDP. The empirical strategy employs Fixed Effects estimation with Driscoll–Kraay standard errors (FE–DK) and a two-step System Generalized Method of Moments (System GMM) estimator to address unobserved heterogeneity, cross-sectional dependence, serial correlation, and potential endogeneity. Results from the FE–DK models indicate that higher female labor force participation in South Asia is associated with distress-driven employment in low-productivity agriculture, while government agricultural investment is negatively linked to WGDP, suggesting that existing investment strategies remain insufficiently gender-responsive. In Sub-Saharan Africa, informal employment emerges as the strongest positive determinant of WGDP, whereas the salaried worker gap constrains women’s economic gains. System GMM estimates show that these relationships weaken after controlling endogeneity, indicating that women’s contribution to agricultural GDP is shaped primarily by long-term structural and institutional conditions. The findings underscore the need for gender-responsive agricultural investment, expanded access to productive and formal employment, and institutional reforms to advance Sustainable Development Goals 5 and 8.",
+  "oa_url": "https://doi.org/10.1016/j.sftr.2026.102244",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.sftr.2026.102244"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 18
+ },
+ {
+  "id": "W7242019391",
+  "doi": "10.61424/ijah.v4i4.1151",
+  "title": "Eco-Friendly Investment in Cultural Heritage Tourism: A Model Analysis Centered on the Wari-Bateshwar Fort City",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "International Journal of Arts and Humanities",
+  "issn": "30053455",
+  "publisher": "",
+  "authors": [
+   "Muhammad Mahbubul Alam"
+  ],
+  "abstract": "This article examines the potential of eco-friendly investment in cultural heritage tourism through a model analysis centered on the archaeological site of Wari-Bateshwar Fort City. The study explores how sustainable tourism investment can contribute to environmental protection, economic development, cultural preservation, and social inclusion while supporting the achievement of the Millennium Development Goals (MDGs) and Sustainable Development Goals (SDGs). Drawing upon global tourism policies, particularly the theme of World Tourism Day 2023—“Green Investment in Tourism”—the article emphasizes investment in people, the planet, and prosperity as essential pillars of sustainable tourism development. The research proposes a comprehensive investment framework for Wari-Bateshwar that includes archaeological conservation, eco-friendly infrastructure, renewable energy use, waste management, sustainable transportation, organic agriculture, and community-based tourism initiatives. Special attention is given to women’s empowerment, employment generation, heritage-based entrepreneurship, souvenir production, and homestay tourism as mechanisms for poverty reduction and social equity. The study also highlights the significance of scientific conservation, museum development, large-scale excavation, and the preservation of both tangible and intangible cultural heritage. Furthermore, the article discusses how heritage tourism can strengthen public awareness regarding environmental sustainability, biodiversity conservation, sanitation, and renewable energy usage. It argues that strategic investment in cultural heritage tourism can foster local economic growth while creating environmentally responsible tourism models. The proposed investment model combines government funding, public-private partnerships (PPP), and community participation to ensure long-term sustainability. The findings suggest that Wari-Bateshwar possesses strong potential to become an internationally recognized heritage tourism destination and a model for sustainable cultural tourism in Bangladesh. Through integrated green investment strategies, the site can contribute significantly to environmental resilience, cultural identity preservation, and inclusive socio-economic development.",
+  "oa_url": "https://doi.org/10.61424/ijah.v4i4.1151",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.61424/ijah.v4i4.1151"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 18
+ },
+ {
+  "id": "W7241960712",
+  "doi": "10.1016/j.ssaho.2026.104134",
+  "title": "Smart villages and sustainable development goals: A bibliometric analysis of the emerging linkages (2010 to 2024)",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Social Sciences & Humanities Open",
+  "issn": "25902911",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Olubunmi Ayodele Afinowi",
+   "Godwell Nhamo"
+  ],
+  "abstract": "The evolution of the smart village concept and its linkages with the Sustainable Development Goals (SDGs) have been studied by various scholars. However, the trends and dynamics of the emerging themes, among other bibliometric aspects, have not been clearly explored. This study explores the evolution and thematic trends of the smart village concept and its alignment with the SDGs. A total of 1168 documents were retrieved from Scopus and Web of Science for a bibliometric and trend analysis using R Studio, VOSviewer and Biblioshiny. The keyword co-occurrence analysis was performed to map emerging global themes surrounding smart villages and their relationship to the 2030 Agenda for Sustainable Development (AfSD) and its 17 SDGs. The study shows the smart village concept directly linking to SDG11 (Sustainable Cities and Communities), agriculture and zero hunger (SDG2), and climate change and related disasters (SDG13). Tourism enhancement addresses several SDGs, including SDG8 (Decent Jobs), SDG14 (Ocean/Blue Economy) and SDG15 (Biodiversity). Energy efficiency and renewable energy focus on SDG7 (Sustainable Energy), with the emerging highlight on quality of life and e-government addressing SDG1 (Poverty eradication) and SDG10 (Reducing Inequality). Rural development in general taps into SDG9 (Industry, innovation and Infrastructure). The research highlights the absence of reference and/or limited inference to some critical SDGs like quality education (SDG4), gender equality (SDG5), clean water and sanitation (SDG6), and health matters (SDG3). Considering the novel nature of the concept, the work recommends peer-learning, upscaling across the world, and critical engagements to harness SDGs highlighted as missing from the analysis.",
+  "oa_url": "https://doi.org/10.1016/j.ssaho.2026.104134",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.ssaho.2026.104134"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7241971446",
+  "doi": "10.3390/healthcare14234150",
+  "title": "Clinical and Social Barriers to Delayed Breast Reconstruction After Mastectomy in Romania: A Prospective Cohort Study",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Healthcare",
+  "issn": "22279032",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Patricia Octavia Mazilu",
+   "Vlad Bloancă",
+   "Adrian Cosmin Ilie",
+   "Lavinia Stelea"
+  ],
+  "abstract": "Background/Objectives: Absence of breast reconstruction after mastectomy may reflect informed preference, medical readiness, delayed referral, or practical constraints rather than psychological distress alone. This prospective cohort study examined whether medical deferral, caregiver availability, rural residence, and referral timing were associated with completed delayed reconstruction beyond age, initial interest, and baseline distress. Methods: Ninety-seven women with stage I–III breast cancer who underwent mastectomy without immediate reconstruction were followed for 12 months. Referral was classified at a day-42 landmark, and completed reconstruction was assessed through day 365. Seven prespecified predictors were entered into Firth penalized logistic regression; nested models, bootstrap internal validation, and subgroup and sensitivity analyses were exploratory. Results: Reconstruction was completed in 39 women (40.2%): 48.3% after referral within 42 days and 27.0% after later or absent referral (unadjusted p = 0.055). Adjusted odds ratios were 0.38 (95% CI 0.14–0.97; p = 0.043) for late/absent referral and 0.68 (0.45–0.98; p = 0.037) per ten-point increase in baseline DASS-21 score. The referral estimate depended on definitions: it was 0.67 with a 28-day threshold, 0.20 with a 56-day threshold, and 0.62 (0.25–1.52) when women who had accepted reconstruction and were awaiting surgery were counted as events. Medical deferral, caregiver absence, and rural residence showed imprecise associations; adding the four clinical/social predictors to age, distress, and initial interest did not reach the prespecified threshold (likelihood-ratio p = 0.110), optimism-corrected discrimination was essentially unchanged (0.71 to 0.72), and the calibration slope fell from 0.95 to 0.76. Among 58 non-completions, dominant reasons were practical barriers, referral or service delays, informed preference, and medical or oncologic deferral. Conclusions: Referral within 42 days and lower baseline distress showed exploratory associations with completed reconstruction; the referral association was imprecise, depended on the exposure and outcome definitions, and does not establish that earlier referral increases uptake. Clinical and social variables added no meaningful predictive information. Distinct non-reconstruction pathways should be documented separately.",
+  "oa_url": "https://doi.org/10.3390/healthcare14234150",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/healthcare14234150"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7242006392",
+  "doi": "10.1186/s12884-026-10329-4",
+  "title": "A retrospective observational records-review study examining the association between ambient temperature and birth outcomes in Musina Hospital, Vhembe District, Limpopo Province",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "BMC Pregnancy and Childbirth",
+  "issn": "14712393",
+  "publisher": "BioMed Central",
+  "authors": [
+   "R.S.M. Mudau",
+   "Thivhulawi N. Malwela",
+   "Maria Sonto Maputle"
+  ],
+  "abstract": "Pregnant women are especially susceptible to environmental heat due to physiological changes during pregnancy that increase metabolic heat production and affect thermoregulation. Growing evidence shows that exposure to high temperatures during pregnancy is linked to negative outcomes such as preterm birth, low birth weight, and stillbirth. Additionally, extreme heat has been associated with hypertensive disorders of pregnancy, particularly in the first half of pregnancy. However, there is still a lack of evidence from rural South African settings. To examine the association between ambient temperature and adverse maternal and neonatal outcomes among women who delivered at Musina Hospital, Vhembe District, Limpopo Province, between 1 January 2019 and 31 December 2022. This study used retrospective observational record review design. Maternal and neonatal records of women aged 14 to 40 years who delivered at Musina Hospital during the study period and met the specified eligibility criteria were analyzed. A structured data extraction checklist was utilized to collect demographic information, as well as details related to maternal health, temperature, and neonatal outcomes. All records were anonymized prior to analysis. Descriptive statistics were applied to summarize participant characteristics and adverse outcomes. Additionally, temperature trends and their relationships with neonatal outcomes were assessed using correlation and regression analyses in R version 4.3.1. Of the records reviewed, 72.22% were from South Africa, and 27.78% were from Zimbabwe. The analysis indicated a weak negative association between average ambient temperature and neonatal outcomes ( r = -0.16), which was not statistically significant ( p > 0.065). However, records classified as involving high-temperature exposure noted adverse maternal and neonatal outcomes. The most frequently reported maternal condition was pregnancy-induced hypertension. The main neonatal outcomes observed included prematurity, low birth weight, macerated stillbirth, stillbirth, and neonatal death. The study found no statistically significant association between average ambient temperature and neonatal outcomes. However, the presence of pregnancy-induced hypertension and negative neonatal outcomes in women exposed to high temperatures suggests a need for further investigation. Larger studies using individual-level temperature data, complete clinical records, and appropriate longitudinal statistical methods are needed.",
+  "oa_url": "https://doi.org/10.1186/s12884-026-10329-4",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12884-026-10329-4"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7241993544",
+  "doi": "10.36956/rwae.v7i4.105754",
+  "title": "Agricultural Employment and Happiness: The Case of OECD Countries",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Research on World Agricultural Economy",
+  "issn": "27374777",
+  "publisher": "Nan Yang Academy of Sciences Pte Ltd",
+  "authors": [
+   "Çağlar Yurtseven",
+   "Siraç Köse"
+  ],
+  "abstract": "Happiness economics has emerged as an important academic field that examines the determinants of subjective well-being beyond traditional economic indicators. The link between economic structure and well-being has been widely studied, but the role of agricultural employment is still relatively underexplored, particularly in the Organisation for Economic Co-operation and Development (OECD) context. This study contributes to the literature by examining the relationship between agricultural employment and happiness in 38 OECD countries over the period 2010–2022, with a focus on the differences between developed and developing member countries. We estimate pooled, fixed effects and random effects models using panel data techniques to test the robustness of the relationship. The results show that the share of employment in agriculture has a negative impact on happiness in developed OECD countries, while the impact is statistically insignificant in developing OECD countries. On the other hand, macroeconomic variables such as unemployment and inflation have a more powerful and more stable effect in developing countries. These results suggest that the economic context matters for the welfare implications of sectoral employment structures. The study also admits the limits of relying on aggregate national indicators and the lack of micro-level causal identification. The findings have implications for policies on structural transformation and rural development, particularly in advanced economies where agricultural employment may be associated with relative disadvantage. More research with micro-level and subnational data is needed, however, to more precisely identify causal mechanisms.",
+  "oa_url": "https://journals.nasspublishing.com/index.php/rwae/article/download/105754",
+  "pdf_url": "https://journals.nasspublishing.com/index.php/rwae/article/download/105754",
+  "pdf_urls": [
+   "https://journals.nasspublishing.com/index.php/rwae/article/download/105754",
+   "https://doi.org/10.36956/rwae.v7i4.105754"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pembangunan pedesaan & kebijakan pertanian"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 12
+ },
+ {
+  "id": "W7241967476",
+  "doi": "10.1186/s12887-026-07923-y",
+  "title": "Household food insecurity and undernutrition among children between 6 and 59 months months in Ghana: a scoping review",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "BMC Pediatrics",
+  "issn": "14712431",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Uju Maryanne Onuorah",
+   "Oluwabusayo Aanuoluwapo Idowu",
+   "Gabriel Dogbanya",
+   "Ellis Kofi Akwaa‐Sekyi",
+   "Regina Turkson",
+   "Samantha Katsande",
+   "Monica Anane",
+   "Eric Shynada Loglo",
+   "Rita Aklie"
+  ],
+  "abstract": "Background Household food insecurity is a major contributor to child undernutrition in low- and middle-income countries, including Ghana. Although several studies have examined food insecurity and nutritional outcomes among children between 6 and 59 months in Ghana, the evidence remains fragmented across regions and outcomes. Objective This scoping review mapped and explored available evidence on the relationship between household food insecurity and undernutrition between 6 and 59 months in Ghana. Methods The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR). Electronic searches were conducted in PubMed, Scopus, EBSCO, Google Scholar, Cochrane Library, Web of Science, and HINARI for peer-reviewed studies published from January 2014 to December 2024. Eligible studies examined household food insecurity and nutritional outcomes among children aged 6–59 months in Ghana. Data were extracted using a standardized template and synthesized narratively. Results A total of seven studies met the inclusion criteria. The included studies generally reported an association between household food insecurity and adverse nutritional outcomes among children between 6 and 59 months. Food insecurity and undernutrition were more pronounced in Northern Ghana, rural agrarian settings, and during seasonal hunger periods. Stunting emerged as the most frequently reported form of undernutrition. Dietary quality was generally inadequate: only 17% of children in northern Ghana met a minimum acceptable diet, although children in food-secure households were significantly more likely to do so. Findings were not uniform, as household dietary diversity showed no significant association with stunting or wasting in one municipal study. Conclusion Household food insecurity remains an important contributor to child undernutrition in Ghana. However, food availability alone may not ensure adequate child nutrition. Interventions should integrate nutrition education, dietary quality improvement, and context-specific social and agricultural support. Further research is needed to address geographical and thematic evidence gaps identified in the literature.",
+  "oa_url": "https://doi.org/10.1186/s12887-026-07923-y",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12887-026-07923-y"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 7
+ },
+ {
+  "id": "W7163323219",
+  "doi": "10.1093/cid/ciag685",
+  "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Clinical Infectious Diseases",
+  "issn": "10584838",
+  "publisher": "Oxford University Press",
+  "authors": [
+   "Prakash Babu Narasimhan",
+   "Komal Jain",
+   "Nonika Rajkumari",
+   "Madolyn Rose Dauphinais",
+   "Jasemina R Priyanga",
+   "Sana Shaikh",
+   "J Patel",
+   "Senbagavalli Prakash Babu",
+   "Chelsie Cintron",
+   "Meagan Karoly",
+   "Madeline E. Carwile",
+   "Anne Fan Liu"
+  ],
+  "abstract": "Soil-transmitted helminth (STH) co-infection in tuberculosis is under-characterized. In a South Indian cohort, multiplex stool PCR detected STH in 138 of 367 participants: 43% of 137 adults with pulmonary tuberculosis and 34% of 230 household contacts, a nonsignificant difference. Food insecurity independently predicted co-infection. Deworming warrants randomized evaluation.",
+  "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/02/2026.05.26.26353735.full.pdf",
+  "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2026/06/02/2026.05.26.26353735.full.pdf",
+  "pdf_urls": [
+   "https://www.medrxiv.org/content/medrxiv/early/2026/06/02/2026.05.26.26353735.full.pdf",
+   "https://doi.org/10.64898/2026.05.26.26353735"
+  ],
+  "oa_status": "green",
+  "cited_by": 0,
+  "keywords": [
+   "soil-transmitted helminths",
+   "tuberculosis",
+   "helminth co-infection",
+   "pulmonary tuberculosis",
+   "household contacts",
+   "food insecurity",
+   "anthelmintic treatment",
+   "South India"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 6
+ },
+ {
+  "id": "W7241964900",
+  "doi": "10.54254/2754-1169/2026.39714",
+  "title": "Labor Market Segmentation and Wage Determination in Cross-Border Agricultural Employment: Evidence from Myanmar Workers at Blueberry Plantations in Yunnan's Border Areas",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Advances in Economics Management and Political Sciences",
+  "issn": "27541169",
+  "publisher": "",
+  "authors": [
+   "Xiuyu Bian"
+  ],
+  "abstract": "Against the rapid expansion of Yunnan's blueberry industry, a growing number of Myanmar workers have entered blueberry farms in Yunnan's border areas through labor intermediaries and now work alongside local workers as pickers. Against this backdrop, this paper examines the following question: working on the same blueberry farms and performing the same blueberry-picking work, why is Myanmar workers' actual income systematically lower than that of Chinese workers? Drawing on semi-structured interviews with 12 interviewees at three blueberry farms in Dehong Prefecture and 4,836 person-day payroll records for Chinese and Myanmar pickers across 32 sampled workdays, this study finds the following. First, Myanmar workers' average daily take-home income was markedly lower than that of Chinese workers, and the gap widened progressively as the production season peaked. Second, the income gap resulted from the compounding of three mechanisms: lower picking efficiency during the peak season, nationality-based differentiated piece rates, and monthly management fees charged by labor service companies. Third, although Chinese and Myanmar workers were both situated in a typical secondary labor market—seasonal piece-rate picking—institutional segmentation emerged within that market along the lines of nationality and cross-border legal status. On this basis, this paper proposes the concept of \"cross-border institutional labor market segmentation\", extending the applicability boundaries of dual labor market segmentation theory from industry and occupation to cross-border status, and shifting the measurement of segmentation from total wages to piece rates.",
+  "oa_url": "https://aemps.ewapub.com/article/view/39714.pdf",
+  "pdf_url": "https://aemps.ewapub.com/article/view/39714.pdf",
+  "pdf_urls": [
+   "https://aemps.ewapub.com/article/view/39714.pdf",
+   "https://doi.org/10.54254/2754-1169/2026.39714"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 6
+ },
+ {
   "id": "W7241665959",
   "doi": "10.2478/sjph-2026-0028",
   "title": "Acceptability and Empowerment Outcomes of a Peer Support Intervention for Type 2 Diabetes and Hypertension in Slovenian Primary Care: A Prospective Interventional Pilot Study",
@@ -277,6 +1373,293 @@
   "found_at": "2026-11-21",
   "summary_id": null,
   "relevance": 15
+ },
+ {
+  "id": "W7242044980",
+  "doi": "",
+  "title": "Techno-Economic Assessment of a 300 L/Batch Batchwise Solvent Extraction Mini-Plant for Small and Medium-Sized Enterprise Palm Cooking Oil Purification",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "Chemical engineering transactions",
+  "issn": "19749791",
+  "publisher": "AIDIC-Italian Association of Chemical Engineering",
+  "authors": [
+   "Yudha Andrian Saputra",
+   "Setiyo Gunawan",
+   "Adithya Sudiarno",
+   "Satrio Samudro Aji Basuki"
+  ],
+  "abstract": "Batchwise solvent extraction (BSE) was assessed as a compact purification route for small and medium-sized enterprise (SME) palm cooking-oil production in Indonesia. Laboratory screening used food-grade ethanol through 12 iterations at a crude palm oil (CPO)-to-ethanol mass ratio of 4:5. Stage 8 gave 97.80 % triacylglycerol (TAG), 0.183 % free fatty acid (FFA), and 84.10 % TAG recovery, meeting Indonesian National Standard (SNI) 7709:2019. These results were translated into a preliminary 300 L/batch conceptual design using a 2025 Indonesian cost basis. Estimated capital expenditure (CAPEX) was USD 115,873.65. For a 10 y project life and 10 % discount rate, the base case gave a 16.09 % internal rate of return (IRR), USD 33,226.67 net present value (NPV), 4.83 y simple payback, and 6.87 y discounted payback. Feasibility was most sensitive to CPO price, ethanol price and loss, selling price, and batch time, making the concept more credible for operators with secure feedstock access. The design is not pilot-validated: solvent recovery, cycle time, repeated product quality, process safety, and actual operating costs require confirmation before commercial deployment. The contribution is a costed process-scale translation and economic-boundary assessment rather than evidence of commercial readiness. Keywords: batchwise solvent extraction; palm cooking oil; techno-economic analysis; SMEs; crude palm oil; Indonesia; net present value; sensitivity ana",
+  "oa_url": "https://www.cetjournal.it/index.php/cet/article/view/CET26129104",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://www.cetjournal.it/index.php/cet/article/view/CET26129104"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 49
+ },
+ {
+  "id": "W7241944289",
+  "doi": "10.7203/ciriec-e.118.29748",
+  "title": "Emprendimientos y proyectos productivos de mujeres rurales en zonas mineras: Una propuesta pedagógica participativa",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "CIRIEC-España revista de economía pública social y cooperativa",
+  "issn": "02138093",
+  "publisher": "CIRIEC España",
+  "authors": [
+   "A.M. Mora",
+   "Johanna Burbano Valente"
+  ],
+  "abstract": "This study focuses on strengthening entrepreneurship and productive projects through a participatory pedagogical model for rural women to strengthen their entrepreneurial skills in the mining area of Cundinamarca, Colombia. A qualitative methodology was used, with emphasis on Participatory Rural Innovation (PRI). It was identified that some mining companies have designed employment proposals that are in the testing stage to link women in their operations, challenging gender stereotypes in this economic sector, but they still do not constitute an employment opportunity for the population. Building support networks was found to be critical in venture design to alleviate the tension between a productivity mandate and family care. Entrepreneurship has become a possibility to build support networks, recover the meaning of life for some women and generate income that contributes to the basic needs of the families. It was observed that the participants are interested in learning tools and skills to grow their productive projects. Lack of resources, time, experience and confidence are the main challenges identified. The project involved 97 women and 2 men, impacting 57 productive projects with a participation rate of 72% and an 80% improvement in entrepreneurial skills, concluding that attendance at the workshops promotes the learning of relevant skills and concepts to increase sales and ensure food security. The importance of adapting the educational materials to the realities of the participants, such as schooling levels, technological knowledge and learning rhythms, is highlighted.",
+  "oa_url": "https://doi.org/10.7203/ciriec-e.118.29748",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.7203/ciriec-e.118.29748"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7221419079",
+  "doi": "10.1002/pan3.70461",
+  "title": "Hacking the heft: Impacts of virtual fencing for grazing practices on upland commons",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "People and Nature",
+  "issn": "25758314",
+  "publisher": "Wiley",
+  "authors": [
+   "Gareth Enticott",
+   "Tamayo Alzate",
+   "Hywel Morgan",
+   "Damian Maye",
+   "Christopher Short",
+   "Kareemah Chopra",
+   "Edward Codling"
+  ],
+  "abstract": "Context and Problem: Hefting—the traditional system of grazing that binds sheep to specific areas—has shaped the ecology and culture of UK upland commons for centuries. Yet, socio‐economic precarity and ecological pressures threaten its viability, raising questions about how these landscapes can adapt to meet ambitious nature recovery goals. Innovation and Aim: Digital agriculture offers potential solutions, with Virtual Fencing (VF) emerging as a tool to manage grazing remotely. This paper examines the consequences of ‘hacking the heft’ through VF: can technology reconfigure sheep‐land relationships without eroding cultural practices of care? Methods: We report on the largest known VF deployment with sheep in the UK: a 192‐day co‐designed experiment on an upland common involving over 100 collared animals. Through analysis of animal space‐use data and reflexive farmer interviews, we explored whether VF could re‐heft sheep, alter grazing patterns and reshape farmer‐land interactions. Findings: In general, re‐hefting was successful with VF remotely constraining grazing within a new restricted ‘virtual heft’. This new heft was generally maintained even after the VF was removed. For the farmer, VF introduced new practices of ‘constant mapping’ and strategic care, while provoking ambivalence about cultural identity and techno‐optimisation. Implications: Our findings highlight how VF could support grazing management and nature restoration in upland commons, but caution that digital agriculture intersects deeply with cultural values of belonging. Adoption will depend on balancing ecological benefits with social practices of care. Future research should examine collective VF use across upland commons for landscape‐scale conservation. Read the free Plain Language Summary for this article on the Journal blog.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70461",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70461",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70461",
+   "https://doi.org/10.1002/pan3.70461"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "virtual fencing",
+   "sheep grazing",
+   "digital agriculture",
+   "grazing management",
+   "nature recovery",
+   "animal space use",
+   "care practices",
+   "cultural identity"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7242000712",
+  "doi": "10.18203/2394-6040.ijcmph20264591",
+  "title": "Diabetes self-care practices and glycaemic control among adults with type 2 diabetes in rural Telangana: a community-based cross-sectional study",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Atul Gopal Agrawal",
+   "Dhansha Gwalani Mulchandani",
+   "Manish Kumar",
+   "Ankita Agrawal",
+   "Priyanka Shaw"
+  ],
+  "abstract": "Background: Sustained self-care is central to the control of type 2 diabetes mellitus (T2DM), but community-level evidence linking several self-care domains to glycaemic status in rural Telangana is limited. We estimated the prevalence of selected self-care practices and their association with fasting blood glucose (FBS) control. Methods: A community-based cross-sectional study (June–September 2026) enrolled 260 adults aged 30–79 years with T2DM of at least six months’ duration in Mettapally Gram Panchayat, Siddipet district, by systematic random sampling from a Jeevathalam register (N=2,235). A pretested, modified expanded Summary of Diabetes Self-Care Activities (SDSCA) questionnaire was administered by house-to-house interview. FBS from the latest laboratory report was classified as controlled (≤125 mg/dl) or uncontrolled. Associations were tested with chi-square or Fisher’s exact tests; unadjusted odds ratios (OR) are reported. Results: Mean age was 60.0 years; 60.8% were women. Good practice was reported for medication-taking by 88.5%, glucose testing as advised by 89.6%, a healthy eating plan by 70.8% and ≥30 minutes of physical activity by 46.2%. FBS was controlled in 160 participants (61.5%; 95% CI 55.5–67.2). Control was more frequent with a healthy eating plan (OR 19.25; 95% CI 9.59–38.67), ≥5 vegetable servings daily (30.15; 14.32–63.49), small frequent meals (18.84; 9.73–36.47), self-checking of glucose (28.50; 14.28–56.87), medication-taking (5.01; 2.35–10.66) and physical activity (3.75; 2.18–6.45) (all p<0.001). Conclusions: Drug-related practices were common, whereas physical activity, meal pattern and foot inspection lagged behind. Community diabetes services should add individualised lifestyle counselling, foot-care demonstrations and family-supported follow-up. These unadjusted cross-sectional associations do not establish causality.",
+  "oa_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16883/10020",
+  "pdf_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16883/10020",
+  "pdf_urls": [
+   "https://www.ijcmph.com/index.php/ijcmph/article/download/16883/10020",
+   "https://doi.org/10.18203/2394-6040.ijcmph20264591"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7242011387",
+  "doi": "10.18203/2394-6040.ijcmph20264578",
+  "title": "Patients' perception towards physiotherapy in non-traumatic musculoskeletal pain conditions in rural area: a cross-sectional study",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Rashmi Ronghe",
+   "Rajshree Chore",
+   "Pushpa R. Dhote"
+  ],
+  "abstract": "Background: Physiotherapy is used to treat impairments in muscles, bones, joints and adjacent connective tissue. There is limited published data on how patients view this treatment, especially in India. The objective of this study was to examine how patients perceive physiotherapy for non-traumatic musculoskeletal pain and the factors that shape their treatment choices. Methods: This cross-sectional questionnaire-based study was conducted on 124 patients receiving physiotherapy for non-traumatic musculoskeletal pain at a tertiary healthcare center. A custom 10-item questionnaire, scored on a 5-point Likert scale, was used to record patients' views on prior treatment, effectiveness, sustainability of benefit, affordability, the patient–therapist relationship, and their willingness to return to or recommend physiotherapy. Data were expressed as mean, standard deviation, frequency, and percentage. Results: The mean age of participants was 46.55±11.99 years, and 62.9% were women. Most participants (97.6%) had already tried some other treatment before physiotherapy. The mean baseline pain on the Numeric Pain Rating Scale was 4.85±1.21. Patients rated the guidance and attitude of their physiotherapists highest (mean 4.20±0.57), followed closely by the perceived effectiveness of physiotherapy for musculoskeletal pain (mean 4.19±0.54). The lowest-rated item was the perceived value of a multidimensional approach to pain management (mean 3.08±1.01). The overall mean score across all items was 3.96±0.34 out of 5. Conclusions: Patients undergoing physiotherapy for non-traumatic musculoskeletal pain generally view treatment favorably, particularly the relationship with their physiotherapists and the results and relief they experience. Wider, longer-term multicenter studies are needed.",
+  "oa_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16726/9966",
+  "pdf_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16726/9966",
+  "pdf_urls": [
+   "https://www.ijcmph.com/index.php/ijcmph/article/download/16726/9966",
+   "https://doi.org/10.18203/2394-6040.ijcmph20264578"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7242027768",
+  "doi": "10.18203/2394-6040.ijcmph20264573",
+  "title": "Determinants and prevalence of use of contraceptive methods among the married women (18-45 years) of rural Gurugram, India",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Shambhavi",
+   "B. S. Deswal",
+   "Shalini Ray"
+  ],
+  "abstract": "Background: Family planning is essential for promoting the well-being and autonomy of women, their families and their communities and ensuring quality of care in contraceptive services is paramount for achieving high standards of health for all. To study the determinants of prevalence of use of contraceptive methods among the married women (18-45 years) of rural field practice area of Gurugram. Methods: The study was conducted among married females of age group 18 to 45 years of age after getting informed consent from each subject. The study was conducted using two stage sampling technique through PPS (Probability Proportional to Size), in which a pre-tested, semi structured questionnaire was used with information about age, education, type of family, socio-economic status, age at first child, number of children, use of contraceptive methods, factors associated with contraceptive use. Data was coded appropriately and analyzed using SPSS version 21. Results: In this study Mean age of study population was 25.96±30.021. The majority of participants were using barrier methods mainly Condoms 80 (34.48%), followed by Sterilization that includes Tubectomy 54 (23.28%), IUCD 40 (17.24%), Pills was used by 34 (14.66%) and least used was Injectable DMPA Antara (10.34%) that was accepted by the study participants. The association of contraceptive use was significant with religion and educational status of the females in the current study. Conclusions: Contraceptive usage is very important in strengthening females and making them plan their family size.",
+  "oa_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16671/9992",
+  "pdf_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/16671/9992",
+  "pdf_urls": [
+   "https://www.ijcmph.com/index.php/ijcmph/article/download/16671/9992",
+   "https://doi.org/10.18203/2394-6040.ijcmph20264573"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W4410862323",
+  "doi": "10.1186/s40795-026-01560-5",
+  "title": "Minimum dietary diversity and associated factors among pregnant women of Chepang community in Nepal: a community-based cross-sectional study",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "BMC Nutrition",
+  "issn": "20550928",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Samundra Lagun",
+   "Krishna Prasad Sapkota",
+   "Jagat Prasad Upadhyay",
+   "Damaru Prasad Paneru"
+  ],
+  "abstract": "Adequate dietary diversity consumption during pregnancy is crucial for maternal and fetal health outcomes. Women from marginalized indigenous communities often face increased nutritional risks due to socioeconomic barriers. This study aimed to assess the magnitude of minimum dietary diversity and its associated factors among pregnant women of the Chepang community in Nepal. A community-based cross-sectional quantitative study was conducted among 281 pregnant Chepang women in Bagmati Province, Nepal from September to October 2024. Proportionate random sampling was used to select participants. Data were collected through face-to-face interviews using pretested structured questionnaires incorporating Food and Agriculture Organization (FAO)’s Minimum Dietary Diversity for Women (MDD-W) guidelines. Descriptive and inferential statistics involving univariable and multivariable logistic regression analysis were performed to identify factors associated with minimum dietary diversity. Almost one-third (33.5%, 95% CI: 28.0–39.3%) of the pregnant consumed adequate minimum dietary diversity. The mean (± SD) dietary diversity score was 3.88 (± 1.364). In multivariable analysis, women with basic or secondary education (AOR = 9.02, 95% CI: 3.23–25.18), those who consumed ≥ 4 meals per day (AOR = 2.88, 95% CI: 1.06–7.82), and those who received husband support (AOR = 10.97, 95% CI: 3.17–37.97) were significantly more likely to achieve adequate dietary diversity. The consumption of minimum dietary diversity among pregnant Chepang women was notably low. Interventions should focus on improving women’s educational status, promoting adequate meal frequency, and engaging male partners as a social determinant of dietary support to enhance nutritional outcomes in this marginalized indigenous community.",
+  "oa_url": "https://doi.org/10.1186/s40795-026-01560-5",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s40795-026-01560-5",
+   "https://www.researchsquare.com/article/rs-6733246/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-6733246/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "minimum dietary diversity",
+   "pregnant women",
+   "Chepang community",
+   "indigenous peoples",
+   "maternal nutrition",
+   "meal frequency",
+   "husband support",
+   "educational attainment"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 9
+ },
+ {
+  "id": "W7241939288",
+  "doi": "10.3390/healthcare14234136",
+  "title": "Perceived Barriers to Healthcare Access and Sociodemographic Differences Among Chinese Survey Respondents: A Secondary Cross-Sectional Analysis of CSS 2023 Data",
+  "date": "2026-11-30",
+  "year": "2026",
+  "journal": "Healthcare",
+  "issn": "22279032",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Hao Wei",
+   "Hao Wu"
+  ],
+  "abstract": "Objective: This study aimed to describe the distribution and severity of five self-reported barriers to healthcare access and to examine their associations with sociodemographic characteristics among respondents included in the 2023 Chinese Social Survey. Methods: The study was a secondary cross-sectional analysis of data derived from the 2023 Chinese Social Survey (CSS 2023), with a total of 9582 respondents included. The Mann–Whitney U test and Kruskal–Wallis test were employed to examine differences in the severity of five types of barriers to healthcare access (too far to clinic/hospital, long appointment wait time for consultation or surgery, long queue wait time, high medical cost, and low medical level) across different groups. Spearman correlation analysis was conducted to explore interrelationships among these barriers. Binary logistic regression was used to examine adjusted associations between sociodemographic characteristics and each type of barrier. Results: Among respondents in the analytical sample, “high medical cost” was the most frequently reported barrier (73.35%), with 48.39% reporting moderate-to-severe levels. Women reported higher severity for “too far to clinic/hospital” and “long queue wait time” (p < 0.05). Older adults reported higher severity for “high medical cost”, whereas younger individuals reported higher severity for time-related barriers (p < 0.05). In the exploratory logistic models, non-agricultural workers (vs. agricultural) had lower adjusted odds of reporting distance-related barriers (adjusted OR = 0.76, 95% CI: 0.68–0.86) but higher odds of reporting long queue wait times (adjusted OR = 1.24, 95% CI: 1.10–1.39). Female sex was associated with higher odds of reporting distance barriers (adjusted OR = 1.11, 95% CI: 1.02–1.20), while high education was associated with lower odds of reporting high medical costs compared with low education (adjusted OR = 0.81, 95% CI: 0.69–0.95). Spearman correlation revealed the strongest association between “long appointment wait time” and “long queue wait time” (ρ = 0.697, p < 0.001). Conclusions: Respondents reported barriers across several domains, with high medical cost being the most prominent. Age, educational level, occupation type, and medical insurance were associated with these barriers. Future policy considerations may include comprehensive strategies, including improving medical insurance, optimizing patient flow, strengthening primary healthcare allocation, and implementing population-specific interventions; however, these strategies were not evaluated in the present study.",
+  "oa_url": "https://doi.org/10.3390/healthcare14234136",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/healthcare14234136"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 9
  },
  {
   "id": "W7241600343",
