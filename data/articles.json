@@ -124,6 +124,820 @@
   "relevance": 21
  },
  {
+  "id": "W7242468463",
+  "doi": "10.1108/jadee-04-2026-0253",
+  "title": "When credit alone is not enough: institutional coordination failures in India’s microfinance sector and lessons for knowledge-finance integration",
+  "date": "2026-12-04",
+  "year": "2026",
+  "journal": "Journal of Agribusiness in Developing and Emerging Economies",
+  "issn": "20440839",
+  "publisher": "Emerald Publishing Limited",
+  "authors": [
+   "Kush Bharadwaj",
+   "Robert Strong",
+   "Shahriar Kibriya"
+  ],
+  "abstract": "Purpose This paper examines why financial access fails to translate into livelihood improvement for rural agricultural borrowers in India’s microfinance sector, and develops a diagnostic framework proposing institutional coordination as the operative mechanism. Design/methodology/approach A triangulated mixed-methods design combines sector-level Ordinary Least Squares and ridge regressions using annual data (2000–2024), institutional documents from the Reserve Bank of India, NABARD, SIDBI, Sa-Dhan and MFIN, three expert focus groups (n = 38) in Madhya Pradesh, Uttar Pradesh and Bihar, and three key informant interviews. Findings Rural branch expansion and a higher share of women borrowers are associated with lower operational costs, which participants attribute to mature Self-Help Group networks and group obligation norms, respectively. Digital adoption is non-significant in the full ridge specification, which practitioners attribute to limited advisory capacity. Non-performing assets appear to function as systemic stress indicators rather than linear cost drivers. Research limitations/implications Sector-level annual data limit causal identification. Future research should test the framework’s predictions using institutional panel data, including in Sub-Saharan Africa and Southeast Asia. Originality/value This paper is, to our knowledge, among the first to apply agricultural knowledge and innovation systems (AKIS) theory to microfinance, developing the AKIS-MFI Convergence Framework as a conceptual and diagnostic tool that treats operational efficiency as a product of coordination quality rather than individual input levels.",
+  "oa_url": "https://doi.org/10.1108/jadee-04-2026-0253",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1108/jadee-04-2026-0253"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 48
+ },
+ {
+  "id": "W7242430748",
+  "doi": "10.1071/pu26001",
+  "title": "The impact of guaranteed income on food security: findings from a randomised controlled trial in Los Angeles, California, USA",
+  "date": "2026-12-04",
+  "year": "2026",
+  "journal": "Public Health Research & Practice",
+  "issn": "22042091",
+  "publisher": "Sax Institute",
+  "authors": [
+   "Stacia West",
+   "Amy Castro",
+   "Nidhi Tandon",
+   "Loraine Ho",
+   "Bo-Kyung Elizabeth Kim"
+  ],
+  "abstract": "Objectives To determine the impact of recurring unconditional cash transfers or guaranteed income on household food insecurity. Methods This two-arm randomised controlled trial was conducted in Los Angeles, California, USA, from January 2022 to March 2023. Treatment group members (n = 3202) received guaranteed income payments of US$1000 per month over 12 months. Control group members (n = 4992) received no intervention. Data were collected across four waves starting before randomisation and ending 6 months after payments concluded. The primary outcome variable was household food insecurity. Results Compared with control group members, guaranteed income recipients were significantly less likely to report an inability to eat preferred foods (18.1to 54.3%), having to eat unwanted foods (17.4 to 49.9%) and having to eat less food (30.3 to 56.2%) due to material hardship. Effects appear strongest at 6 months after receiving guaranteed income. Conclusions This study demonstrates a causal relationship between receipt of guaranteed income over 12 months and improved food security. Public health institutions may consider the inclusion of guaranteed income programs to reduce hunger and improve food security, potentially leading to an increase in positive health behaviours and reductions in health problems.",
+  "oa_url": "https://doi.org/10.1071/pu26001",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1071/pu26001"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7242457381",
+  "doi": "10.1038/s44264-026-00208-y",
+  "title": "Farm typologies and socio-economic determinants of soil testing and agricultural input use in Fiji",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "npj Sustainable Agriculture",
+  "issn": "27319202",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Francesco Tacconi",
+   "Diogenes Luis Antille",
+   "Timothy Stewart",
+   "Maria Narayan",
+   "Marta Monjardino"
+  ],
+  "abstract": "Soil degradation represents a major threat to agricultural systems in Fiji and across the South Pacific Islands. Sustainable soil management, including soil testing and appropriate input use, is crucial to maintaining soil fertility and ensuring food and nutrition security, and rural livelihoods. Here, we analyse 1222 farmers across Fiji to investigate the determinants of soil testing and input adoption, and to develop farm typologies based on input adoption levels and farmer characteristics. Our results show that while input adoption, whether mineral or organic fertilisers, is common, soil testing remains modest. Market orientation and crop type emerge as major drivers of input adoption, while soil testing plays a more selective role, influencing the adoption of organic amendments and lime rather than overall input use. Input decisions are not independent, reflecting complementarities between mineral fertilisers and substitution patterns among organic inputs. Together, these findings underscore that adoption is shaped not only by technical considerations, but importantly by market access, cropping systems and information constraints. Strengthening soil diagnostics and tailoring extension services to different farm types represent key opportunities to improve input decision quality, with implications for soil security, and therefore productivity and food security across the South Pacific.",
+  "oa_url": "https://www.nature.com/articles/s44264-026-00208-y.pdf",
+  "pdf_url": "https://www.nature.com/articles/s44264-026-00208-y.pdf",
+  "pdf_urls": [
+   "https://www.nature.com/articles/s44264-026-00208-y.pdf",
+   "https://doi.org/10.1038/s44264-026-00208-y"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 46
+ },
+ {
+  "id": "W7242474994",
+  "doi": "10.1371/journal.pone.0364284",
+  "title": "Provincial, cantonal, gender, and professional differences in private medical consultation fees in ecuador: Insights from the 2024 National survey of medical fees",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "PLoS ONE",
+  "issn": "19326203",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Esteban Ortiz‐Prado",
+   "Lissette Carolina Villacreses-Brito",
+   "Ana F. Garcés-García",
+   "Camila D. Mosquera-Hidalgo",
+   "María V. Medina-Guevara",
+   "Camila A. Iglesias-González",
+   "Jorge Vásconez-González",
+   "Isaac A. Suárez-Sangucho",
+   "María P. Avila-Córdova",
+   "Anthony S. Vallejo-Guerra",
+   "Juan S. Izquierdo‐Condoy"
+  ],
+  "abstract": "Background Ecuador’s healthcare system has undergone substantial reforms since 2008 to expand universal access. However, geographic, gender, and socioeconomic disparities persist. Consultation fees are the price users pay at the point of service and therefore shape financial access to private care, particularly for the uninsured. This study investigates how initial consultation fees charged by private healthcare providers vary across Ecuadorian provinces and cantons, and examines their associations with physician subspecialization, international training, gender, age, and medical specialty. Methods A national telephone-based survey of physicians was conducted between February and June 2025 (N = 897) using convenience sampling. To approximate representativeness, responses were weighted based on the provincial distribution of specialists. Descriptive statistics, Welch’s t-tests, and two-way ANOVAs were employed to evaluate differences in fees across subgroups. Results Mean consultation fees of private providers in Ecuador differed markedly across provinces, ranging from USD 23.40 in Sucumbíos to USD 64.67 in Guayas, with urban provinces consistently reporting higher fees. Physicians with subspecialty training charged approximately 17% higher mean consultation fees than those without subspecialty training (USD 47.10 vs. USD 40.26; p < 0.001), while physicians with international training charged approximately 25% higher mean fees than those trained exclusively in Ecuador (USD 46.46 vs. USD 37.14; p < 0.001). Descriptive comparisons showed higher mean consultation fees among women in anesthesiology (+36%) and neurology (+15%), and lower mean fees in cardiology (−21%) and orthopedic surgery (−11%). A significant age–gender interaction (p = 0.017) revealed that women charged higher fees during the early-career stage (25–34 years) and again in late career (55 + years) compared to men. At the city level, the highest consultation fees were reported in Manta (USD 100) and Samborondón (USD 82.22), while the lowest fees were observed in Baños (USD 10) and Ibarra (USD 16.67). Conclusion Private consultation fees in Ecuador differ by province and canton, professional profile, and gender, with direct implications for financial access to care. These patterns mirror broader Latin American trends and underscore the need for evidence-based policies that promote equitable access to healthcare. Strategies may include rural physician incentives, fee transparency and gender equity mechanisms, and structured integration of foreign-trained professionals.",
+  "oa_url": "https://doi.org/10.1371/journal.pone.0364284",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pone.0364284"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 41
+ },
+ {
+  "id": "W7215087123",
+  "doi": "10.1177/10591478261516203",
+  "title": "EXPRESS: Operations Management Models for Alleviating Farmer Poverty: Economic and Technological Interventions",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Production and Operations Management",
+  "issn": "10591478",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Christopher S. Tang",
+   "Prashant Chintapalli",
+   "Corinna Wong E."
+  ],
+  "abstract": "In 2015, United Nations member countries committed to achieving 17 Sustainable Development Goals (SDGs) for people, planet, prosperity, peace, and partnership by 2030. However, progress has been slow, reflecting the inherent complexity of these goals and the challenges of designing and implementing effective policies to achieve them. By identifying synergies between various key SDGs and farmer welfare, this paper examines recent Operations Management (OM) models that support governmental and organizational efforts in designing effective economic and technological interventions aimed at mitigating poverty among smallholder farmers. Specifically, we explore economic interventions such as price and cost subsidies and minimum support prices, along with technological interventions, including market price information dissemination via mobile phones, online knowledge-sharing platforms, precision agriculture, and digital microloans. Furthermore, we highlight several research opportunities in this domain.",
+  "oa_url": "https://doi.org/10.2139/ssrn.7549438",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.2139/ssrn.7549438"
+  ],
+  "oa_status": "green",
+  "cited_by": 0,
+  "keywords": [
+   "smallholder farmers",
+   "Sustainable Development Goals",
+   "price subsidies",
+   "cost subsidies",
+   "minimum support price",
+   "precision agriculture"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7242397721",
+  "doi": "10.70267/fer.v3n7.131140",
+  "title": "How Can Farmers Share in the Digital Dividend? An Empirical Study of Digital Village Development and Farmers’ Income Gains",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Financial economics research.",
+  "issn": "30063655",
+  "publisher": "Zeus Press",
+  "authors": [
+   "Sirui Su",
+   "Birendra Kumar Yadav; ZaforUllah Chowdhury; Shamsun Nahar; Mizanur Rahman",
+   "Shengpei Zhang",
+   "Siqi Yin",
+   "Xuzhe Kan"
+  ],
+  "abstract": "This study examines how digital village development affects farmers' income gains and whether its benefits are distributed evenly. Drawing on information asymmetry and transaction cost theories, we analyze 1,020 valid household questionnaires collected through multistage sampling in 120 administrative villages across five cities in Liaoning Province. The analysis uses linear regression, instrumental-variable estimation, mediation and moderation tests, and subgroup regressions. The results indicate a positive association between digital village development and perceived income gains (coefficient = 0.499), which remains statistically significant after the endogeneity adjustment. Information access, external openness, and industrial integration act as positive mediators, with the weakest indirect association occurring through industrial integration. Entrepreneurial activity and production efficiency positively moderate the relationship. The estimated coefficient for men is 54.5% higher than that for women, while the coefficient for Yingkou is nearly five times that for Shenyang. These results suggest that distributing the digital dividend more widely requires progress in infrastructure, skills training, and institutional innovation. Improving digital literacy, strengthening benefit-sharing arrangements along agricultural value chains, and making support policies more inclusive are particularly important.",
+  "oa_url": "https://journals.zeuspress.org/index.php/FER/article/download/2074/1855",
+  "pdf_url": "https://journals.zeuspress.org/index.php/FER/article/download/2074/1855",
+  "pdf_urls": [
+   "https://journals.zeuspress.org/index.php/FER/article/download/2074/1855",
+   "https://doi.org/10.70267/fer.v3n7.131140"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 39
+ },
+ {
+  "id": "W7242481515",
+  "doi": "10.3390/agriculture16232671",
+  "title": "Life Cycle Assessment of Flax: How Allocation and Harvesting Techniques Alter Carbon Footprints in Poland",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Agriculture",
+  "issn": "20770472",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Wanda Różańska",
+   "Grzegorz Oleszak"
+  ],
+  "abstract": "Accelerating the transition to a bioeconomy requires low-emission cropping systems, yet the environmental tradeoffs associated with multifunctional crops such as flax (Linum usitatissimum L.) remain poorly quantified within diverse management frameworks and methodologies. This paper fills a significant knowledge gap by developing a comprehensive life cycle assessment and carbon footprint framework adapted to Central European agroecosystems to assess the environmental profiles of two flax cultivation uses, focusing on seed and fiber production. Within the seed framework, the analysis is segmented into certified seed production, breeding material, and oil-use seeds, while the fiber production track integrates four distinct harvesting systems as key experimental variables. Studies showed that the life cycle of oil flax has a significantly smaller environmental footprint than that of fiber flax, translating into a reduction of 1.32 kg of carbon dioxide equivalent per kilogram of seeds. Furthermore, within the system boundaries excluding co-product allocation, cultivating flax for fiber reduced total greenhouse gas emissions by 79.5–84.7% compared to cultivating fiber flax cultivars for seed (0.338–0.452 vs. 2.211 kg CO2-eq), whereas within the fiber path itself, switching from traditional specialized pulling to single-stage combine harvesting increased total emissions by 33.8%, demonstrating that technological lock-ins significantly impact agronomic sustainability. Quantitative trade-offs revealed that although combine harvesting optimized straw yields by delivering an average multi-product yield of 5.10 tons per hectare, it introduced environmental penalties due to higher fuel consumption. Going beyond conventional system boundaries, the study then applied a multi-fraction allocation framework accounting for seed, technical seed, and straw to evaluate the entire crop life cycle. Crucially, incorporating this comprehensive crop management and multi-fraction allocation of all products mitigated the calculated ecosystem impact by up to 60% for oil cultivation and 14–24% for fiber flax cultivation. These insights provide a scalable methodological roadmap and practical guidelines for optimizing niche crop value chains within European green agriculture policies, demonstrating that comprehensive crop management can transform flax cultivation into a highly sustainable and efficient climate change mitigation solution.",
+  "oa_url": "https://doi.org/10.3390/agriculture16232671",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/agriculture16232671"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7242515166",
+  "doi": "10.1177/23939575261508320",
+  "title": "Digital Financial Inclusion and Women’s Entrepreneurial Well-being in an Emerging Economy: The Roles of Financial Literacy and Institutional Trust",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Journal of Entrepreneurship and Innovation in Emerging Economies",
+  "issn": "23939575",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Sha Hussain Yacob Khan",
+   "A. Ramani Mabel",
+   "Sadasivam K",
+   "A. Rajeswari"
+  ],
+  "abstract": "This study examines the relationship between digital financial inclusion (DFI) and the quality of life (QoL) of women micro-entrepreneurs in an emerging economy context, with particular attention to the mechanisms through which such effects operate. Although DFI is widely promoted as a pathway to inclusive development, there remains limited empirical evidence on whether digital access translates into broader well-being outcomes among rural entrepreneurs. Addressing this gap, the study explores the mediating roles of financial literacy and institutional trust. The analysis draws on primary survey data from 486 women micro-entrepreneurs in rural Tamil Nadu, India, complemented by 32 qualitative interviews. Using partial least squares structural equation modelling, the study estimates both direct and indirect relationships. The findings indicate that DFI is positively associated with QoL, with a substantial proportion of this relationship operating through indirect pathways. Financial literacy emerges as the stronger mediator, while institutional trust also plays a significant role. The results further reveal variation across groups, with stronger literacy effects among more highly educated women and stronger trust effects among those operating relatively larger enterprises. Taken together, the study contributes to the literature on entrepreneurship and inclusive development by advancing a mechanism-based understanding of how digital financial innovation shapes well-being outcomes in emerging economies. The findings suggest that expanding access alone may be insufficient, and that policy efforts should also focus on strengthening financial capability and trust in formal financial systems.",
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/23939575261508320?download=true",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/23939575261508320?download=true",
+  "pdf_urls": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/23939575261508320?download=true",
+   "https://doi.org/10.1177/23939575261508320"
+  ],
+  "oa_status": "bronze",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7242428252",
+  "doi": "10.1007/s42452-026-09981-4",
+  "title": "Triangulation of thirty years meteorological trends and smallholder perceptions of climate variability in Debark and Janamora districts of Northwestern Ethiopia",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Discover Applied Sciences",
+  "issn": "30049261",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Muhammed Adem",
+   "Aderajew Gebrie",
+   "Gizachew Damtie",
+   "Negusie Abuhay",
+   "Yemsrach Dessalegne"
+  ],
+  "abstract": "Climate change is a significant threat to Ethiopian agriculture, directly hindering the rain-fed farming systems that support the majority of smallholder farmers. Aligning meteorological data with farmers’ perceptions is essential for the successful implementation of adaptation policies. This study aimed to triangulate three decades of meteorological trends with smallholder farmers’ perceptions of climate variability in the Debark and Janamora districts, in order to assess the extent to which instrumental climate records and lived farmer experience align. This study investigated the relationship between scientific meteorological data and smallholder farmers’ lived experiences in the Janamora and Debark districts of the North Gondar Zone, Northwestern Ethiopia. Using 30 years (1993–2022) of gridded climate data from the Ethiopian Meteorological Institute and survey data from 400 households, the study employed the Mann-Kendall test, Sen’s slope estimator, and the Standardized Precipitation Index (SPI). Results reveal a significant warming trend, with annual mean temperatures increasing by 0.0824 °C/year in Debark and 0.0972 °C/year in Janamora. Conversely, total annual rainfall showed a non-significant upward trend characterized by high inter-annual variability and seasonal shifts in onset and cessation; these findings align with farmers’ perceptions of irregular rainfall distribution. The Standardized Precipitation Index (SPI) further revealed recurrent moderate-to-severe drought episodes interspersed with occasional wet years in both districts, with no consistent long-term drying or wetting trend, indicating that unpredictable rainfall timing and frequent drought occurrence, rather than a permanent decline in total rainfall, pose the primary climate risk. The study found that erratic rainfall and seasonal variability pose significant risks to food availability and household resilience. To enhance food security, the study recommends providing tailored climate information and training in climate-smart agriculture and water harvesting. Strengthening rural infrastructure and diversifying livelihoods into off-farm activities are also essential to reduce smallholder vulnerability to these documented climatic shifts.",
+  "oa_url": "https://doi.org/10.1007/s42452-026-09981-4",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s42452-026-09981-4"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7242379711",
+  "doi": "10.3390/applbiosci5040128",
+  "title": "Integrating AI, Phenomics, and Genomics in Fruit Production: Opportunities, Bottlenecks, and the Path to Field Deployment",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Applied Biosciences",
+  "issn": "28130464",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Mehedi Hasan Faruq",
+   "Kazi Md Younus Tanim",
+   "Md Mohyminul Islam Rahat",
+   "Nusrat Jahan Methela",
+   "Amit Ghimire",
+   "Yoon-Ha Kim",
+   "Mohammad Shafiqul Islam"
+  ],
+  "abstract": "Global fruit production is increasingly challenged by climate variability, labor shortages, resource limitations, and the growing demand for nutritional quality. Recent advances in digital agriculture, genomics, phenomics, and postharvest science are transforming modern fruit production and creating new opportunities for sustainable fruit systems. The primary contribution of this review lies in its specific emphasis on the critical integration of AI, high-throughput phenomics, and genomics to bridge the gap between laboratory research and practical field deployment in fruit crops. This review synthesizes progress in AI-enabled precision orchard management, genome-assisted crop improvement, climate-resilient production strategies, sustainable postharvest innovations, nutritional biofortification, and high-throughput phenomics integrated with multi-omics. Together, these advances are accelerating trait discovery, improving yield prediction, strengthening stress resilience, enhancing fruit quality and shelf life, and reducing losses across the value chain. Furthermore, this review critically evaluates the primary technical and practical limitations identified in the current literature, including AI model transferability, phenotyping bottlenecks, high equipment costs, and regulatory barriers that hinder large-scale adoption. Future advances will depend on interdisciplinary frameworks that connect phenomics, breeding, orchard management, postharvest innovation, and nutrition to build climate-smart, resilient, and sustainable fruit production systems.",
+  "oa_url": "https://doi.org/10.3390/applbiosci5040128",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/applbiosci5040128"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7242396537",
+  "doi": "10.17148/ijarcce.2026.151213",
+  "title": "SMART AGRICULTURAL ADVISORY AND ASSISTANCE SYSTEM",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "IJARCCE",
+  "issn": "22781021",
+  "publisher": "",
+  "authors": [
+   "Ananya S D",
+   "Gargi Manjunath",
+   "Vijaya S C"
+  ],
+  "abstract": "Farmers may need to consult several sources when crop symptoms appear, weather conditions shift, or information about agricultural support is required. This paper describes a web application that makes selected services available through a common interface. The system covers Paddy, Ragi, Coconut and Banana. Kindwise Crop Health is used to analyse Paddy and Banana images, Plant.id processes Ragi images, and a locally integrated TensorFlow model is used for Coconut. The AI Advisory module handles questions through the Groq API, while the weather module obtains information from OpenWeather. The application is implemented with React.js, Node.js and Express.js; MongoDB stores persistent data, and JSON Web Tokens (JWT) provide authentication. The interface supports English, Kannada, Tamil and Telugu. Project tests examined the crop-specific service integrations and the storage of diseasescan records. The returned outputs provide an initial indication only and are not a substitute for expert diagnosis or verified agricultural advice.",
+  "oa_url": "https://doi.org/10.17148/ijarcce.2026.151213",
+  "pdf_url": "https://doi.org/10.17148/ijarcce.2026.151213",
+  "pdf_urls": [
+   "https://doi.org/10.17148/ijarcce.2026.151213"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7242487183",
+  "doi": "10.3390/systems14121562",
+  "title": "Effects of Policy Mixes on Smallholder Green Production Under Enterprise-Led Contract Farming: A System Dynamics Analysis of China’s Rice Sector",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Systems",
+  "issn": "20798954",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Andi Cao",
+   "Houjian Li",
+   "Hengsong Liao",
+   "Xiang Feng",
+   "Zikang Wang",
+   "Longwei Li",
+   "Jie Shi",
+   "Zhuo Zhang"
+  ],
+  "abstract": "In agricultural systems dominated by smallholders, promoting green production through effective organizational mechanisms and policy mixes is a key challenge for agricultural green transition. Focusing on China’s rice sector, this study uses representative cases to identify how enterprise-led contract farming promotes smallholder green production and develops a system dynamics model to simulate the long-term effects of alternative policy mixes. The model passes the relevant validity assessments and sensitivity tests. Scenario simulations further indicate substantial differences in long-term system performance across policy mixes. Compared with the baseline, realistic, and enterprise-oriented policy mixes, the farmer-oriented, direct incentive, and full-enhancement policy mixes generate more favorable outcomes in terms of green production behavior, contract farming coverage, and ecological pressure. The additional gains from the full-enhancement policy mix relative to the direct incentive policy mix are limited, suggesting that stronger overall policy intensity does not necessarily produce proportionate improvements. The no-enterprise-led-contract-farming counterfactual also produces a less favorable long-term trajectory for green production behavior and ecological pressure. These findings contribute to understanding how enterprise-led contract farming interacts with policy mixes and provide a dynamic basis for improving policy mix design for rice smallholder green production.",
+  "oa_url": "https://doi.org/10.3390/systems14121562",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/systems14121562"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W4414227754",
+  "doi": "10.1057/s41599-026-09692-6",
+  "title": "Belonging at the margins: an intersectional analysis of girls’ educational experiences in rural India",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Humanities and Social Sciences Communications",
+  "issn": "20551045",
+  "publisher": "Palgrave Macmillan",
+  "authors": [
+   "Ananya Tiwari"
+  ],
+  "abstract": "What does it mean for marginalized adolescent girls in India to belong in school? This study explores how girls attending Kasturba Gandhi Balika Vidyalayas (KGBVs)—residential public schools for historically underrepresented communities—conceptualize and experience school belonging. Using qualitative data from focus group discussions with 60 girls in the Mewat district of Haryana, India, this research examines belonging not as a universal psychological state but as a situated, intersectional phenomenon that is shaped by gender, caste, class, religion, and spatial dynamics. Integrating psychological theories of belonging with Antonsich’s (2010) five-dimensional framework, the analysis reveals how school belonging emerges through emotional connection, aspirational identity, and spatial safety, while simultaneously being constrained by structural inequalities in girls’ homes and communities. Four central themes are developed: (a) emotional and relational anchors, (b) aspirations, freedom and contours of belonging, (c) spatial belonging, and (d) the politics of inclusion and exclusion. Findings underscore the need to move beyond individualized understandings of belonging and instead examine how it is produced through both personal narratives and social hierarchies. This study contributes to a growing literature that centers intersectionality and lived experience in understanding educational belonging and calls for context-sensitive research, policy, and practice to foster equitable schooling environments for populations at the margins.",
+  "oa_url": "https://doi.org/10.1057/s41599-026-09692-6",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1057/s41599-026-09692-6",
+   "https://www.researchsquare.com/article/rs-7023752/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-7023752/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 3,
+  "keywords": [
+   "school belonging",
+   "intersectionality",
+   "caste",
+   "gender",
+   "class",
+   "spatial belonging",
+   "emotional connection",
+   "aspiration"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7242393705",
+  "doi": "10.1371/journal.pgph.0007691",
+  "title": "Mental health experiences and coping among rural female sex workers using PrEP: A qualitative study",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "PLOS Global Public Health",
+  "issn": "27673375",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Lydia Jacenta Nakiganda",
+   "David Musoke Serwadda",
+   "Jeremiah Mulamba Bazaale",
+   "Andrew Mujugira"
+  ],
+  "abstract": "Female sex workers (FSWs) in East and Southern Africa face disproportionate HIV and mental health burdens due to poverty, stigma, and violence. Although pre-exposure prophylaxis (PrEP) reduces HIV acquisition risk, mental health challenges may undermine adherence and retention. This qualitative study explored the mental health experiences and coping strategies of FSWs using oral PrEP in a rural Ugandan fishing community. We conducted in-depth interviews with FSWs aged 18 years or older who had used oral PrEP for at least 12 months and reported exchanging sex with a man for money or gifts in the preceding month. Interviews explored PrEP use, mental health and social challenges, and their influence on PrEP adherence and continuation. Data were audio-recorded, transcribed verbatim, and analyzed thematically. Four themes emerged. First, the psychological burden of sex work included emotional and moral distress, sleep disturbances, persistent cognitive preoccupation, and survival anxiety associated with inconsistent income. Second, physical violence and economic exploitation generated chronic fear, while sexual violence resulted in lasting trauma. Third, stigma, discrimination, and social exclusion contributed to internalized shame, concealment of sex work, and further marginalization. Fourth, coping strategies included alcohol use to manage emotional distress and peer support for solidarity and mutual understanding, while religious faith and personal determination fostered resilience. Overall, the mental health of rural FSWs using oral PrEP was adversely affected by stigma, discrimination, violence, and poverty. Integrated, peer-led, trauma-informed mental health and PrEP services, alongside violence prevention and economic empowerment interventions, are needed to improve mental well-being and support effective PrEP use among this marginalized population.",
+  "oa_url": "https://doi.org/10.1371/journal.pgph.0007691",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pgph.0007691"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7242421571",
+  "doi": "10.1016/j.actpsy.2026.108268",
+  "title": "Traditional meal structure as a potential behavioural architecture for healthy eating: A cross-sectional study of 10,000 Japanese adults",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Acta Psychologica",
+  "issn": "00016918",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Shuhei Nomura",
+   "Marina Yamagishi",
+   "Tao Yu",
+   "Santosh Kumar Rauniyar",
+   "Akifumi Eguchi",
+   "Daisuke Yoneoka",
+   "Yuta Tanoue",
+   "Takayuki Kawashima",
+   "Naoko Yamamoto",
+   "Shoichiro Tsugane"
+  ],
+  "abstract": "Rationale Dietary diversity is associated with nutritional adequacy and health outcomes, yet how meal structure relates to diversity and dietary self-appraisal remains unclear. Objective We examined whether adherence to washoku—the traditional Japanese meal format of ichiju-sansai (rice, soup, and three side dishes)—is associated with food-group consumption frequency, perceived alignment with World Health Organization (WHO) healthy diet principles, and self-rated health among Japanese adults. Methods We conducted a cross-sectional study of 10,000 Japanese adults aged 20 years and older, recruited through an online panel in January–February 2026 using quota sampling matched to 2020 Census distributions. Washoku frequency was assessed on a five-point scale. Outcomes included food-group consumption frequency (summed 14-item score, range 14–70), perceived alignment with WHO healthy diet principles (four self-assessment items, range 4–20), and self-rated health. Multivariable linear regression adjusted for sociodemographic and behavioural factors, and exploratory structural equation modelling assessed mediation pathways. Results Only 12.6% of participants adhered to this format daily, with lower adherence among younger adults and single-person households. Higher adherence was associated with greater food-group consumption frequency (standardised β = 0.472, 95% confidence interval 0.455–0.488), greater perceived alignment with WHO principles (β = 0.328, 0.309–0.347), and better self-rated health (β = 0.191, 0.171–0.210). In exploratory structural equation modelling, food-group consumption frequency and perceived WHO principle alignment statistically accounted for 62.9% (54.1–71.8) of the total effect on self-rated health. Conclusions Traditional meal structures may function as culturally embedded behavioural architecture associated with food-group consumption frequency and perceived alignment with WHO principles. Longitudinal studies with objective dietary assessment should test whether promoting meal format improves population dietary quality.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0001691826020706/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0001691826020706/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0001691826020706/pdf",
+   "https://doi.org/10.1016/j.actpsy.2026.108268"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7242480954",
+  "doi": "10.3389/fenvs.2026.1967276",
+  "title": "A parsimonious assessment of carbon stock in an urban food forest in Harare, Zimbabwe",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Frontiers in Environmental Science",
+  "issn": "2296665X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Geoffrey Mukwada"
+  ],
+  "abstract": "Hitherto, the role of urban Food Forests (UFFs) in the provision of ecosystem services has received little scholarly attention, particularly in the Global South. What remains largely unknown is the contribution of UFFs to carbon stocks, a field that has remained the purview of scientists. This paper argues that participatory approaches involving urban forest farmers could be adopted to assess carbon stocks in backyard gardens and orchards through parsimonious methods based on simple implements and instruments. The paper is centred on a single-site case study involving 18 trees that were situated in an UFF and is meant to provide a snapshot analysis of how Carbon Stock can be assessed in an UFF. Metric data on height, crown diameter, bifurcation and girth for ten fruit tree species and one herbaceous plant were collected from an UFF in Harare in Zimbabwe, using a measuring stick and a measuring tape, while data on wood density, root-to-shoot ratio and carbon fractions for the species were collected from secondary sources. The metric data were used to calculate Above Ground Biomass (AGB) based on species allometric equations, a non-destructive biomass measurement approach. The results were used to compute Below Ground Biomass (BGB). The Carbon Stock held in the UFF was then calculated from the total biomass obtained from aggregated ABG and BGB values, using species’ carbon fractions. The results indicate that the UFF holds about 15 tons per hectare of Carbon Stock. Multiple Regression Analysis revealed that Diameter at Breast Height (DBH) is the main determinant of the Carbon Stock in the UFF (p < 0,05). From the findings of this study, it can be concluded that the establishment of UFFs could enhance carbon stocks to levels that are comparable to those of Miombo Woodland Savanna or even outperform these woodlands in some locations. Based on these results, the paper concludes that UFFs are not only important for urban food security but also for mitigating climate change through carbon sequestration. Therefore, the results have important implications for participatory approaches in carbon stock assessment in urban environments as well as for climate change mitigation.",
+  "oa_url": "https://doi.org/10.3389/fenvs.2026.1967276",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fenvs.2026.1967276"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7242501334",
+  "doi": "10.1080/28355245.2026.2771616",
+  "title": "A pilot study examining the impact of a remote intensive 6-week nutrition education program (PREPARE) on maternal and infant dietary diversity, and health literacy of women in Ghana",
+  "date": "2026-12-03",
+  "year": "2026",
+  "journal": "Health Literacy and Communication Open",
+  "issn": "28355245",
+  "publisher": "Taylor & Francis",
+  "authors": [
+   "Ruthfirst E. A. Ayande",
+   "Gloria Ethel Otoo",
+   "Jessica Pearlman",
+   "Sarah Gonzalez-Nahm",
+   "Elena T. Carbone"
+  ],
+  "abstract": "Background Maternal and child health services improve health literacy (HL), birth outcomes, and infant feeding in the postpartum period. However, disruptions caused by COVID-19-related restrictions altered mothers’ dietary and lifestyle habits and limited access to healthcare services, necessitating enhanced telehealth nutrition education (NE) programs. Methods This was a remote, quasi-experimental study assessing the impact of an intensive 6-week NE program on maternal and infant dietary diversity (DD) and HL among women. Ghanaian women who had children 0–15 months old between July 2021 and January 2022 for an initial phase of the project were invited to participate in the program in the second phase of the project between January 2023 and July 2023. The six modules delivered covered DD for both mothers and infants, minimum meal frequency for infants, trusted sources of health information, and sample recipes for infants. Maternal (DD-W) and infant DD were assessed using the Food and Agriculture Organization/World Health Organization DD scale of 10 food groups for women and 7 food groups for infants. HL was assessed using the All Aspects of Health Literacy Scale (AAHLS). Throughout the study, mothers had the opportunity to ask questions and make suggestions about the modules. A linear mixed model was used to assess changes in infant and maternal DD over the course of the intervention. The study was registered on clinicaltrials.gov, registration number: NCT05677087. Results A total of 65 mother-infant dyads (mean infant age 26.0 ± 3.8 months) began the intervention at baseline (week 1). We observed statistically significant increases in infant DD and DD-W over the intervention period. Compared to baseline, infant DD scores at week 6 were 0.78 food groups higher (SE = 0.17), adjusted for DD-W, maternal education, infant age, and infant sex. Compared to baseline scores, DD-W scores at week 6 were 0.71 food groups higher (SE = 0.21). Maternal AAHLS scores at week 2 were 0.25 points higher (SE = 0.12), adjusted for maternal age and maternal education. Conclusion Intensive remote NE programs are useful for improving maternal and infant DD and maternal HL. Additional research is needed to further optimize remote education through other platforms, particularly for individuals with limited internet access.",
+  "oa_url": "https://doi.org/10.1080/28355245.2026.2771616",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1080/28355245.2026.2771616"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 9
+ },
+ {
+  "id": "W7242370458",
+  "doi": "10.1002/jid.70130",
+  "title": "Weathering the Cuts: Public Food Procurement and Family Farmers' Income Under Brazil's Food Acquisition Program",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Journal of International Development",
+  "issn": "09541748",
+  "publisher": "Wiley",
+  "authors": [
+   "Kalinca Léia Becker",
+   "Lauana Rossetto Lazaretti",
+   "Jéssica Antunes de Oliveira"
+  ],
+  "abstract": "Rural poverty remains a persistent challenge across the Global South, where structural barriers often prevent smallholder farmers from accessing stable markets. Public Food Procurement (PFP) programs, which purchase food from family farmers for distribution to vulnerable populations, have been promoted as a tool to raise rural incomes while strengthening food security. This study examines the income effects of Brazil's Food Acquisition Program (PAA) for municipalities that joined the program between 2015 and 2019—a period marked by substantial budget retrenchment following the country's fiscal and political crisis. Using data on extremely poor families from the Unified Registry for Social Programs (Cadastro Único) and the staggered difference‐in‐differences estimator of Callaway and Sant'Anna (2021), we estimate an average income gain of approximately 9% among treated families. This average effect, however, masks considerable heterogeneity: No statistically significant gains are found when estimates are disaggregated by entry cohort, and none are observed for municipalities that joined the program during its first three retrenchment years (2015–2017); significant effects of 11% and 12% emerge only for the 2018 and 2019 cohorts. Event‐study estimates further show that, once significant, income effects were concentrated in the first three years after a municipality's entry into the program and faded thereafter. These patterns are consistent with reduced program effectiveness under conditions of funding instability, although our design does not permit us to isolate the causal contribution of the economic crisis itself. We discuss this and other identification limitations and draw implications for the design of Food Procurement Policies during periods of fiscal austerity.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jid.70130",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jid.70130",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jid.70130",
+   "https://doi.org/10.1002/jid.70130"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 46
+ },
+ {
+  "id": "W7242168924",
+  "doi": "10.1177/03091333261513535",
+  "title": "Historical mapping of fragmented cropland in Africa using Landsat time series: A case study in the Copperbelt region, D.R. Congo (2000–2023)",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Progress in Physical Geography Earth and Environment",
+  "issn": "03091333",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Xiaojing Ou",
+   "Basile Bazirake Mujinya",
+   "Johan Six",
+   "Pu Shi",
+   "Kristof Van Oost"
+  ],
+  "abstract": "Improving cropland mapping in smallholder-dominated landscapes is essential for environmental monitoring and food security in Africa, yet global mapping products often perform poorly in these fragmented agricultural systems. This study focuses on the Copperbelt region of southern D.R. Congo, where rapid population growth and recent commercial agricultural expansion have driven major land-use changes. Our objective is to produce reliable historical cropland maps for the period 2000–2023. We collected 18,376 time-explicit training samples (cropland and non-cropland) from 2000 to 2023 and used Normalized Difference Vegetation Index (NDVI) time series derived from Landsat Analysis Ready Data to capture seasonal cropland greenness. Annualised NDVI time series were generated every three years from 2000 to 2023, and a single random forest classifier was used to produce eight cropland maps. Our maps were independently validated and achieved high overall accuracy of 88.7%–95.1%, whereas existing products showed much lower accuracy (61.6%–77.3%) and very low producer’s accuracy (9.3%–60.2%), missing large areas of cropland. From 2000 to 2023, cropland in the Copperbelt expanded by 61%, tracking population growth, though it declined possibly because mineral prices drew labour away from farming. By 2023, commercial cropland accounted for 10.2% of the total cropland area, though smallholder farming remained dominant. These maps provide a reliable evidence base for land-use governance and agricultural planning. Scaling this approach to larger, more heterogeneous regions would require calibrating separate models for zones with broadly similar farming systems, collecting larger and more representative training data, and adding predictors beyond a single vegetation index.",
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/03091333261513535?download=true",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/03091333261513535?download=true",
+  "pdf_urls": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/03091333261513535?download=true",
+   "https://doi.org/10.1177/03091333261513535"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "cropland mapping",
+   "smallholder farming",
+   "land use change",
+   "Copperbelt",
+   "NDVI time series",
+   "Landsat",
+   "random forest classification",
+   "population growth"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 36
+ },
+ {
+  "id": "W7242448584",
+  "doi": "10.32992/szkz7454",
+  "title": "Rural onlife and digital transnationalism in a Mexican migrant community",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "European Review of Latin American and Caribbean Studies | Revista Europea de Estudios Latinoamericanos y del Caribe",
+  "issn": "03042634",
+  "publisher": "Utrecht University Library Open Access Journals (Publishing Services)",
+  "authors": [
+   "Maria del Socorro Castañeda Díaz",
+   "Norma Baca Tavira",
+   "Yolanda Eugenia Ballesteros Sentíes"
+  ],
+  "abstract": "Through fieldwork and interviews in La Loma, in the municipality of Acambay, Mexico, as well as through netnographic observation, we examine how a transnational WhatsApp group connects residents and migrants in Illinois to negotiate progress and belonging. We articulate the onlife paradigm, digital transnationalism, technological appropriation, and social remittances to develop the concept of rural onlife. The group circulates proposals, fundraising balances, and acknowledgements, while decisions depend on assemblies, authorities, and material contributions. The remodelled plaza illustrates migration’s influence and its limits, as shown by a dispute over where to place a bench. Interviews with women reveal that digital contact sustains family ties, yet it can also intensify demands for visibility and social surveillance. Rural onlife designates an uneven informational modernity shaped by care, collective projects, and authority contested from afar.",
+  "oa_url": "https://erlacs.org/article/download/27600/29867",
+  "pdf_url": "https://erlacs.org/article/download/27600/29867",
+  "pdf_urls": [
+   "https://erlacs.org/article/download/27600/29867",
+   "https://doi.org/10.32992/szkz7454"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 26
+ },
+ {
+  "id": "W7242505661",
+  "doi": "10.1002/psp.70410",
+  "title": "A Spatial Analysis of Total Fertility Rates by State and Urban and Rural Designations Within Health and Human Services Regions: United States, 2023",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Population Space and Place",
+  "issn": "15448444",
+  "publisher": "Wiley",
+  "authors": [
+   "Andrew J. Willis",
+   "Michelle Bullock",
+   "Sue C. Grady",
+   "Igor Vojnovic"
+  ],
+  "abstract": "Total fertility rates (TFRs) in the United States (U.S.) have declined over the past three decades, falling from replacement level (2.1 births per woman) in 1990 to 1.6 in 2023. This decline reflects reductions in fertility among women under age 30 that exceeded increases among older women. This study examined spatial patterns of TFRs in the contiguous United States, focusing on differences between urban counties and rural counties consolidated areas. Using natality data from CDC WONDER and female population estimates from IPUMS National Historical Geographic Information System, age‐specific fertility rates were used to calculate 2023 TFRs for 48 states, 566 urban county units, and 47 rural counties consolidated areas. Generalized linear regression (GLR) and geographically weighted regression (GWR) models examined associations between state‐level TFRs and an under‐30 fertility measure, controlling for the proportion of women aged 15–49 years and poverty. Four states had TFRs at or above the replacement level of 2.1: Kansas, North Dakota, South Dakota, and Wyoming. However, 22 urban counties across 10 states and rural counties consolidated areas in 10 states also met or exceeded replacement, demonstrating variation masked by statewide averages. GLR models showed that the under‐30 fertility measure was positively associated with state‐level TFR (B = 0.325, p < 0.001), whereas poverty was negatively associated with TFR (B = −0.024, p < 0.001). GWR models revealed geographic variation in the estimated association between the under‐30 fertility measure and TFR, with the final model demonstrating improved overall fit (R 2 = 0.800, adjusted R 2 = 0.752, AICc = −84.931). These findings highlight the importance of geographic scale and socioeconomic context in understanding U.S. fertility patterns, with implications for future demographic research, economic and health policy considerations, and related interventions.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/psp.70410",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/psp.70410",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/psp.70410",
+   "https://doi.org/10.1002/psp.70410"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7242526592",
+  "doi": "10.1080/21551197.2026.2769152",
+  "title": "Nutritional Status and Physical Function of Older Adults Living in Rural Areas in Edo State, Nigeria: A Cross-Sectional Study",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Journal of Nutrition in Gerontology and Geriatrics",
+  "issn": "21551200",
+  "publisher": "Taylor & Francis",
+  "authors": [
+   "Dennis Idiakheua",
+   "Robert Akparibo",
+   "Ohilebo A. Abass",
+   "Elizabeth A. Williams",
+   "Viren Ranawana"
+  ],
+  "abstract": "Adequate nutrition is critical for healthy aging and maintaining independence, yet evidence regarding the nutritional status and physical function of rural-dwelling older Nigerians remains sparse. This study evaluated the associations between nutritional status and physical function among older adults in rural Edo State, Nigeria. A cross-sectional study was conducted among 165 participants aged ≥60 years. Nutritional status was assessed using Body Mass Index (BMI) and Mid-Upper Arm Circumference (MUAC). Physical function was measured via handgrip strength (HGS) and gait speed. Data were analyzed using Stata version 18.5. Participants (87 men, 78 women) had a mean age of 71.12 ± 8.43 years. The mean BMI was 23.17 ± 3.57 kg/m2, with 60% classified as normal weight, 9.1% underweight, and 30.9% overweight or obese. Mean HGS was 30.78 ± 10.31 kg, and mean gait speed (n = 119) was 0.66 ± 0.37 m/s. Univariate regression revealed a significant negative association between nutritional status and gait speed (β = -0.06, 95% CI -0.12 to -0.00, p = 0.046), but no significant association with HGS. While most participants maintained a healthy BMI, nutritional status was not consistently predictive of physical function in this cohort. Longitudinal research is required to clarify how age-related nutritional changes influence functional mobility in this population.",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/21551197.2026.2769152?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/21551197.2026.2769152?needAccess=true",
+  "pdf_urls": [
+   "https://www.tandfonline.com/doi/pdf/10.1080/21551197.2026.2769152?needAccess=true",
+   "https://doi.org/10.1080/21551197.2026.2769152"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7242522553",
+  "doi": "10.3390/dj14120795",
+  "title": "Evaluating Dental Treatment Needs During Volunteer Missions in Rural Jamaica: An Outreach Visit to St. Elizabeth Parish",
+  "date": "2026-12-02",
+  "year": "2026",
+  "journal": "Dentistry Journal",
+  "issn": "23046767",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Kacper Nijakowski",
+   "Jakub Jankowski",
+   "Filip Podgórski",
+   "Szymon Łacinik",
+   "Thaon Jones",
+   "Arvind Babu Rajendra Santosh"
+  ],
+  "abstract": "Background/Objectives: Oral diseases remain highly prevalent among underserved populations, particularly in low- and middle-income countries where access to dental care is limited. In rural areas of Jamaica, some underserved communities may experience barriers to timely dental care and may also receive care through volunteer dental outreach programmes alongside existing local public health services. The study aimed to assess dental treatment needs among patients seeking care during recurring volunteer dental missions in Saint Elizabeth Parish, Jamaica. Methods: A retrospective observational analysis was conducted using medical records from dental outreach programmes conducted at the Holy Spirit Clinic in Maggotty, Jamaica, over three weeks at the end of June and the beginning of July in 2025 and 2026. All patients presenting for emergency or routine dental care during this period were included. Data on demographics, dentition status, treatment needs, and procedures performed were analysed. Results: A total of 495 unique patients accounted for 586 visits, including 495 initial and 91 follow-up encounters (84.5% and 15.5%, respectively). The mean patient age was 38 years, with 21.0% under 18 years. Women accounted for 64.3% of visits. Treatment needs frequently involved teeth with advanced cavitated lesions and pulpal or periapical conditions requiring extraction, and surgical procedures predominated over restorative care. In permanent dentition, 424 teeth were extracted, compared with 288 restorations. Primary dentition showed a similar trend, with extractions exceeding restorative procedures. Antibiotic therapy was prescribed in 41.8% of visits, reflecting the high prevalence of odontogenic infections. No statistically significant sex-related differences were observed in treatment needs or procedures performed. Conclusions: The findings indicate extensive unmet dental treatment needs among underserved patients seeking care during these volunteer missions, characterised by advanced inflammation frequently resulting in extraction rather than restorative treatment. In the studied setting, recurring volunteer outreach provided episodic surgical, restorative, preventive, and educational services. Such initiatives should complement existing local and public dental services, while sustainable improvements in oral health require continuous prevention, access to definitive care, and collaboration with local healthcare providers.",
+  "oa_url": "https://doi.org/10.3390/dj14120795",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/dj14120795"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
   "id": "W7242090904",
   "doi": "10.9734/arja/2026/v19i4948",
   "title": "Women’s Vulnerability to Climate Variability, Agricultural Adaptation Challenges, and Prospects in Ndu, Northwest Region, Cameroon",
@@ -1244,6 +2058,268 @@
   "priority_journal": false,
   "language": "en",
   "found_at": "2026-12-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7221599596",
+  "doi": "10.1016/j.wdp.2026.100859",
+  "title": "Beyond the conventional plantation: Institutional bricolage, gendered authority and state-led agricultural investments in Ghana",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "World Development Perspectives",
+  "issn": "24522929",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Gertrude Aputiik",
+   "Timothy Adams"
+  ],
+  "abstract": "State-led agricultural investments are often promoted as more socially protective alternatives to conventional investor-driven plantations, yet their gendered outcomes remain uneven and insufficiently understood. This paper examines the Ghana Productive Safety Net Project plantation in Nchiraa, Bono Region, to analyse how hybrid state-customary institutional arrangements shape women's access to land, wage labour and decision-making authority. Drawing on semi-structured interviews, focus group discussions, document analysis and field observations, the paper compares the Nchiraa model with conventional plantation systems and identifies three mechanisms linking institutional design to gender outcomes: land-access mediation, labour incorporation and governance authority. The findings show that the project departs from conventional plantations through voluntary land donation, benefit-sharing arrangements and preferential employment for women. These arrangements helped avoid direct land dispossession and enabled women to use wage income to support household needs and reinvest in their own farms. However, the same institutional design reproduced gendered authority by excluding women from the local management committee and by relying on informal support networks to compensate for weak childcare, maternity and accountability provisions. The paper conceptualises this paradox as protective inclusion without authority: women are protected from some forms of dispossession and incorporated into plantation labour, but remain marginal to the institutions that govern land, labour and benefits. The paper contributes to debates on land-based investments, gender and institutional design by showing that state-led and community-integrated agricultural projects do not automatically produce gender-equitable outcomes. Effective gender inclusion requires enforceable mechanisms for women's representation, voice and decision-making authority alongside access to land and employment.",
+  "oa_url": "https://doi.org/10.1016/j.wdp.2026.100859",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.wdp.2026.100859",
+   "https://doi.org/10.2139/ssrn.7593004"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "cashew plantations",
+   "gendered authority",
+   "women's access to land",
+   "women's representation in decision-making",
+   "community governance",
+   "benefit sharing",
+   "land donation",
+   "women's agency"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 34
+ },
+ {
+  "id": "W7242400922",
+  "doi": "10.1002/pei3.70257",
+  "title": "Ethiopian Linseed (Linum usitatissimum L.) as an Underutilized Genetic Resource: Phenotypic Diversity, Nutritional Profile, and Biotechnological Strategies in a Global Context",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Plant-Environment Interactions",
+  "issn": "25756265",
+  "publisher": "Wiley",
+  "authors": [
+   "Ashenafi Teklay Yaekob",
+   "Hailay Mehari Gebremedhn",
+   "Gebremedhin Gebreselassie",
+   "Etsay Mesele",
+   "Tesfakiros Semere Gebrelibanos"
+  ],
+  "abstract": "Ethiopian linseed (Linum usitatissimum L.), locally known as Telba in Amharic or Entatie in Tigrigna, is an ancient multipurpose crop shaped by centuries of smallholder cultivation and selection. This comprehensive review critically evaluates current knowledge on Ethiopian linseed germplasm, including its phenotypic diversity, nutritional profile, and genetic resources, while placing these in the context of global linseed research advances. Ethiopia harbors considerable genetic diversity, with over 2000 accessions conserved nationally, yet research remains predominantly phenotypic, contrasting with the genomics‐driven approaches routinely deployed in developed countries. This review synthesizes information on over 198 Ethiopian accessions, released varieties, regional diversity patterns, and molecular characterization studies. Furthermore, it examines the emergent applications of biotechnology including integrative omics and genome editing that could unlock the significance of Ethiopian linseed, yet underutilized, breeding potential. The review identifies critical research gaps, including the absence of Ethiopian landrace‐specific reference genome, limited genome‐wide association studies (GWAS), and underexplored metabolomic and proteomic resources. Finally, it concludes that by shifting from conservation‐focused to utilization‐driven research, Ethiopia can develop climate‐resilient and nutritionally superior cultivars, positioning itself as a key contributor to global linseed improvement and thereby enhance food security.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pei3.70257",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pei3.70257",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pei3.70257",
+   "https://doi.org/10.1002/pei3.70257"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7242398161",
+  "doi": "10.55248/gengpi.07.1126.39046",
+  "title": "Promoting A Sustainable Agricultural Education Plan For Intermediate Grade Learners In San Juan District",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "International Journal of Research Publication and Reviews",
+  "issn": "25827421",
+  "publisher": "",
+  "authors": [
+   "Katherine C. Dumaguin"
+  ],
+  "abstract": "This is a descriptive study centered on the hands-on harvest aimed at developing a sustainable agriculture program for intermediate learners. The study involved 83 intermediate learners who were aged 9 to 11 and female-dominated. Their parents were predominantly low-educated and earning low monthly income. Meaning the families are living in dire poverty. The study subjects are living in a subsistence economic status because the low education obtained by the parents resulted in low income, which is typically a situation in a rural village setting where parents are engaged in farming activities. The performance assessments of the learners along the theoretical aspect were very highly assessed. However, the assessment of the practical aspects was higher than their performance on the theoretical aspects. The visual aids and modern technology, storytelling, role playing, hands-on activities, and the arts and creativity were found to be very effective teaching strategies to motivate the learners. The indicators that were perceived to affect the assessments of the learners were categorized as “very highly serious, “such as limited space for gardening, insufficient tools to be used, overlapping of school activities, and the incidence of stealing when the plants are ready for harvest. Findings show that integrating agricultural education at this level fosters responsible citizenship, food literacy, and sustainable practices, preparing learners for further studies or careers in agriculture and allied industries. The following conclusions and recommendations are forwarded based on the findings previously stated. The agricultural aspect of the classes of intermediate learners is considered unsound, as there are situations in the school, such as limited space, insufficient tools, overlapping of school activities, and lack of administrative support. The crafted intervention measure isfunctional and doable fo rimplementation. Agricultural education is a highly serious component of the Philippine K–12 curriculum, especially for intermediate grades (Grades 4–5). This study highlights its role in developing foundational knowledge, practical skills, and environmental stewardship among students. Promote awareness of the importance of agricultural education as a highly serious sector critical to national development. DepEd should provide modern tools and learning kits to support hands-on activities. Continuous professional development in modern and sustainable agricultural practices. Integrate ICT, climate-smart agriculture, and entrepreneurship into AFE lessons. Partner with local farms, cooperatives, and LGUs for experiential learning opportunities. Encourage competitions, projects, and innovation challenges related to agriculture to increase interest. Based on the findings and recommendations of the study, future efforts in agricultural education for intermediate grade learners under DepEd Philippines should focus on strengthening experiential learning, enriching curriculum content with climate- smart agriculture and basic agribusiness concepts, and enhancing teacher capacity through continuous training. Stronger collaboration among schools, communities, and agricultural stakeholders is also recommended to ensure program sustainability.",
+  "oa_url": "https://doi.org/10.55248/gengpi.07.1126.39046",
+  "pdf_url": "https://doi.org/10.55248/gengpi.07.1126.39046",
+  "pdf_urls": [
+   "https://doi.org/10.55248/gengpi.07.1126.39046"
+  ],
+  "oa_status": "bronze",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7242131488",
+  "doi": "10.1016/j.ejor.2026.11.034",
+  "title": "Promoting temporal and spatial diversity in crop planning with land division: A branch-and-price approach for strip cropping systems",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "European Journal of Operational Research",
+  "issn": "03772217",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Alfaima L. Solano‐Blanco",
+   "S.U.K. Rohmer",
+   "Tom Van Woensel"
+  ],
+  "abstract": "Many intensive agricultural practices contribute significantly to biodiversity loss, which may reduce ecosystem resistance to extreme climate events and increase long-term risks to agricultural productivity and food security. Diversification strategies, such as strip cropping, have the potential to reverse this trend by enhancing soil health and mitigating pest proliferation, therefore maintaining profitability. Yet, their implementation poses planning challenges related to land division into strips and the design of diverse crop schedules. This study addresses these challenges by proposing an integer linear program for a crop planning problem with adjacency constraints, integrating crop cultivation and land division decisions while promoting spatio-temporal diversification. To address large instances involving numerous crops, time periods, or land areas, we introduce a branch-and-price algorithm with a customised branching strategy that eliminates redundant land-division options, thereby significantly reducing the search space. We evaluate the approach using two datasets: one based on crops grown in Brazil and a newly designed dataset for The Netherlands The results of our analysis show a focus on a few crops with high gross margins per unit of cultivation time, indicating the need for interventions to motivate greater diversity. We, thus, analyse two policy scenarios aimed at promoting crop diversification and compare their effects on profitability, crop choice, and land division. The findings suggest that policy requirements, rather than economic incentives, provide a more gradual and cost-effective mechanism to encourage diversification, particularly when farmers already practice moderate temporal diversification. These are important insights for farmers adopting strip cropping and policymakers designing measures to promote sustainable agricultural systems.",
+  "oa_url": "https://doi.org/10.1016/j.ejor.2026.11.034",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.ejor.2026.11.034"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "strip cropping",
+   "crop planning",
+   "land division",
+   "temporal diversity",
+   "spatial diversity",
+   "branch-and-price",
+   "crop rotation"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7242190655",
+  "doi": "10.1016/j.hybadv.2026.100789",
+  "title": "Advancing Precision Agriculture through Hybrid Intelligence: A Comprehensive Review of Machine Learning Applications, Limitations, and Future Prospects",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Hybrid Advances",
+  "issn": "2773207X",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Md Zonayed",
+   "Molla Rashied Hussein",
+   "Rumana Tasnim",
+   "Sayma Sultana Jhara",
+   "Mehedi Hasan",
+   "Md Hosne Mobarak"
+  ],
+  "abstract": "This review synthesizes machine learning (ML) applications in precision agriculture (PA) published between 2022 and 2026, focusing on model performance, real-world limitations, and application potential. Unlike earlier reviews covering literature up to 2020 or single tasks, it uses a PRISMA-reported systematic search with an explicit coding scheme and proposes a five-level taxonomy of hybrid intelligence (data, model, knowledge, system, and human–AI). It covers crop-yield prediction, disease and pest detection, irrigation scheduling, soil-nutrient mapping, and crop monitoring, examining architectures, datasets, evaluation metrics, and deployment approaches. Performance was strongly shaped by data modality and operational constraints. Attention-based CNN–LSTM hybrids forecast accurately from UAV and satellite imagery, while tree-based ensembles (Random Forest, XGBoost, CatBoost) perform robustly on structured data. Optimized YOLO variants and lightweight CNNs combine high accuracy with feasible field latency, and federated learning achieves near-centralized performance while preserving privacy. Federated-learning–blockchain frameworks and physics-informed digital twins show potential for secure multi-farm collaboration and scenario planning. The main barriers include data heterogeneity, limited cross-site generalization, low interpretability, and deployment challenges. These can be alleviated by transfer learning, semi-supervised learning, domain adaptation, model compression, multimodal fusion, explainable AI, and differentially private federated learning. The review also links model performance to operational, economic, and organizational outcomes, showing that benefits depend on farm scale and organizational capabilities, and distinguishes interoperability problems already solved by decision support systems from persistent ones. Finally, it derives theoretical and practical implications for farmers, agribusinesses, technology providers, supply-chain actors, and policymakers, supporting sustainable, climate-resilient, and privacy-aware farming.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2773207X26001910/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2773207X26001910/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2773207X26001910/pdf",
+   "https://doi.org/10.1016/j.hybadv.2026.100789"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "precision agriculture",
+   "hybrid intelligence",
+   "machine learning applications",
+   "machine learning limitations",
+   "future prospects"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7242502031",
+  "doi": "10.1016/j.eclinm.2026.104373",
+  "title": "Association of insurance status with cancer stage at diagnosis, treatment, and survival for six common cancers in China: a multicentre cohort study",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "EClinicalMedicine",
+  "issn": "25895370",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Ling Ni",
+   "Kun Zhu",
+   "Weiming Tang",
+   "Lingeng Lu",
+   "Jiahui Fan",
+   "Xuesi Dong",
+   "Mengyuan Xu",
+   "Xianhui Ran",
+   "Meicen Liu",
+   "Shaoming Wang",
+   "Ru Chen",
+   "Li Li"
+  ],
+  "abstract": "Background Assessing the associations between medical insurance status and cancer outcomes under near-universal coverage may inform health system reform in China and other middle-income countries. We aimed to assess insurance-related disparities across diagnosis, treatment, and survival, and to quantify the contributions of stage at diagnosis and treatment receipt to survival disparities across six common cancers in China. Methods We conducted a multicentre cohort study of patients diagnosed with first primary invasive lung, stomach, colorectal, oesophageal, female breast, or liver cancer between Jan 1, 2016, and Dec 31, 2017, across 25 hospitals in 12 provinces in China, with follow-up through Dec 31, 2024. Patients were classified by medical insurance status as having urban, rural, or other insurance types. Those with other insurance types or unknown vital status were excluded. We used multivariable logistic regression to evaluate insurance-related disparities in late-stage (III-IV) diagnosis and receipt of first-line treatment. We used multivariable Cox models to assess the associations between medical insurance status and 3-year all-cause mortality, the primary survival outcome. We further estimated contributions of stage at diagnosis and treatment to these survival disparities. Findings Among 40,520 patients (median age 62 years [interquartile range 54–68]; 23,207 [57·3%] male), 26,970 (66·6%) had urban insurance and 13,550 (33·4%) had rural insurance. Insurance-related disparities were not uniform across cancer types and arose at different points in the care continuum. Non-small-cell lung cancer (NSCLC) showed a consistent disadvantage. Compared with patients with urban insurance, patients with rural insurance and NSCLC were more likely to present with late-stage disease (adjusted odds ratio [OR] 1·91, 95% confidence interval [CI] 1·37–2·66), less likely to receive surgery (adjusted OR 0·53, 0·34–0·83), and had higher risk of all-cause mortality within 3 years (adjusted hazard ratio [HR] 1·41, 1·24–1·61). The insurance-related survival disparity was greater among women with NSCLC (women: adjusted HR 1·63, 1·41–1·89; men: adjusted HR 1·33, 1·16–1·52) and patients younger than 65 years (<65 years: adjusted HR 1·49, 1·27–1·75; ≥65 years: adjusted HR 1·29, 1·15–1·44, all P for heterogeneity <0·05). Stage at diagnosis and surgery status accounted for 58·54% of the insurance-related disparity in 3-year all-cause mortality in NSCLC. Interpretation China's near-universal insurance has narrowed many health gaps, but structural inequities between rural and urban insurance schemes remain associated with measurable survival disadvantages in NSCLC. Our study findings suggest that improving insurance equity requires targeted, cancer-specific strategies. Funding National Natural Science Foundation of China; National Science and Technology Major Project of the Ministry of Science and Technology of China; National High Level Hospital Clinical Research Funding.",
+  "oa_url": "https://doi.org/10.1016/j.eclinm.2026.104373",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.eclinm.2026.104373"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7242507667",
+  "doi": "10.3390/d18120754",
+  "title": "Ethnobotanical Approach to Addressing Anxiety in an Indigenous Rural Community and a Non-Indigenous Rural Community in the Peruvian Amazon",
+  "date": "2026-12-01",
+  "year": "2026",
+  "journal": "Diversity",
+  "issn": "14242818",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Luz Maria Ortiz Linares",
+   "Yshoner Antonio Silva Díaz",
+   "Clelia Jima Chamiquit",
+   "Ruth Clarivel Vega-Rojas"
+  ],
+  "abstract": "Background: Anxiety has a high prevalence worldwide, predominantly affecting women and adults aged 30–59 years. Pharmacological treatments generally cause dependence. Therefore, Indigenous and non-Indigenous rural populations have adopted ethnobotanical practices as a safer and more accessible alternative. Accordingly, the objective of this study was to identify medicinal plant species, their characteristics of use, and report anxiety levels in an Indigenous rural and a non-Indigenous rural community in the Peruvian Amazon. Methods: The study was conducted in 2026 in the Indigenous rural community of Wachapea and the non-Indigenous rural community of Huancas, with a total of 70 participants. The Zung scale was used to assess anxiety levels. For the ethnobotanical approach, the Medicinal Plant Use Questionnaire was employed. Results: Mild anxiety was predominant in both communities (Wachapea = 93.33%; Huancas = 90%). The most frequently used species in the Indigenous rural community were Zingiber officinale Roscoe [ginger] and Piper aduncum L. [matico], each with an RFC of 33.33%. In the non-Indigenous rural community, Malus domestica (Suckow) Borkh. [common apple tree] and Matricaria chamomilla L. [chamomile] were the most prominent species, with RFC values of 32.50% and 30%, respectively. Regarding characteristics of use, the variables that showed statistical significance were the plant part used and the route of knowledge transmission. Conclusions: Differences exist in the preferences for the species used, the plant parts employed, and the pathways of knowledge transmission. Healthcare strategies in the communities of Wachapea and Huancas should be adapted to the geographic and cultural contexts of each community.",
+  "oa_url": "https://doi.org/10.3390/d18120754",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/d18120754"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-04",
   "summary_id": null,
   "relevance": 15
  },
