@@ -1,22 +1,13 @@
-[2026-12-04 11:38:10] Memindai artikel terbit sejak 2026-12-01 untuk 10 topik...
-[2026-12-04 11:38:11]   Akses & informasi pasar petani: 4 hasil, 2 baru
-[2026-12-04 11:38:11]   Pemasaran, rantai pasok & rantai nilai: 13 hasil, 5 baru
-[2026-12-04 11:38:12]   Kelembagaan petani & tindakan kolektif: 5 hasil, 2 baru
-[2026-12-04 11:38:13]   Pemberdayaan petani & gender: 54 hasil, 15 baru
-[2026-12-04 11:38:14]   Ketahanan pangan rumah tangga: 35 hasil, 8 baru
-[2026-12-04 11:38:14]   Kelapa sawit: 3 hasil, 0 baru
-[2026-12-04 11:38:15]   Adopsi teknologi & pertanian digital: 7 hasil, 0 baru
-[2026-12-04 11:38:15]   Pembangunan pedesaan & kebijakan pertanian: 2 hasil, 0 baru
-[2026-12-04 11:38:16]   Komoditas: pisang, nanas, padi rawa: 3 hasil, 1 baru
-[2026-12-04 11:38:16]   Tenaga kerja & produktivitas perkebunan: 3 hasil, 0 baru
-[2026-12-04 11:38:16] Membuat ringkasan AI untuk maks. 3 artikel...
-[2026-12-04 11:38:16]   Teks penuh gagal (https://doi.org/10.1108/jadee-04-2026-0253...): HTTP Error 403: Forbidden
-[2026-12-04 11:38:16]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chgcu8REBogT4hAo7ChXA"}
-[2026-12-04 11:38:19]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChgcuLpbkyZZeQqDfV24z"}
-[2026-12-04 11:38:20]   Teks penuh gagal (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jid.70...): HTTP Error 403: Forbidden
-[2026-12-04 11:38:20]   Teks penuh gagal (https://doi.org/10.1002/jid.70130...): HTTP Error 403: Forbidden
-[2026-12-04 11:38:20]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChgcuPPPAKV67ZdQ28pDn"}
-[2026-12-04 11:38:20] Total artikel baru: 30
-[2026-12-04 11:38:22] Fonnte menolak: request invalid on disconnected device
-[2026-12-04 11:38:22]   kanal Fonnte: gagal
-[2026-12-04 11:38:22] Notifikasi 1/1: gagal
+[2026-12-05 04:38:47] Memindai artikel terbit sejak 2026-12-02 untuk 10 topik...
+[2026-12-05 04:38:48]   Akses & informasi pasar petani: 3 hasil, 0 baru
+[2026-12-05 04:38:49]   Pemasaran, rantai pasok & rantai nilai: 8 hasil, 0 baru
+[2026-12-05 04:38:50]   Kelembagaan petani & tindakan kolektif: 2 hasil, 0 baru
+[2026-12-05 04:38:51]   Pemberdayaan petani & gender: 29 hasil, 1 baru
+[2026-12-05 04:38:52]   Ketahanan pangan rumah tangga: 21 hasil, 0 baru
+[2026-12-05 04:38:52]   Kelapa sawit: 0 hasil, 0 baru
+[2026-12-05 04:38:53]   Adopsi teknologi & pertanian digital: 4 hasil, 0 baru
+[2026-12-05 04:38:54]   Pembangunan pedesaan & kebijakan pertanian: 1 hasil, 0 baru
+[2026-12-05 04:38:55]   Komoditas: pisang, nanas, padi rawa: 2 hasil, 0 baru
+[2026-12-05 04:38:55]   Tenaga kerja & produktivitas perkebunan: 1 hasil, 0 baru
+[2026-12-05 04:38:55] Membuat ringkasan AI untuk maks. 3 artikel...
+[2026-12-05 04:38:55] Total artikel baru: 0
