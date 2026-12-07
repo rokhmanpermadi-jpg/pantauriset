@@ -1,23 +1,22 @@
-[2026-12-06 04:11:36] Memindai artikel terbit sejak 2026-12-03 untuk 10 topik...
-[2026-12-06 04:11:37]   Akses & informasi pasar petani: 4 hasil, 2 baru
-[2026-12-06 04:11:38]   Pemasaran, rantai pasok & rantai nilai: 12 hasil, 7 baru
-[2026-12-06 04:11:38]   Kelembagaan petani & tindakan kolektif: 1 hasil, 1 baru
-[2026-12-06 04:11:39]   Pemberdayaan petani & gender: 29 hasil, 20 baru
-[2026-12-06 04:11:39]   Ketahanan pangan rumah tangga: 20 hasil, 10 baru
-[2026-12-06 04:11:39]   Kelapa sawit: 0 hasil, 0 baru
-[2026-12-06 04:11:42]   Adopsi teknologi & pertanian digital: 3 hasil, 1 baru
-[2026-12-06 04:11:42]   Pembangunan pedesaan & kebijakan pertanian: 0 hasil, 0 baru
-[2026-12-06 04:11:45]   Komoditas: pisang, nanas, padi rawa: 2 hasil, 1 baru
-[2026-12-06 04:11:45]   Tenaga kerja & produktivitas perkebunan: 1 hasil, 1 baru
-[2026-12-06 04:11:45] Membuat ringkasan AI untuk maks. 3 artikel...
-[2026-12-06 04:11:48]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjpUEXYnP2VRKZGQBRen"}
-[2026-12-06 04:11:48]   Teks penuh gagal (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pbr.70...): HTTP Error 403: Forbidden
-[2026-12-06 04:11:48]   Teks penuh gagal (https://doi.org/10.1111/pbr.70153...): HTTP Error 403: Forbidden
-[2026-12-06 04:11:48]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjpUJSCPi72XJMCapV8V"}
-[2026-12-06 04:11:49]   Teks penuh gagal (https://doi.org/10.3390/su182312411...): HTTP Error 403: Forbidden
-[2026-12-06 04:11:49]   Teks penuh gagal (https://doi.org/10.20944/preprints202611.0634.v1...): HTTP Error 403: Forbidden
-[2026-12-06 04:11:49]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChjpUNYF4FYnVgUvMBUFX"}
-[2026-12-06 04:11:50] Total artikel baru: 42
-[2026-12-06 04:11:51] Fonnte menolak: request invalid on disconnected device
-[2026-12-06 04:11:51]   kanal Fonnte: gagal
-[2026-12-06 04:11:51] Notifikasi 1/1: gagal
+[2026-12-07 04:27:07] Memindai artikel terbit sejak 2026-12-04 untuk 10 topik...
+[2026-12-07 04:27:08]   Akses & informasi pasar petani: 1 hasil, 0 baru
+[2026-12-07 04:27:09]   Pemasaran, rantai pasok & rantai nilai: 10 hasil, 3 baru
+[2026-12-07 04:27:09]   Kelembagaan petani & tindakan kolektif: 3 hasil, 2 baru
+[2026-12-07 04:27:10]   Pemberdayaan petani & gender: 26 hasil, 8 baru
+[2026-12-07 04:27:11]   Ketahanan pangan rumah tangga: 17 hasil, 3 baru
+[2026-12-07 04:27:11]   Kelapa sawit: 0 hasil, 0 baru
+[2026-12-07 04:27:12]   Adopsi teknologi & pertanian digital: 3 hasil, 1 baru
+[2026-12-07 04:27:12]   Pembangunan pedesaan & kebijakan pertanian: 0 hasil, 0 baru
+[2026-12-07 04:27:13]   Komoditas: pisang, nanas, padi rawa: 2 hasil, 1 baru
+[2026-12-07 04:27:14]   Tenaga kerja & produktivitas perkebunan: 1 hasil, 0 baru
+[2026-12-07 04:27:14] Membuat ringkasan AI untuk maks. 3 artikel...
+[2026-12-07 04:27:14]   Teks penuh gagal (https://doi.org/10.1177/00307270261511621...): HTTP Error 403: Forbidden
+[2026-12-07 04:27:14]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChmjTTdVCPFyMrRpGFoYh"}
+[2026-12-07 04:27:15]   Teks penuh gagal (https://doi.org/10.1080/23311932.2026.2766631...): HTTP Error 403: Forbidden
+[2026-12-07 04:27:15]   Teks penuh gagal (https://doi.org/10.2139/ssrn.6517898...): HTTP Error 403: Forbidden
+[2026-12-07 04:27:15]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChmjTXMyPJriTPk2axpBk"}
+[2026-12-07 04:27:18]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChmjThvi2PT3eRH3Aru9k"}
+[2026-12-07 04:27:18] Total artikel baru: 18
+[2026-12-07 04:27:19] Fonnte menolak: request invalid on disconnected device
+[2026-12-07 04:27:19]   kanal Fonnte: gagal
+[2026-12-07 04:27:19] Notifikasi 1/1: gagal
