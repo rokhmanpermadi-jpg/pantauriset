@@ -124,6 +124,311 @@
   "relevance": 21
  },
  {
+  "id": "W7247079039",
+  "doi": "10.1007/s43621-026-05332-w",
+  "title": "Strategic sustainability assessment of dairy-based farmer producer companies in India using SWOT analysis and analytic hierarchy process",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Discover Sustainability",
+  "issn": "26629984",
+  "publisher": "Springer Nature",
+  "authors": [
+   "Sunil Kumar",
+   "Gopal Sankhala",
+   "Arti Arti",
+   "Bitan Mondal"
+  ],
+  "abstract": "Farmer Producer Companies (FPCs) are farmer-owned enterprises, registered under the Indian Companies Act, that combine cooperative ownership with professional management. They have become a central instrument for linking India’s smallholder dairy farmers to organized value chains, yet few of them reach self-sustainability, and earlier studies have listed their strengths and weaknesses without showing which factors matter most. This study integrates SWOT analysis with the Analytic Hierarchy Process (AHP) to identify and prioritize the internal and external factors that shape the sustainability of dairy-based FPCs in Uttar Pradesh, Rajasthan and Madhya Pradesh, India’s three largest milk-producing states. Semi-structured interviews with 300 farmer members and 60 key functionaries of twelve FPCs yielded 42 factors. The 60 functionaries, comprising FPC chief executives, managing directors and personnel of promoting and capacity-building agencies, then compared these factors pairwise, and every comparison matrix met the accepted consistency threshold. Strengths received the highest priority, followed by threats, weaknesses and opportunities. Effective management and governance, member trust and stakeholder collaboration led the strengths, while lack of finance and weak conflict resolution led the weaknesses. The gravest threat was the sudden withdrawal of external support before an FPC becomes self-reliant. The sustainability of dairy FPCs therefore rests more on capability built from within than on support received from outside. Promotional support should be tied to governance and business milestones rather than to a fixed calendar, and combined with affordable working capital and sustained governance training, so that FPCs graduate from dependence to self-reliance.",
+  "oa_url": "https://doi.org/10.1007/s43621-026-05332-w",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s43621-026-05332-w"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 43
+ },
+ {
+  "id": "W7246733606",
+  "doi": "10.1038/s41598-026-83020-5",
+  "title": "Anthropometric adiposity indices and parasagittal dural features in older adults: a community-based cross-sectional study",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Scientific Reports",
+  "issn": "20452322",
+  "publisher": "Nature Portfolio",
+  "authors": [
+   "Xiaomeng Li",
+   "Xiaolei Han",
+   "Ming Mao",
+   "Minle Tian",
+   "Yi Dong",
+   "Yan Chen",
+   "Jiahao Ding",
+   "Xuewei Li",
+   "Qinghua Zhang",
+   "Shi Tang",
+   "Xiaojuan Han",
+   "Lin Song"
+  ],
+  "abstract": "Parasagittal dura (PSD) has been implicated in extracranial waste drainage. Adiposity has been linked to the glymphatic system, but its associations with PSD features remain poorly understood. We sought to examine the associations between six anthropometric adiposity indices and non-invasive MRI-derived PSD measures among older adults and the potential role of low-grade systemic inflammation in these associations. This population-based cross-sectional study included 1,101 participants (age ≥ 60 years; 57.86% women) from the brain MRI sub-study in MIND-China (2018–2020). Six adiposity indices were calculated using weight, height, and waist circumference: body mass index (BMI), waist-to-height ratio (WHtR), weight-adjusted waist index (WWI), A Body Shape Index (ABSI), body roundness index (BRI), and conicity index (ConI). We used 3D T2-fluid-attenuated inversion recovery images to assess PSD features, including PSD area and signal intensity (SI) ratio. Serum cytokines (IL-8, IL-6, MCP-1, and TNF-α) were measured with the Meso Scale Discovery V-PLEX Proinflammatory Panel. Data were analyzed using multivariable linear regression and restricted cubic spline models. Higher BMI, WHtR, WWI, BRI, and ConI were associated with larger PSD area (p FDR < 0.05). Higher BMI, WHtR, and BRI were associated with higher PSD SI ratio (p FDR < 0.05). Nominally significant and marginal interactions between serum IL-8 and BMI, WHtR, and BRI on PSD area were observed; however, these interactions did not survive the false discovery rate (FDR) correction for multiple comparisons. No statistical interactions between adiposity indices and IL-6, MCP-1, or TNF-α on PSD measures were detected. This community-based study suggests that adiposity, particularly abdominal adiposity captured by anthropometric indices, was associated with MRI-derived PSD alterations among rural-dwelling Chinese older adults.",
+  "oa_url": "https://www.nature.com/articles/s41598-026-83020-5_reference.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-83020-5_reference.pdf",
+  "pdf_urls": [
+   "https://www.nature.com/articles/s41598-026-83020-5_reference.pdf",
+   "https://doi.org/10.1038/s41598-026-83020-5"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 35
+ },
+ {
+  "id": "W7246920094",
+  "doi": "10.48175/ijarsct-41524",
+  "title": "Farm-to-Consumer Smart Vegetable Vending Machine with Multilingual Farmer and Customer Interfaces",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Shiva Phulari, Abhijit Balasaheb Mukhekar",
+   "Rahul Nemichand Mali, Yash Ashok More, Sahil Sanjay Kadam"
+  ],
+  "abstract": "In the conventional vegetable supply chain, produce passes through several intermediaries such as commission agents, wholesalers, and retailers before it reaches the consumer. As a result, farmers often receive only a fraction of the final retail price. This paper presents the design of a farm-to-consumer smart vending machine system intended to shorten this chain so that farmers can obtain a fairer value for their vegetables. The system is organised around two web interfaces: a farmer interface, through which farmers register, list vegetables, set prices, and track sales; and a customer interface, through which buyers browse available produce, place orders, and collect vegetables from the vending machine. Both interfaces support multiple languages to reduce the digital-literacy and language barriers that farmers and customers may face. The front end uses HTML, CSS, and JavaScript, the back end uses Python, and Firebase provides authentication and the database. Since the project is at the design and early development stage and no field trial or quantitative benchmarking has been conducted, this paper describes the system design, expected workflow, research motivation, and evaluation plan rather than claiming measured performance. The system is intended to complement existing agricultural markets, not to replace them",
+  "oa_url": "https://doi.org/10.48175/ijarsct-41524",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-41524",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-41524"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7246517334",
+  "doi": "10.30574/gjeta.2026.29.3.0342",
+  "title": "IN-VESSEL CO-COMPOSTING OF COCOA POD HUSKS, CASHEW APPLE POMACE AND BANANA PEELS FOR CIRCULAR AGRICULTURE IN CÔTE D’IVOIRE",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Global Journal of Engineering and Technology Advances",
+  "issn": "25825003",
+  "publisher": "GSC Online Press",
+  "authors": [
+   "Esaie Kouadia Appia Kouassi",
+   "Kouwelton Patrick Franck Olivier Koné",
+   "Ouattara Leygnima Yaya",
+   "Brahima SOUMAHORO",
+   "Nanou Tiéba Tuo",
+   "Yaya SORO"
+  ],
+  "abstract": "Agricultural residues from the cocoa, cashew and plantain sectors accumulate in Côte d’Ivoire without a sustainable management route. This study assessed their recovery through in-vessel co-composting to produce an organic amendment suited to tropical soils. Ten formulations of cocoa pod husks, cashew apple pomace and banana peels, defined by a mixture design, were composted for 100 days (6 kg per vessel, initial moisture of 70%). Temperature, pH, moisture and electrical conductivity were monitored. Composts were characterised at the start and end of the process (organic matter, total organic carbon, total nitrogen, C/N ratio, P, K, Ca, Mg and trace metals) and tested for phytotoxicity on lettuce and maize. Maximum temperature did not exceed 39 °C and final pH ranged from 6.5 to 7.0. All composts met the NF U 44-051 requirements for dry matter (34.6 to 49.6%), organic matter and trace metals, and their final C/N ratio (6.1 to 18.4) met the maturity criterion. Only compost C9 exceeded the total nitrogen limit (3.05% fresh weight) and therefore falls in the organic fertiliser category. Compost C10 (16.67% husks, 16.67% pomace, 66.66% banana peels) combined a minimum germination index of 157.9%, a minimum maize germination rate of 90% and a C/N ratio of 10.3, making it the best-performing formulation. These results support a composting chain that could provide additional income to farmers and plantain vendors.",
+  "oa_url": "https://gjeta.com/sites/default/files/fulltext_pdf/GJETA-2026-0342.pdf",
+  "pdf_url": "https://gjeta.com/sites/default/files/fulltext_pdf/GJETA-2026-0342.pdf",
+  "pdf_urls": [
+   "https://gjeta.com/sites/default/files/fulltext_pdf/GJETA-2026-0342.pdf",
+   "https://doi.org/10.30574/gjeta.2026.29.3.0342"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7246920667",
+  "doi": "10.1007/s44282-026-00688-w",
+  "title": "Multilevel analysis of determinants of financial barriers to healthcare access among reproductive age women in Somalia using the Somalia demographic and health survey",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Discover Global Society",
+  "issn": "27319687",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Hamse Dahir Mohamed",
+   "Mohamed Abib Gohe",
+   "Hamse Arab Ali",
+   "Mohamed Mohamoud Abdilleh",
+   "Usama Hussein Adem",
+   "Dek Nour Mohamed",
+   "Abdirahman Ibrahim Ahmed",
+   "Khadar Abdi Handule"
+  ],
+  "abstract": "Background Financial barriers pose a major challenge to achieving universal health coverage (UHC), particularly in fragile and low-income settings where healthcare systems rely heavily on out-of-pocket payments. Women of reproductive age are especially affected as financial constraints limit access to essential healthcare services. However, evidence on the multilevel determinants of these barriers in Somalia remains limited. This study assessed the prevalence and factors associated with financial barriers among reproductive-age women in Somalia. Methods This cross-sectional study analyzed data from the 2020 Somalia Demographic and Health Survey (SDHS), including 41,768 women aged 15–49 years in the final analytical sample. Financial barriers were defined based on whether obtaining money needed for medical treatment was reported as a “big problem.” Multilevel mixed-effects logistic regression models were applied to account for clustering within enumeration areas. Odds Ratios (ORs) with 95% confidence intervals (CIs) were estimated. Results Overall, 68.3% of women reported that obtaining money for medical treatment was a major problem. The null model demonstrated substantial community-level variation, with an intraclass correlation coefficient (ICC) of 23.3%. In the final model, women with secondary education (OR = 0.85; 95% CI: 0.74–0.97) and higher education (OR = 0.41; 95% CI: 0.32–0.52) had lower odds of experiencing financial barriers compared with women with no education. Women living in households with 4–6 members had higher odds of financial barriers (OR = 1.15; 95% CI: 1.09–1.22), as did those living in households with ≥ 7 members (OR = 1.15; 95% CI: 1.09–1.23), compared with women living in households with ≤ 3 members. Women in the highest wealth category had substantially lower odds of financial barriers than those in the lowest category (OR = 0.30; 95% CI: 0.28–0.33). Regional disparities persisted, with women in Sool region having higher odds of financial barriers (OR = 2.20; 95% CI: 1.95–2.48), and urban residents experiencing higher odds than rural residents (OR = 1.30; 95% CI: 1.22–1.38). Conclusion Financial barriers affect approximately two-thirds of reproductive-age women in Somalia and are associated with socioeconomic, household, and geographic inequalities. These findings highlight the importance of strengthening financial protection mechanisms and promoting equitable access to healthcare, particularly among socioeconomically disadvantaged women and underserved regions, to support progress toward universal health coverage in Somalia. Clinical trial number Not applicable.",
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s44282-026-00688-w.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44282-026-00688-w.pdf",
+  "pdf_urls": [
+   "https://link.springer.com/content/pdf/10.1007/s44282-026-00688-w.pdf",
+   "https://doi.org/10.1007/s44282-026-00688-w"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7204200155",
+  "doi": "10.1186/s41043-026-01535-z",
+  "title": "Overweight and obesity among women of reproductive age in Malawi: a multilevel analysis of the 2024 demographic and health survey",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Journal of Health Population and Nutrition",
+  "issn": "16060997",
+  "publisher": "BioMed Central",
+  "authors": [
+   "George Chikondi Samu",
+   "Rubina Karki",
+   "Noreen Clara Ng’ambi",
+   "Modupe Mary Abiona",
+   "Gibson Mphemvu",
+   "Sharada Karki",
+   "Sellina Samu",
+   "Bishnu Kumar Karki"
+  ],
+  "abstract": "The prevalence of overweight and obesity among women of reproductive age is increasing in Malawi. The aim of the current study is to estimate the national prevalence and individual, household and community correlates of overweight and obesity using the 2024 Malawi Demographic and Health Survey (MDHS). The analytic sample consisted of 9,199 non-pregnant women aged 15–49 years with valid anthropometry residing in 769 EAs. Overweight or obesity was defined as BMI ≥ 25.0 kg/m². We fitted four random-intercept logistic models by maximum likelihood, using Laplace approximation, to this same sample. We obtained prevalence estimates incorporating sampling weights, strata and EAs by calculating weighted prevalence. We conducted sensitivity analyses by estimating a design-based survey-weighted generalized linear model, using seven-point adaptive Gauss–Hermite quadrature, modified Poisson regression with EA-clustered robust standard errors, and BMI-for-age classification for adolescents. Prevalence weighted for the survey design for overweight or obesity was 24.0% (95% CI 22.8–25.2), and for obesity it was 6.7% (95% CI 6.1–7.4). The unweighted national proportion for BMI ≥ 25.0 kg/m2 was 25.4% (2,339/9,199). In the fully adjusted model we found that the richest quintile had higher odds compared to the poorest (AOR 3.63, 95% CI 2.90–4.54), women with a higher education had higher odds compared to no education (AOR 2.00, 95% CI 1.39–2.87), women with parity between three and four had higher odds compared to nulliparous women (AOR 1.56, 95% CI 1.12–2.18), and women who resided in urban areas had higher odds compared to rural areas (AOR 1.33, 95% CI 1.14–1.56). Primary education was not independently associated with the outcome. The predicted probability increased from 9.9% at age 15 and increased to approximately 34% at 42.8 years (95% CI 38.9–46.7), which was the estimated turning point and from there decreased. Between community variance was 0.102 (95% CI 0.043–0.173), ICC was 0.030 (95% CI 0.013–0.050) and MOR was 1.36 (95% CI 1.22–1.49). Approximately one in four Malawian women of reproductive age were overweight or obese, with the top two quintiles of socioeconomic position, women in the 35–44 years age range, those with 4 or more children and urban residents being most affected. Thus, programmes that nutritionists and other public health officials are already running should be broadened to include the excess weight problems along with the existing problems with undernutrition. At the same time, this needs to be watched closely so that while problems with excess weight are addressed, the problems in the poor and rural communities that they continue to face with malnutrition are not forgotten. Because this study used data from a cross-sectional study, it cannot establish the causal pathways.",
+  "oa_url": "https://doi.org/10.1186/s41043-026-01535-z",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s41043-026-01535-z",
+   "https://www.researchsquare.com/article/rs-10574637/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-10574637/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "maternal overweight",
+   "maternal obesity",
+   "women of reproductive age",
+   "Malawi",
+   "determinants of obesity",
+   "body mass index",
+   "urban residence",
+   "parity"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7246472421",
+  "doi": "10.1007/s44192-026-00702-2",
+  "title": "Exploring the role of Infertility-related stress as a mediator between infertility durationand marital adjustment among infertile women in Bangladesh",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Discover Mental Health",
+  "issn": "27314383",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Most. Rawnak Islam",
+   "Liza Akter",
+   "Masom Mia"
+  ],
+  "abstract": "Infertility places a heavy emotional and marital burden on women, however, knowledge about how the length of infertility affects marital adjustment, and the role of infertility-related stress in this process, is very scarce in Bangladesh. This study examined whether infertility-related stress mediate the association between infertility duration and marital adjustment among infertile women in Bangladesh. This cross-sectional study recruited 179 infertile married women from a tertiary infertility hospital in Rajshahi, Bangladesh, using purposive sampling. Data were collected using a semi-structured questionnaire. Infertility-related stress was assessed with the Bangla version of the Infertility-Related Stress Scale (IRSS), and marital adjustment was measured using the Bangla version of the Locke–Wallace Short Marital Adjustment Test (LWSMAT). Chi-square tests examined the association between participant characteristics and stress levels, the mediating effect was tested using the Hayes PROCESS macro (Model 4) with 5,000 bootstrap samples, followed by covariate-adjusted, curvilinear, and moderated-mediation analyses. High infertility-related stress was more common among rural women, women with secondary education, and women with primary infertility. Longer infertility duration was associated with higher stress (B = 0.81, p < 0.001), and higher stress was associated with poorer marital adjustment (B = − 0.60, p < 0.001). The indirect effect of duration on marital adjustment through stress was significant (ab = − 0.49, 95% CI [− 0.81, − 0.22]) and accounted for about 40% of the total effect; it remained significant after adjustment for covariates. The direct effect was also significant (c′ = −0.72, p = 0.049), indicating partial mediation. Stress increased with duration up to about 11 years and then levelled off, and the analysis did not provide sufficient evidence that the indirect effect differed between primary and secondary infertility. These findings suggest that infertility-related stress is an important and potentially modifiable factor associated with poorer marital adjustment in women with prolonged infertility. Integrating psychological screening and brief counselling into routine infertility care may help support marital wellbeing, particularly for rural women and those with primary infertility. Not applicable.",
+  "oa_url": "https://doi.org/10.1007/s44192-026-00702-2",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s44192-026-00702-2"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7166586057",
+  "doi": "10.1007/s44187-026-01390-1",
+  "title": "Cowpea consumption pattern and comparative nutritional quality of local and improved varieties of cowpea (Vigna unguiculata L. Walp) in Oyo town, Southwest Nigeria",
+  "date": "2026-12-06",
+  "year": "2026",
+  "journal": "Discover Food",
+  "issn": "27314286",
+  "publisher": "Springer Nature",
+  "authors": [
+   "Victor Taiwo Oyinwola",
+   "Michael Adesokan",
+   "Paulina Olufunke Adeniji",
+   "Oluwaseun Ariyo"
+  ],
+  "abstract": "Protein-energy malnutrition and micronutrient deficiencies remain public health burden in sub-Saharan Africa, driven in part by low consumption of affordable, nutrient-dense plant foods. Cowpea ( Vigna unguiculata L. Walp.) is an affordable and nutritionally rich legume that is widely cultivated in Nigeria, yet its utilisation remains suboptimal. This study investigated cowpea consumption patterns among adults in Oyo town, Southwest Nigeria, and compared the proximate composition, mineral content, and antinutritional factor levels of two commonly consumed local cowpea varieties, Vigna unguiculata L. Walp ( Oloyin and Sokoto white ) with two IITA-improved varieties (IT99K-573-1-1 and IT07K-318-33). A mixed-methods cross-sectional design was employed. Qualitative data were collected using six focus group discussion sessions with 60 cowpea sellers and four sessions with 40 consumers across the four Local Government Areas of Oyo town. Laboratory analyses of proximate composition, mineral content, and antinutritional factors (tannin and phytate) were conducted using standard AOAC (2005) methods and atomic absorption spectrophotometry. Fat (g/100 g), metabolizable energy (g/100 g), zinc (mg/100 g) and iron (mg/100 g) were higher in IT99K-573-1-1 (1.73 ± 0.06; 445.64 ± 1.55; 0.89 ± 0.01; 3.182 ± 0.01) and IT07K-318-33 (1.61 ± 0.10; 436.45 ± 0.52; 0.73 ± 0.01; 2.791 ± 0.01) compared to Sokoto white (1.14; 426.6; 0.73 ± 0.01; 2.091 ± 0.01 ) and Oloyin (1.3; 431.7; 0.65 ± 0.01; 2.400 ± 0.01), respectively. Moisture content and Tannin (g/100 g) were lower in IT99K-573-1-1 (9.21 ± 0.11; 2.54 ± 0.11) and IT07K-318-33 (9.25 ± 0.10; 2.90 ± 0.10) compared to Sokoto white ( 10.60 ± 0.10; 4.10 ± 0.25) and Oloyin (10.60 ± 0.40; 4.90 ± 0.10). Among the local cowpea varieties, consumers showed a preference for Oloyin over Sokoto white , driven by taste, shorter cooking time, and higher affordability. Neither sellers nor consumers were aware of the improved varieties. Improved cowpea varieties offer superior nutritional quality notably higher micronutrient density and lower antinutritional factor content compared to commonly consumed local landraces. However, consumption patterns remained dominated by local varieties, driven by taste, cooking time and affordability. Systems-level barriers including market linkages, seed system integration, extension-trader disconnect explain the adoption gap. Multi-level interventions addressing seed access, farmer training, market linkages, and demand-led breeding are essential to bridge the nutritional quality-consumption gap and enhance cowpea’s contribution to dietary adequacy in Southwest Nigeria.",
+  "oa_url": "https://doi.org/10.1007/s44187-026-01390-1",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s44187-026-01390-1",
+   "https://www.researchsquare.com/article/rs-9740402/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-9740402/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "cowpea",
+   "proximate composition",
+   "mineral content",
+   "antinutritional factors",
+   "tannins",
+   "phytic acid",
+   "protein-energy malnutrition",
+   "micronutrient deficiency"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 11
+ },
+ {
   "id": "W7244355862",
   "doi": "10.68479/001c.176995",
   "title": "Economic Contributions and Supply-Chain Linkages of Oklahoma’s Goat Industry: An Input–Output Analysis",
@@ -158,6 +463,79 @@
   "found_at": "2026-12-07",
   "summary_id": null,
   "relevance": 0
+ },
+ {
+  "id": "W7246154460",
+  "doi": "10.1080/23311886.2026.2773835",
+  "title": "Mobile money and beyond: drivers of financial technology adoption in Mozambique",
+  "date": "2026-12-05",
+  "year": "2026",
+  "journal": "Cogent Social Sciences",
+  "issn": "23311886",
+  "publisher": "Cogent OA",
+  "authors": [
+   "Bernardo Dumba Tomocene",
+   "Lucas Constantino Uachisso",
+   "Rosana da Glória Eduardo",
+   "Carlos Otávio de Freitas"
+  ],
+  "abstract": "Financial technology (FinTech) is a critical catalyst for financial inclusion among underprivileged households in developing economies. However, adoption remains uneven due to persistent gender and rural-urban disparities. This study examines the key socio-economic drivers of mobile money use in Mozambique by applying a logistic regression to World Bank survey data covering approximately 1,000 adults. The empirical results show that the age of the household head, mobile phone ownership, education level, geographic location, and receipt of both international remittances and agricultural payments significantly increase the probability of mobile money adoption. These findings underscore the need for mobile money providers and financial institutions to optimize agent network expansion and design accessible interfaces tailored for low-literacy users. Furthermore, the government can leverage these insights to structure targeted agricultural partnerships, refine regulatory frameworks, and subsidise rural digital infrastructure. Ultimately, these findings shift policy interventions away from generic financial literacy campaigns towards precision-targeted digital inclusion strategies that measurably boost user adoption rates.",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2773835?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2773835?needAccess=true",
+  "pdf_urls": [
+   "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2773835?needAccess=true",
+   "https://doi.org/10.1080/23311886.2026.2773835"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
+  "id": "W7244876162",
+  "doi": "10.1016/j.biombioe.2026.110288",
+  "title": "Economic feasibility of short-rotation woody crops for bioenergy production in Croatia",
+  "date": "2026-12-05",
+  "year": "2026",
+  "journal": "Biomass and Bioenergy",
+  "issn": "09619534",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Lorena Dabac",
+   "Alberto Ferraris",
+   "Saša Žiković"
+  ],
+  "abstract": "This study evaluates the economic performance of energy biomass production from SRWC plantations, using species-specific yield assumptions, production costs and Croatian biomass price references. A long-term financial assessment of poplar, willow, black alder and black locust was carried out over a 20-year production horizon on a Croatian forest site. Net present value (NPV) is used as the principal investment criterion and is complemented by internal rate of return, payback analysis, sensitivity analysis, a joint yield price scenario matrix, and break-even price and yield analysis. In the central case without direct state support, willow and poplar generate positive NPVs, while black alder and black locust are slightly negative and remain close to break-even. Willow has the highest NPV (EUR 1,844/ha), followed by poplar (EUR 1,650/ha), black alder (EUR -285/ha) and black locust (EUR -293/ha). Wood chip price is the dominant source of financial sensitivity, and a 20% price decline makes all four NPVs negative. Break-even prices are EUR 36.83/t fresh biomass for poplar, EUR 36.87/t for willow, EUR 43.59/t for black alder and EUR 46.99/t for black locust. Break-even yields remain below the low yield scenarios for poplar and willow but lie between the base and high assumptions for black alder and black locust. Energy normalised break-even values range from EUR 15.66 to 21.72/MWh. The findings indicate that SRWC profitability depends on the interaction of establishment intensity, harvesting technology and frequency, biomass productivity, moisture content and price conditions, rather than on yield or rotation length alone.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0961953426013644/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0961953426013644/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0961953426013644/pdf",
+   "https://doi.org/10.1016/j.biombioe.2026.110288"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "short rotation woody crops",
+   "bioenergy",
+   "economic feasibility",
+   "energy crops",
+   "Croatia"
+  ],
+  "topics": [
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-08",
+  "summary_id": null,
+  "relevance": 14
  },
  {
   "id": "W7244914863",
