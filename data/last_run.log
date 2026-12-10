@@ -1,19 +1,20 @@
-[2026-12-09 07:50:25] Memindai artikel terbit sejak 2026-12-06 untuk 10 topik...
-[2026-12-09 07:50:26]   Akses & informasi pasar petani: 1 hasil, 1 baru
-[2026-12-09 07:50:26]   Pemasaran, rantai pasok & rantai nilai: 8 hasil, 4 baru
-[2026-12-09 07:50:27]   Kelembagaan petani & tindakan kolektif: 7 hasil, 5 baru
-[2026-12-09 07:50:27]   Pemberdayaan petani & gender: 18 hasil, 8 baru
-[2026-12-09 07:50:28]   Ketahanan pangan rumah tangga: 9 hasil, 5 baru
-[2026-12-09 07:50:28]   Kelapa sawit: 1 hasil, 1 baru
-[2026-12-09 07:50:29]   Adopsi teknologi & pertanian digital: 3 hasil, 3 baru
-[2026-12-09 07:50:29]   Pembangunan pedesaan & kebijakan pertanian: 2 hasil, 1 baru
-[2026-12-09 07:50:29]   Komoditas: pisang, nanas, padi rawa: 3 hasil, 2 baru
-[2026-12-09 07:50:30]   Tenaga kerja & produktivitas perkebunan: 0 hasil, 0 baru
-[2026-12-09 07:50:30] Membuat ringkasan AI untuk maks. 3 artikel...
-[2026-12-09 07:50:34]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqnabhU1gXY64VBHiSK9"}
-[2026-12-09 07:50:36]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChqnajeDHpn5EB6ozq5H4"}
-[2026-12-09 07:50:37]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chqnapeqrnu8Hrsqrpjzr"}
-[2026-12-09 07:50:38] Total artikel baru: 30
-[2026-12-09 07:50:39] Fonnte menolak: request invalid on disconnected device
-[2026-12-09 07:50:39]   kanal Fonnte: gagal
-[2026-12-09 07:50:39] Notifikasi 1/1: gagal
+[2026-12-10 11:27:33] Memindai artikel terbit sejak 2026-12-07 untuk 10 topik...
+[2026-12-10 11:27:34]   Akses & informasi pasar petani: 2 hasil, 1 baru
+[2026-12-10 11:27:35]   Pemasaran, rantai pasok & rantai nilai: 12 hasil, 7 baru
+[2026-12-10 11:27:36]   Kelembagaan petani & tindakan kolektif: 18 hasil, 11 baru
+[2026-12-10 11:27:37]   Pemberdayaan petani & gender: 51 hasil, 36 baru
+[2026-12-10 11:27:38]   Ketahanan pangan rumah tangga: 19 hasil, 10 baru
+[2026-12-10 11:27:38]   Kelapa sawit: 4 hasil, 3 baru
+[2026-12-10 11:27:39]   Adopsi teknologi & pertanian digital: 9 hasil, 3 baru
+[2026-12-10 11:27:40]   Pembangunan pedesaan & kebijakan pertanian: 3 hasil, 0 baru
+[2026-12-10 11:27:41]   Komoditas: pisang, nanas, padi rawa: 2 hasil, 0 baru
+[2026-12-10 11:27:42]   Tenaga kerja & produktivitas perkebunan: 1 hasil, 0 baru
+[2026-12-10 11:27:42] Membuat ringkasan AI untuk maks. 3 artikel...
+[2026-12-10 11:27:44]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chsxx2XUQgjQ1nZkLawvM"}
+[2026-12-10 11:27:45]   Teks penuh gagal (https://www.sciencedirect.com/science/article/pii/S030442382...): HTTP Error 403: Forbidden
+[2026-12-10 11:27:46]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Chsxx7jkhqDWuc1tkTpNF"}
+[2026-12-10 11:27:49]   Anthropic HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChsxxNmsrnFmAJudoZ2DB"}
+[2026-12-10 11:27:50] Total artikel baru: 71
+[2026-12-10 11:27:51] Fonnte menolak: request invalid on disconnected device
+[2026-12-10 11:27:51]   kanal Fonnte: gagal
+[2026-12-10 11:27:51] Notifikasi 1/1: gagal
