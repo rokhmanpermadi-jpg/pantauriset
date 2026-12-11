@@ -125,6 +125,51 @@
   "relevance": 21
  },
  {
+  "id": "W7250246893",
+  "doi": "10.22214/ijraset.2026.86183",
+  "title": "Smart Agriculture: A Research Paper on AI-Based Crop Disease Identification Using Image Processing",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal for Research in Applied Science and Engineering Technology",
+  "issn": "23219653",
+  "publisher": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+  "authors": [
+   "N. D. Chandure",
+   "Parth Darda",
+   "Farhan Sheikh",
+   "Sachin Chavhan",
+   "Om Patil",
+   "Samir Parise",
+   "Aditya Rathod"
+  ],
+  "abstract": "Crop diseases are a major cause of yield loss for smallholder farmers, and delayed or incorrect visual diagnosis often leads to excessive and wrongly chosen pesticide and urea application. This study documents a community-based engineering project that follows the Smart Agriculture framework: a structured field study of the problem (pre-visit study, site mapping, technical observation, data recording and gap analysis), followed by the design, costing and feasibility assessment of a solution. The problem identified was unreliable field-level crop disease diagnosis caused by poor image-capture conditions, visual overlap between leaf diseases and nutrient deficiency, and the lack of offline, local-language guidance. The proposed solution is a lightweight smartphone application that uses a Convolutional Neural Network (CNN) with TensorFlow Lite for on-device inference, guided leaf capture, a confidence threshold of 85%, and regional-language treatment advice. The estimated total development cost is about ₹1,500, with no recurring hardware cost to farmers. An awareness session with 25 local farmers was used to map knowledge before and after the intervention. The study concludes that low-cost, offline-capable, local-language AI tools can narrow the last-mile gap between national digital agriculture initiatives and rural reality, provided they are supported by training and community institutions.",
+  "oa_url": "https://doi.org/10.22214/ijraset.2026.86183",
+  "pdf_url": "https://doi.org/10.22214/ijraset.2026.86183",
+  "pdf_urls": [
+   "https://doi.org/10.22214/ijraset.2026.86183"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "crop disease detection",
+   "smart agriculture",
+   "convolutional neural networks",
+   "TensorFlow Lite",
+   "on-device inference",
+   "mobile application",
+   "smallholder farmers",
+   "pesticide misuse"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
   "id": "W7222248645",
   "doi": "10.30892/gtg.68419-1900",
   "title": "IMPACT OF HOSTPRENEURS’ CHALLENGES ON TOURIST LOYALTY MEDIATED THROUGH TOURIST SATISFACTION",
@@ -167,6 +212,47 @@
   "relevance": 21
  },
  {
+  "id": "W7250270273",
+  "doi": "10.25258/ijpqa.17.12.6",
+  "title": "A Clinical Study of Bladder Injury and Vesicovaginal Fistula Following Obstructed Labour in a Tertiary Care Centre",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Pharmaceutical Quality Assurance",
+  "issn": "09759506",
+  "publisher": "Dr. Yashwant Research Labs Pvt. Ltd.",
+  "authors": [
+   "Kashyapkumar H. Jagani",
+   "Vatsal Gopalbhai Kordiya",
+   "Kairavi D. Rachhadiya"
+  ],
+  "abstract": "Background: Obstructed labour remains a leading cause of maternal morbidity in low-resource settings. Prolonged compression of the bladder between the fetal head and the pubic symphysis causes ischaemic necrosis and vesicovaginal fistula (VVF), while emergency operative delivery in a distorted lower segment predisposes to direct bladder injury. Aim: To study the incidence, risk factors, pattern, management and outcome of bladder injury and VVF following obstructed labour in a tertiary care centre. Methods: A prospective observational study of 52 women with bladder injury (n = 30) or obstetric VVF (n = 22) following obstructed labour, conducted over 24 months in the Department of Surgery and Obstetrics and Gynaecology. Sociodemographic and obstetric profile, nature of injury, fistula characteristics, management and outcome at 3 months were recorded and analysed. Results: Most women were young (mean age 24.1 ± 4.6 years), primigravidae (59.6%), rural (78.8%), unbooked (71.2%) and referred from peripheral centres (75.0%). Labour had lasted more than 24 hours in 63.5%. Cephalopelvic disproportion was the commonest cause of obstruction (46.2%), and 55.8% of babies were stillborn. Bladder injury occurred mainly during emergency caesarean section (76.7%), most often at the dome (56.7%); 90% were recognised intraoperatively and 96.7% healed after primary repair. Among VVF cases, midvaginal (40.9%) and juxtacervical (27.3%) fistulae predominated and 40.9% were complex. Overall closure after first repair was 86.4%, rising to 95.5% after a second attempt; 9.1% had residual incontinence. Conclusion: Bladder injury and VVF after obstructed labour are preventable consequences of delayed access to emergency obstetric care. Timely referral, partograph use, prompt caesarean delivery, careful surgical technique and early bladder catheterization can prevent most cases, and good outcomes are achievable with timely repair at a tertiary centre.",
+  "oa_url": "https://doi.org/10.25258/ijpqa.17.12.6",
+  "pdf_url": "https://doi.org/10.25258/ijpqa.17.12.6",
+  "pdf_urls": [
+   "https://doi.org/10.25258/ijpqa.17.12.6"
+  ],
+  "oa_status": "bronze",
+  "cited_by": 0,
+  "keywords": [
+   "obstructed labor",
+   "bladder injury",
+   "vesicovaginal fistula",
+   "emergency cesarean section",
+   "cephalopelvic disproportion",
+   "maternal morbidity",
+   "fistula repair",
+   "urinary incontinence"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
   "id": "W7248787240",
   "doi": "10.58346/jowua.2026.i4.073",
   "title": "Edge Assisted IoT Sensor Networks for Context Aware Smart Agriculture Adoption and Livelihood Resilience among Coconut Growers",
@@ -205,6 +291,1085 @@
   "found_at": "2026-12-10",
   "summary_id": null,
   "relevance": 23
+ },
+ {
+  "id": "W7250242479",
+  "doi": "10.3389/fsufs.2026.2019766",
+  "title": "Technology adoption and cost efficiency of vegetable farms in southern Benin: evidence from latent-class stochastic cost frontiers with endogenous adoption",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Senouwa Hector Valère KPANGON",
+   "Ygué Patrice Adégbola",
+   "Augustin K. N. Aoudji",
+   "Fabrice Géraud Crinot"
+  ],
+  "abstract": "Vegetable farming is central to employment and food security in Benin, yet inefficient input allocation constrains production performance. This study examines how certified seeds (CS), good agricultural practices (GAP) and irrigation, adopted singly (CS, GAP) or in combination (CS + GAP, GAP + irrigation and the full package CS + GAP + irrigation), are associated with cost efficiency among vegetable farms in southern Benin, accounting for unobserved heterogeneity and endogenous adoption. Using unbalanced panel data on 331, 432 and 437 households surveyed in 2018, 2020 and 2022 (1,200 observations), we first assign farms to latent classes with a finite-mixture model of farmer and farm characteristics (experience, credit access, off-farm activity and main crop), and then estimate class-specific stochastic cost frontiers on the pooled observations with a control-function correction for endogenous adoption. Three profiles emerge: Class 1 (37.33% of observations), Class 2 (43.50%) and Class 3 (19.17%), with mean cost-efficiency scores of 0.804, 0.767 and 0.491 (0.795 pooled). Technology adoption is associated with lower expected cost inefficiency, with the largest reductions in Class 3, which operates furthest from its frontier. Per additional hectare, and in units of log cost, the reductions in Classes 1, 2 and 3 are 0.207, 0.045 and 0.328 for certified seeds; 0.189, 0.064 and 0.161 for GAP (significant only in Class 1); 0.179, 0.137 and 0.635 for CS + GAP; 0.149, 0.113 and 0.460 for GAP + irrigation; and 0.217, 0.048 and 0.700 for the full package. The full package shows the largest reduction in Classes 1 and 3; CS + GAP shows the largest point estimate in Class 2 but is not statistically significant. Farmer group membership and location in Agricultural Development Hub 7 are associated with lower inefficiency in Class 1, credit access shows mixed associations, and distance to market shows no robust association within classes. The joint eta test rejects exogenous adoption in all three classes and in the pooled sample. Cost efficiency may therefore be supported by integrated technology packages and extension support tailored to farm profiles; credit access shows mixed associations and should be accompanied by complementary measures, with implications for the economic sustainability of smallholder vegetable production.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.2019766",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.2019766"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "vegetable production",
+   "technology adoption",
+   "cost efficiency",
+   "certified seed",
+   "good agricultural practices",
+   "irrigation",
+   "latent classes",
+   "stochastic cost frontier"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Ketahanan pangan rumah tangga",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 59
+ },
+ {
+  "id": "W7250262663",
+  "doi": "10.3389/fsufs.2026.1950340",
+  "title": "Multidimensional agroecological performance across agroecological zones: a TAPE-informed assessment of smallholder farms in Elgeyo Marakwet County, Kenya",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Manasseh Kibet",
+   "George Ariya",
+   "Ruth Njoroge",
+   "Abigael Nekesa Otinga"
+  ],
+  "abstract": "Agroecology is promoted across sub-Saharan Africa as a route to sustainable food systems, yet its multidimensional performance is rarely benchmarked at farm scale or disaggregated by biophysical context. We characterized the agroecological performance of 184 smallholder farms in three agroecological zones of Elgeyo Marakwet County, Kenya (90 highland, 45 midland and 49 lowland farms in seven wards; 96 men and 88 women), scoring each farm from 0 to 100 on the ten FAO Elements of Agroecology following the logic of the Characterization of Agroecological Transitions (CAET), the first step of the FAO Tool for Agroecology Performance Evaluation (TAPE). Scores were benchmarked by zone and gender using two-way analysis of variance, and related to a Visual Soil Quality Index and to self-reported household food adequacy using, respectively, a linear mixed-effects model with a random ward intercept and logistic regression, both adjusting for zone. Farms were at a moderately advanced level of agroecological performance (mean CAET 67.9, SD 12.1). Performance was highest for diversity (77), recycling (77) and the circular and solidarity economy (74) and lowest for efficiency (52) and responsible governance (54). Overall CAET did not differ significantly across zones (highland 69, midland 66, lowland 67; p = 0.23), but eight of ten elements differed significantly. The midland and lowland zones led on resilience, the highlands on recycling, human and social values and governance, and the midlands on diversity while lagging on efficiency. Women scored marginally higher than men (70 vs. 66, p = 0.04), a difference not robust to the aggregation rule. Higher CAET was robustly associated with better soil quality (+5.6 index points per SD, 95% CI 3.0–8.3, p < 0.001) and, after removing the food-adequacy indicator from the score, with higher odds of household food adequacy (odds ratio 2.7, 95% CI 1.7–4.2, p < 0.001), although the latter did not persist within wards. Agroecological performance here is thus uneven across elements, differs in composition rather than level across zones, and is positively associated with soil and food-security outcomes, supporting zone-differentiated, element-targeted support, particularly for input efficiency and governance.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1950340",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1950340"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "smallholder farming",
+   "agro-ecological zones",
+   "Tapes",
+   "gender differences",
+   "soil quality",
+   "household food security",
+   "agroecological diversity",
+   "recycling"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 53
+ },
+ {
+  "id": "W7250228650",
+  "doi": "10.3389/fsufs.2026.2014369",
+  "title": "Impact of the low-altitude economy on the resilience of agricultural industrial chains: evidence from Chinese prefecture-level cities",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Meiling Zhang",
+   "余欣悦",
+   "Xuanguo Xu",
+   "Fuhong Zhang",
+   "Nawab Khan"
+  ],
+  "abstract": "The low-altitude economy (LAE), as a novel industrial form empowered by technological innovation, provides critical technological and industrial support for modern agricultural systems. Strengthening agricultural industrial chain resilience (RAIC) is essential for ensuring food security and promoting high-quality agricultural development, yet empirical evidence linking LAE to RAIC remains limited. Using panel data from 296 prefecture-level cities in China from 2014 to 2024, this study adopts the difference-in-differences (DID) model and spatial econometric methods to examine the relationship between LAE and RAIC, its possible channels, and spatial patterns. The findings indicate a positive association between LAE and the composite RAIC index. The mechanism regressions provide empirical evidence consistent with the proposed roles of agricultural industrial structure upgrading and agricultural total factor productivity (TFP) growth. Heterogeneity analysis reveals regional differences, with more pronounced effects in Northeast China, major grain-producing regions, and high-elevation areas. Spatial analysis indicates positive direct and cross-city associations, suggesting that LAE development may be related to higher RAIC values in geographically connected regions. This study contributes prefecture-level evidence to research on digital agriculture and agricultural supply-chain resilience, offering theoretical insights into how emerging technology-based industries may reshape agricultural risk resistance. In practice, the findings inform differentiated regional policies for innovative agricultural applications and cross-regional coordination of agricultural industrial chains.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.2014369",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.2014369"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "low-altitude economy",
+   "digital agriculture",
+   "agricultural total factor productivity",
+   "food security",
+   "prefecture-level cities",
+   "regional heterogeneity",
+   "spatial spillover effects"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 44
+ },
+ {
+  "id": "W7250254219",
+  "doi": "10.3389/fsufs.2026.1998094",
+  "title": "What drives profitability in smallholder seed businesses? Evidence from cassava seed entrepreneurs in Tanzania",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Jessey A. Msami",
+   "Constantine Busungu",
+   "Purificator Andrew Kiwango",
+   "James Peter Legg"
+  ],
+  "abstract": "Commercialisation of the decentralised cassava seed systems is a key strategy for improving access to quality planting materials and accelerating adoption of improved cassava varieties in sub-Saharan Africa. In Tanzania, cassava seed entrepreneurs (CSEs) play a central role in multiplying and distributing quality-assured cassava seed, yet evidence on the factors associated with their profitability and commercial viability remains limited. This study examined profitability among CSEs using data from 106 randomly selected CSEs in Tanzania’s Lake and Western Zones. Profitability was defined as positive net income, calculated for each CSE as revenue from seed sales less total operational costs in their most recent cropping season within the 2022/23 to 2024/25 seasons. Descriptive statistics were used to compare profitable (n = 39) and non-profitable (n = 67) CSEs across socio-demographic, farm resource, enterprise management, institutional, financial, and asset ownership characteristics, with results informing variable selection for a binary logistic regression model identifying determinants of profitability. Only 36.8% of CSEs recorded a profit in their most recent cassava seed cropping season. Of the 14,776,000 cuttings produced across the CSEs assessed, only 4,128,000 were sold, giving an aggregate sales ratio (cuttings sold as a percentage of cuttings produced) of 27.9%. The multivariable analysis identified farmer association membership (odds ratio, OR = 3.28, 95% CI 1.09–9.88, p = 0.035), receipt of advance orders (OR = 5.36, 95% CI 1.06–27.07, p = 0.042), and ownership of an additional business (OR = 3.53, 95% CI 1.19–10.44, p = 0.023) as significant positive predictors of profitability, suggesting that social capital, market predictability, and income diversification may enhance business performance. Socio-demographic characteristics, farm size, extension access, and asset ownership were not significant after controlling for other factors. These findings indicate that the commercial viability of decentralised cassava seed systems is associated not only with production capacity but also with entrepreneurship, market linkages, and collective organisation. Policies promoting farmer organisations, business diversification, and mechanisms that aggregate and forecast seed demand could strengthen CSE profitability, supporting sustainable seed delivery and wider adoption of improved cassava varieties in Tanzania.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1998094",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1998094"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "firm profitability",
+   "agricultural societies",
+   "social capital",
+   "market predictability",
+   "income diversification",
+   "Tanzania",
+   "agricultural entrepreneurship",
+   "market linkages"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7250248248",
+  "doi": "10.3389/fsufs.2026.1945067",
+  "title": "Measuring food loss for SDG 12.3: a survey-sampling approach with evidence from India and international field tests",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Tauqueer Ahmad",
+   "Anil Kumar Rai",
+   "Prachi Misra Sahoo",
+   "A.K. Biswas"
+  ],
+  "abstract": "Reducing food loss is essential for achieving food security and SDG Target 12.3, yet reliable measurement remains challenging due to heterogeneous production systems, fragmented supply chains, and limited representative data. This study presents a customized survey-based methodological framework for estimating quantitative harvest and post-harvest food losses across diverse commodities and supply chains using probability-based, stratified multi-stage sampling design across country-specific requirements. The framework integrates enquiry-based reporting with objective measurements such as tree-level observations and Crop Cutting Experiments (CCEs), supported by design-based estimation and variance measures for statistical validity. The original methodology was implemented in three nationally representative surveys in India. The international field testing of the customized methodology was implemented in Mexico and Zambia. These experiences demonstrate feasibility of generation of reliable food loss estimates across diverse contexts and scalability for national and sub-national estimation. The study also illustrates compilation of the Food Loss Index (FLI) under SDG Indicator 12.3.1, highlighting survey sampling as a robust and adaptable foundation for institutionalized food loss measurement systems. Overall, the proposed framework offers a practical yet statistically sound approach to measuring food loss across diverse agricultural production systems. By integrating enquiry-based information with direct field measurements within a unified estimation framework, it produces reliable and comparable estimates that can be adapted to a wide range of production settings. In doing so, it strengthens the methodological foundation for national food loss statistics and provides a robust basis for evidence-based monitoring of SDG Target 12.3 through the FLI.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1945067",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1945067"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "SDG 12.3",
+   "post-harvest losses",
+   "harvest losses",
+   "survey sampling design",
+   "crop cutting experiments",
+   "food security",
+   "supply chain",
+   "India"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 37
+ },
+ {
+  "id": "W7250253835",
+  "doi": "10.4102/sajems.v29i1.6997",
+  "title": "Beyond access: Financial inclusion intensity and digital connectivity quality as drivers of FinTech adoption in sub-Saharan Africa",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "South African Journal of Economic and Management Sciences",
+  "issn": "10158812",
+  "publisher": "AOSIS",
+  "authors": [
+   "Salim Saidy",
+   "Asad Ul Islam Khan",
+   "Hasan Vergil"
+  ],
+  "abstract": "Background: Despite sub-Saharan Africa’s lead in global mobile money usage, adoption varies widely even among people with comparable access to phones and formal bank accounts. Existing studies rely on binary access measures that overlook the intensity of financial participation and the quality of digital engagement. Aim: This study investigates how financial inclusion intensity and digital connectivity quality are associated with FinTech adoption across sub-Saharan Africa. Setting: Sub-Saharan Africa. Methods: Using the 2025 Global Findex dataset spanning 35 sub-Saharan African nations, we develop the Socio-Demographic Technology Adoption and Financial Inclusion (STAFI) framework and construct two composite indices, the Financial Inclusion Index (FII) and the Digital Connectivity Index (DCI). We estimate logit, probit and complementary log-log models for three outcomes: digital transactions, mobile money accounts and digitally enabled accounts. Results: High financial inclusion is associated with substantially higher adoption across all three outcomes, and high digital connectivity with further gains. Income, education and workforce participation are positively associated with adoption, while modest gaps persist for women and rural residents. Adoption rises with age before declining, peaking in the mid-30s. Estimates are consistent across all three models and robust to country fixed effects and alternative index construction. Conclusion: FinTech adoption is strongest where individuals combine financial engagement capacity with functional digital skills, not simply where infrastructure is present. Contribution: Through the STAFI framework and the FII and DCI indices, the study shows that the depth and quality of engagement, rather than access alone, are associated with adoption, offering a basis for integrated financial inclusion strategies.",
+  "oa_url": "https://doi.org/10.4102/sajems.v29i1.6997",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.4102/sajems.v29i1.6997"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "fintech adoption",
+   "mobile money",
+   "digital financial inclusion",
+   "digital skills",
+   "gender gap",
+   "rural-urban gap",
+   "sub-Saharan Africa",
+   "electronic transactions"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 35
+ },
+ {
+  "id": "W7250230668",
+  "doi": "10.3389/fsufs.2026.1941658",
+  "title": "Vertical integration and agricultural enterprise resilience: evidence from edible mushroom enterprises in China",
+  "date": "2026-12-11",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Fang Zhou",
+   "Yaping Xie",
+   "Quanle Liao"
+  ],
+  "abstract": "Introduction Strengthening agricultural enterprise resilience is important for sustainable agricultural development and stable food supply. The edible mushroom industry provides a useful setting because its products are highly perishable, its value-chain stages are closely interdependent, and its market demand is sensitive to fluctuations. However, the relationship between vertical integration and enterprise resilience and the associated capability pathways remain insufficiently understood. This study examines these issues using firm-level evidence from Chinese edible mushroom enterprises. Methods Using data from 343 Chinese edible mushroom enterprises covering 2017–2022, with 1,773 valid firm-year observations, this study estimates two-way fixed effects models using 879 firm-year observations during the 2020–2022 COVID-19 shock period. Enterprise resilience is measured by profit changes relative to firms’ pre-pandemic operating baselines, while vertical integration is identified from firms’ 2017 business information. The capability analysis considers technological innovation, food quality management, and market channel capabilities. Robustness is assessed using a net-profit-based resilience measure, winsorization, and a balanced 2020–2022 subsample. Results Vertically integrated firms exhibit a stronger shock-period resilience recovery trajectory than non-integrated firms, and this result remains robust across alternative specifications. Vertical integration is positively associated with all three capabilities, while all three pre-shock capabilities are also positively associated with resilience recovery trajectories. These findings provide associational evidence consistent with the proposed capability pathways. This association is significantly stronger in major edible mushroom-producing regions and more pronounced among national-level leading agricultural enterprises, although the between-group difference by enterprise type is statistically weaker than the regional difference. Discussion The findings suggest that vertical integration is closely associated with stronger resilience recovery among edible mushroom enterprises during the COVID-19 shock period. Technological innovation, food quality management, and market channel capabilities provide complementary perspectives for understanding this relationship, while regional industrial conditions and firms’ resource and organizational foundations may shape the extent to which these advantages are realized. This study extends research on the resilience implications of vertical governance and highlights the potential relevance of selective vertical integration, capability building, and supply chain coordination for more resilient and sustainable agri-food systems.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1941658",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1941658"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "vertical integration",
+   "edible mushroom industry",
+   "technological innovation capability",
+   "food quality management",
+   "supply chain coordination",
+   "agri-food systems"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7250231682",
+  "doi": "10.1016/j.sftr.2026.102357",
+  "title": "Renewable energy adoption as a catalyst for agri-food system transformation in Ethiopia",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Sustainable Futures",
+  "issn": "26661888",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Teklu Gebretsadik Wana",
+   "Hélder Zavale",
+   "Lourenço Manuel",
+   "R. M. Chiulele"
+  ],
+  "abstract": "Renewable-energy interventions in rural areas are commonly evaluated in terms of energy access, household welfare, or agricultural productivity. However, their potential to generate multidimensional food-system transformation through complementary technology pathways remains insufficiently understood. This study examines whether and how biogas and solar adoption are associated with broader food-system transformation among smallholder households in Southern Ethiopia. Using a cross-sectional mixed-methods design covering 420 smallholder households, the study distinguishes non-adopters, biogas-only adopters, solar-only adopters, and joint biogas–solar adopters. A multidimensional Food System Transformation Index (FSTI) integrates productivity, income, nutrition, market integration, environmental sustainability, gender empowerment, and health. Multivalued treatment-effect models are combined with mediation analysis, formal super-additivity testing, heterogeneity analysis, matching-based robustness checks, and qualitative evidence to identify potential pathways and contextual conditions. FSTI increases progressively from non-adopters to single-technology adopters and is highest among joint adopters, with assumed adjusted differences of 0.083, 0.094, and 0.205 index points for biogas-only, solar-only, and joint adoption, respectively. Joint adoption is associated with potential gains through time and labor savings, productive energy use, irrigation expansion, and post-harvest storage. The estimated joint effect exceeds the additive benchmark of single-technology effects by 0.028 FSTI points, suggesting potential complementarity between biogas and solar technologies. However, the magnitude of these associations varies with household assets, credit, extension services, and market access, indicating that the availability of technology alone does not guarantee transformative outcomes. The findings suggest that renewable energy can serve as a platform for food-system transformation rather than merely an energy-access technology, particularly when complementary technologies are embedded in agricultural, financial, and institutional support systems. The policy implication is to shift from technology-specific dissemination to locally coordinated energy–agriculture portfolios that integrate biogas, solar productive uses, credit, extension, gender-responsive support, water management, and market linkages. The study contributes a mechanism- and complementarity-oriented framework for understanding how decentralized renewable energy can reshape multiple dimensions of smallholder food systems simultaneously.",
+  "oa_url": "https://doi.org/10.1016/j.sftr.2026.102357",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.sftr.2026.102357"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "renewable energy adoption",
+   "biogas",
+   "solar energy",
+   "food system transformation",
+   "smallholder households",
+   "technology complementarity",
+   "irrigation",
+   "postharvest storage"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 53
+ },
+ {
+  "id": "W7250275636",
+  "doi": "10.3390/su182412655",
+  "title": "The Evolution of Agricultural Technology and Food Security Governance in China Since 1953",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Sustainability",
+  "issn": "20711050",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Jianming Cai",
+   "Long Yu",
+   "Yi Gu",
+   "Xiaotian Cheng"
+  ],
+  "abstract": "Food security is a cornerstone of national security. This study traces how agricultural technology has reshaped food security in China since 1953. We develop an analytical framework linking five domains of agricultural technology to quantity, quality, physical access and affordability, and explain their relationship to the FAO framework. Drawing on policy documents, official statistics and published literature, we identify three phases: yield-oriented foundation building (1953–1978), transition towards yield and quality (1979–2001), and expansion of full-chain quality and safety governance (2002–2025). The evidence suggests interaction between technological capacity and governance priorities, interpreted as a hypothesis rather than an identified causal effect. Source suppression, process filtration, and accountability in circulation describe opportunities for intervention. By 2025, national grain production reached 714.88 million tonnes and reported per capita grain availability reached 508.9 kg; routine agricultural product monitoring reported 98.0% compliance among its samples. These indicators do not establish household dietary outcomes. Persistent constraints include uneven smallholder adoption, biosafety and data-security risks, fragmented information systems and limited hazard forecasting capacity. Translating emerging technologies into equitable and resilient food security will require coordinated technological, institutional and regulatory innovation, together with inclusive governance.",
+  "oa_url": "https://doi.org/10.3390/su182412655",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/su182412655"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "agricultural technology",
+   "food security governance",
+   "China",
+   "grain production",
+   "food quality and safety",
+   "biosafety",
+   "food supply chain monitoring",
+   "food security policy"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 48
+ },
+ {
+  "id": "W7250276414",
+  "doi": "10.9734/jeai/2026/v48i124691",
+  "title": "Constraints Faced by Traditional Rice Variety Growers in Mayiladuthurai District of Tamil Nadu, India",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Journal of Experimental Agriculture International",
+  "issn": "22310606",
+  "publisher": "Sciencedomain International",
+  "authors": [
+   "S. Sandhiya",
+   "B. Sudhakar",
+   "I. Isaac Devanand",
+   "V. Balamurugan",
+   "K Suseendran"
+  ],
+  "abstract": "Background: Traditional rice varieties are important for conserving genetic diversity and sustaining rural livelihoods; however, growers face several production, technological, marketing and financial constraints that may hinder their continued cultivation and commercial viability. Aims: To identify and analyse the major production, technological, marketing and financial constraints faced by traditional rice variety growers in Mayiladuthurai district of Tamil Nadu. Study Design: An ex-post facto research design was adopted for the study. Place and Duration of Study: The study was conducted in Mayiladuthurai district of Tamil Nadu, India, among traditional rice variety growers. The data were collected during August 2026. Methodology: A total of 250 traditional rice variety growers were included as respondents. The constraints were identified through a review of relevant literature, consultation with agricultural extension personnel and development professionals, and discussions with farmers from non-sample areas. The identified constraints were classified into four categories: production, technological, marketing and financial constraints. Data were analysed using frequency, percentage and ranking techniques. Results: High post-harvest investment (96.00%) was the major financial constraint, followed by delay in subsidies (95.20%). High labour wages (94.00%) and scarcity of agricultural labour (92.00%) were the major production constraints. Insufficient demonstrations (89.60%) emerged as the leading technological constraint. Among marketing constraints, low consumer awareness (93.60%) and poor market information (92.00%) were the most prominent. Conclusion: Traditional rice variety growers faced multiple constraints related to production, technology, marketing and finance. Strengthening extension services, ensuring timely financial assistance, improving seed availability, creating consumer awareness and developing better marketing and post-harvest infrastructure are essential for promoting the sustainable cultivation and marketing of traditional rice varieties.",
+  "oa_url": "https://doi.org/10.9734/jeai/2026/v48i124691",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.9734/jeai/2026/v48i124691"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "rice landraces",
+   "rice farmers",
+   "production constraints",
+   "technological constraints",
+   "marketing constraints",
+   "financial constraints",
+   "agricultural extension",
+   "seed availability"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 34
+ },
+ {
+  "id": "W7250209730",
+  "doi": "10.48175/ijarsct-41674",
+  "title": "GRAMGramVyapar AI: An AI-Driven Digital Platform for Empowering Rural Businesses and Transforming Local Commerce S",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Snehal B. Khode, Sakshi R. Gund, Bhavika M. Thorat",
+   "Puspendu Biswas Tanishka K. Chitte"
+  ],
+  "abstract": "Rural businesses play an important role in economic development, employment generation, and the preservation of traditional products and services. However, many rural entrepreneurs face challenges such as limited digital accessibility, inadequate market information, restricted customer reach, and difficulties in adopting modern business technologies. To address these challenges, this paper proposes GramVyapar AI, an artificial intelligence-driven digital platform designed to support rural entrepreneurs and local businesses through digital transformation. The proposed platform aims to provide an accessible environment for business-related information, intelligent assistance, and improved digital participation. It combines web-based technologies, database services, and artificial intelligence to establish a structured approach to rural business support. The proposed system focuses on simplifying digital interactions and addressing the technological requirements of rural enterprises. Its conceptual architecture, functional approach, and development methodology are presented in this paper. The effectiveness of the platform will be assessed through functional testing, usability evaluation, and feedback from intended users after implementation. The proposed approach aims to contribute towards bridging the digital divide and creating better opportunities for rural businesses in the evolving digital economy..",
+  "oa_url": "https://doi.org/10.48175/ijarsct-41674",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-41674",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-41674"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "rural enterprises",
+   "rural entrepreneurship",
+   "local commerce",
+   "digital transformation",
+   "digital divide",
+   "rural entrepreneurs",
+   "market information access",
+   "customer reach"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
+  "id": "W7140236189",
+  "doi": "10.1371/journal.pone.0346278",
+  "title": "Effect of an integrated community-based intervention on antenatal care, incidence of malaria in pregnancy, adverse pregnancy and birth outcomes in rural Mali and Burkina Faso: The INTEGRATION cluster randomized trial",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "PLoS ONE",
+  "issn": "19326203",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Joel D. Bognini",
+   "Mahamadou Dembéle",
+   "Biébo Bihoun",
+   "Kadiatou Koita",
+   "Sirima Traore",
+   "Toussaint Rouamba",
+   "Minh Huyen Ton Nu Nguyet",
+   "Oumou Yacouba Coulibaly",
+   "Jean-Baptiste N’Tapke",
+   "Dario Scaramuzzi",
+   "Eve Worrall",
+   "Jenny Hill"
+  ],
+  "abstract": "Background The WHO recommends at least eight antenatal care (ANC) contacts per pregnancy to improve maternal and child health. However, ANC coverage remains low in many settings in sub-Saharan Africa. Preventive measures, including intermittent preventive treatment of malaria with sulfadoxine-pyrimethamine during pregnancy (IPTp-SP), are crucial for reducing adverse pregnancy outcomes. This study assessed the effect of a community-based intervention on ANC attendance, maternal and child health outcomes and malaria incidence in pregnancy in rural Mali and Burkina Faso. Methods This is a secondary analysis based on data from the INTEGRATION randomized cluster trial, encompassing 40 trial clusters (20 in Mali and 20 in Burkina Faso). The INTEGRATION intervention consisted of delivering IPTp-SP to pregnant women during seasonal malaria chemoprevention home visits from July to October over two consecutive years (2022 and 2023). Outside this four-month period, as in the control arm, IPTp-SP was given at the maternity clinic. Data were collected from the 40 study health facilities between January 2020 and June 2022 (pre-intervention period) and July 2022 and April 2024 (post-intervention period). The primary outcomes were ANC4 + coverage, cumulative incidence of malaria in pregnancy, and adverse pregnancy and birth outcomes, defined as any of the following: prematurity, low birth weight, stillbirth, or maternal death. A difference-in-differences model assessed the intervention’s effect on outcomes at the cluster level. Statistical significance was set at a 0.05 level. Results A total of 11,199 women in Burkina Faso and 35,351 women in Mali delivered during the study period. After adjusting for age and parity, the intervention did not show any statistically significant effect on ANC4 + coverage (Burkina Faso: −2.598; 95% CI [−13.400–8.202], Mali: −2.72; 95% CI [−14.35–8.91]), adverse pregnancy and birth outcomes (Burkina Faso: −0.194; 95% CI [−4.375–6.593], Mali: −0.36; 95% CI [−8.61–7.89]), or cumulative incidence of malaria in pregnancy (Burkina Faso: 125.56; 95% CI [−389–640], Mali: −12.68; 95% CI [−221–196]). Conclusion In both Burkina Faso and Mali, the four-month community-based intervention did not yield any statistically significant effect on maternal or pregnancy outcomes. Extending the duration of such interventions may be necessary to achieve meaningful reductions in the targeted outcomes. Trial registration Retrospectively registered on August 11th, 2022; registration # PACTR202208844472053 (Pan African Clinical Trials Registry: https://pactr.samrc.ac.za/Search.aspx). Protocol v4.0 dated September 04, 2023. Trail sponsor: University of Sciences Techniques and Technologies of Bamako (USTTB), Mali.",
+  "oa_url": "https://doi.org/10.1371/journal.pone.0346278",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pone.0346278",
+   "https://www.medrxiv.org/content/medrxiv/early/2026/03/23/2026.03.19.26348775.full.pdf",
+   "https://doi.org/10.64898/2026.03.19.26348775"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "prenatal care",
+   "malaria in pregnancy",
+   "IPTp-SP",
+   "seasonal malaria chemoprevention",
+   "community-based intervention",
+   "home visits",
+   "antenatal care coverage",
+   "adverse pregnancy outcomes"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7250236381",
+  "doi": "10.1186/s12913-026-16326-9",
+  "title": "Smart device ownership and community healthcare utilization among older adults: micro-level evidence from China",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "BMC Health Services Research",
+  "issn": "14726963",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Jianguo Zhao",
+   "Ge Yang",
+   "Jingjing Wang"
+  ],
+  "abstract": "Background Against the backdrop of intensifying population aging in China, community healthcare services have emerged as a core pillar for meeting the health needs of older adults. The widespread adoption of smart devices is profoundly reshaping health management practices and healthcare-seeking behaviors among the older population. However, the specific impacts of smart device ownership on community healthcare utilization and their underlying mechanisms remain to be systematically elucidated. Methods Drawing on data from the 2023 China Longitudinal Aging Social Survey (CLASS), this study performed a systematic set of empirical analyses. First, we employed a zero-inflated negative binomial (ZINB) regression model as the baseline specification to examine the impact of Smart Device Ownership on older adults’ community healthcare utilization. Next, we conducted robustness checks using multiple approaches, including alternative variable measurements and sample range restriction. To address potential endogeneity and self-selection bias, we further applied the instrumental variable (IV) method and propensity score matching (PSM). Finally, we performed heterogeneity analysis and mediation effect analysis to explore the underlying patterns and mechanisms in greater depth. Results Smart device ownership exerted a significant positive effect on older adults’ community healthcare utilization at the 1% significance level. The positive effect of smart device ownership on community healthcare utilization was more pronounced among older adults with higher educational level, urban hukou or urban residence, and a larger number of co-residing family members. However, this positive effect showed a marginally diminishing trend with advancing age. In addition, Smart device ownership may promote older adults’ community healthcare utilization through three mechanisms: improved online health management, offline physical exercise, and social interaction. Conclusions Optimizing the allocation of primary care resources through digital and intelligent technologies offers a promising pathway. Effective entry points include deepening age-friendly adaptation and universal promotion of smart terminals, implementing targeted interventions that are stratified by need and coordinated across urban and rural areas, and building a technology-empowerment framework that integrates health management, physical activity promotion, and social interaction in a synergistic manner. This study provides useful empirical evidence for China’s efforts in actively responding to population aging and implementing the strategy of prioritizing health in development. Clinical trial number Not applicable.",
+  "oa_url": "https://doi.org/10.1186/s12913-026-16326-9",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12913-026-16326-9"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "older adults",
+   "health-seeking behavior",
+   "physical activity",
+   "social interaction",
+   "population aging",
+   "primary care",
+   "China"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 31
+ },
+ {
+  "id": "W7250249063",
+  "doi": "10.1057/s41295-026-00513-3",
+  "title": "Dual geography of Eastern and Southern Europe’s peripheries and their opposite compensatory strategies",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Comparative European Politics",
+  "issn": "14724790",
+  "publisher": "Palgrave Macmillan",
+  "authors": [
+   "Tomasz Zarycki"
+  ],
+  "abstract": "This article identifies a structural similarity across several Southern and Eastern European countries, focusing on the dual configuration of their economic, political, and symbolic geographies. Using the Western European core, particularly the so-called “Blue Banana”, as a reference point, the article demonstrates how distance from this central zone generates salient internal spatial divides within individual states. These divides are most pronounced in Poland (commonly framed as the split between “Poland A” and “Poland B”) and in Italy (the contrast between Northern Italy and the Mezzogiorno). Comparable spatial logics can also be observed in Hungary, Slovakia, and Spain. Regions that are more distant from the core and economically marginalized tend to display markedly stronger support for illiberal political forces than wealthier regions located closer to the core. This regional pattern sheds light on broader societal responses to peripherality by revealing two opposing compensatory strategies. The article argues that both strategies are grounded in processes of orientalization, but differ in how their significant Others are defined: in one case, the internal Other associated with peripheral regions, and in the other, the external Other, typically linked to migrants or more distant peripheral societies.",
+  "oa_url": "https://link.springer.com/content/pdf/10.1057/s41295-026-00513-3.pdf",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1057/s41295-026-00513-3.pdf",
+  "pdf_urls": [
+   "https://link.springer.com/content/pdf/10.1057/s41295-026-00513-3.pdf",
+   "https://doi.org/10.1057/s41295-026-00513-3"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "peripherality",
+   "compensatory strategies",
+   "orientalization",
+   "regional disparities",
+   "illiberalism",
+   "Hungary",
+   "Slovakia",
+   "Spain"
+  ],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7250230398",
+  "doi": "10.1001/jamanetworkopen.2026.47162",
+  "title": "Food Insecurity and Cognitive Function in Older Adults in Lebanon",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "JAMA Network Open",
+  "issn": "25743805",
+  "publisher": "American Medical Association",
+  "authors": [
+   "Aya El Sammak",
+   "Berthe Abi Zeid",
+   "Martine Elbejjani",
+   "Carlos F. Mendes de Leon",
+   "Hala Ghattas",
+   "Sawsan Abdulrahim",
+   "Alexandra Abi Nassif",
+   "Monique Chaaya",
+   "Fredrick Conrad",
+   "Khalil El‐Asmar",
+   "Mayssan Kabalan",
+   "Stephen J. McCall"
+  ],
+  "abstract": "Importance The burden of dementia and cognitive decline is increasing as populations age. Food insecurity has been found to be associated with impaired cognitive function; however, evidence from settings where conflict, displacement, and economic crises drive food insecurity is limited. Objective To assess the association between household food insecurity and cognitive function among older adults in Lebanon. Design, Setting, and Participants This cross-sectional analysis used baseline data (October 9, 2023, to September 10, 2024) from the Lebanon Study on Aging and Health (LSAHA). Participants included adults 60 years or older from 1 urban and 1 rural district in Lebanon. Exposure Food insecurity was assessed using the 8-item Food Insecurity Experience Scale, which classifies respondents as food secure, moderately food insecure, or severely food insecure based on household experiences during the past 12 months. Main Outcomes and Measures Cognitive function was assessed using a comprehensive battery, aligned with the Harmonized Cognitive Assessment Protocol, including assessments across 5 domains (memory, language, executive function, visuospatial ability, and orientation). General and domain-specific cognitive scores were derived using confirmatory factor analysis. Associations between food insecurity and domain-specific and general cognitive outcomes were examined using linear regression models. Models were adjusted for age, sex, place of residence, educational level, noncommunicable diseases, social support, and wealth. Results Of 2542 older adults (median [IQR] age, 68.9 [63.9-75.5] years; 1579 [53.6%] female), 558 (21.5%) were moderately food insecure and 378 (11.8%) were severely food insecure. Severe food insecurity showed stronger associations with poorer cognitive performance across domains than moderate food insecurity. After confounders were accounted for, compared with food secure adults, severely food insecure participants had lower cognitive scores, including 0.22 SD (95% CI, −0.38 to −0.07 SD) lower for orientation, 0.15 SD (95%CI, −0.29 to −0.01) lower for executive function, and 0.17 SD (95% CI, −0.31 to −0.03 SD) lower for the general cognitive score. Point estimates for memory, language, and visuospatial ability were lower, but the 95% CIs included the null (0.10 SD [95% CI, −0.24 to 0.03 SD] lower, 0.12 SD [95% CI, −0.27 to 0.03 SD] lower, and 0.08 SD [95% CI, −0.23 to 0.07 SD] lower, respectively). Conclusions and Relevance In this cross-sectional study, severe food insecurity was associated with lower cognitive function among older adults. Integrating food insecurity screening into health care and strengthening social protection and cross-sectoral collaboration may safeguard both food security and cognitive well-being in Lebanon and in similar settings facing conflict and polycrisis.",
+  "oa_url": "https://doi.org/10.1001/jamanetworkopen.2026.47162",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1001/jamanetworkopen.2026.47162"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "food insecurity",
+   "cognitive function",
+   "older adults",
+   "dementia risk",
+   "executive function",
+   "memory",
+   "Lebanon",
+   "economic crisis"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7250259512",
+  "doi": "10.56946/jzs.v4i2.1050",
+  "title": "Length-Weight Relationships and Relative Condition Indices of 14 Penaeid Shrimps from the Indus Delta Creeks, Pakistan",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Journal of Zoology and Systematics",
+  "issn": "30058309",
+  "publisher": "Science Research Publishers",
+  "authors": [
+   "Muhammad Wasim Khan",
+   "Ghulam Abbas",
+   "Tahseen Ara"
+  ],
+  "abstract": "Pakistan’s poultry sector, employing over 1.5 million people, is a cornerstone of food security and rural incomes. However, disease prevents the industry from reaching its full potential, causing heavy annual losses. This review compiles the most recent data on major poultry diseases in Pakistan, including Newcastle disease (ND), avian influenza (AI), infectious bursal disease (IBD), Marek’s disease (MD), infectious bronchitis (IB), fowl pox, mycoplasmosis, fowl cholera, colibacillosis, salmonellosis, coccidiosis, histomoniasis, aspergillosis, and mycotoxicosis. For each disease, it examines the causative agent, pathogenesis, clinical presentation, epidemiology in Pakistan, and diagnostic methods. Emerging constraints, such as antimicrobial resistance (AMR), vaccine failure due to antigenic mismatch, historical highly pathogenic avian influenza (HPAI) outbreaks and enzootic H9N2, and challenges posed by backyard poultry production, are also addressed. Finally, evidence-based recommendations aligned with the global One Health approach are proposed for veterinarians, industry stakeholders, researchers, and policymakers working to improve poultry health in Pakistan.",
+  "oa_url": "https://doi.org/10.56946/jzs.v4i2.1050",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.56946/jzs.v4i2.1050"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "penaeid shrimp",
+   "length-weight relationship",
+   "shrimp growth"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7250269549",
+  "doi": "10.3390/ijgi15120555",
+  "title": "Assessing Food Security Among the Rural Tribal Population in India: A Study of Alirajpur District, Madhya Pradesh, India",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "ISPRS International Journal of Geo-Information",
+  "issn": "22209964",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Kakoli Saha",
+   "Bodi Surya Pratap Chandra Kishore",
+   "M. R. Delavar",
+   "Prantika Bhowmick",
+   "Madhumita Chowdhury"
+  ],
+  "abstract": "Food insecurity is a pressing issue among tribal communities in India. The tribal districts are identified as severely food insecure. To improve the situation, several schemes and development programmes were launched. This research addresses an overarching research question: does food security remain a challenge in the tribal districts of India? To answer the question, a food security assessment framework is proposed that incorporates statistical techniques, a Geographic Information System (GIS), Python-based data analysis, and machine learning (ML) techniques. The robust nature of the methodology helped us to analyse secondary source data from 541 villages in Alirajpur District, Madhya Pradesh, India, across three parameters and 13 sub-parameters of food security. The GIS maps generated in this research show the spatial distribution of villages in low, medium and high categories of food security and its constituent parameters, such as Food Availability, Access and Absorption. Spatial analysis reveals that vulnerable food-insecure villages in the district are mainly concentrated in the northern and southwestern parts, dominated by dense forest and steep slopes. The study concludes that villages in Alirajpur exhibit poor performance in food security with 70% of total villages falling within the lowest category of the Food Security Index.",
+  "oa_url": "https://doi.org/10.3390/ijgi15120555",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/ijgi15120555"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "food security",
+   "tribal communities",
+   "rural villages",
+   "Madhya Pradesh",
+   "food security index",
+   "food availability",
+   "food access",
+   "food absorption"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7250211162",
+  "doi": "10.9734/arja/2026/v19i4951",
+  "title": "Influence of a Superabsorbent Polymer and Drip Irrigation Regimes on Yield, Fruit Attributes and Economics of Banana (Musa spp.) cv. Rajapuri",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Asian Research Journal of Agriculture",
+  "issn": "2456561X",
+  "publisher": "Sciencedomain International",
+  "authors": [
+   "Shweta Hiremath",
+   "R. B. Hirekurubar",
+   "Suvarna Patil",
+   "R. Raghunatha"
+  ],
+  "abstract": "A field experiment was conducted during 2024–25 at the Horticulture Research and Extension Centre, Badakundri, Karnataka, India, to evaluate a superabsorbent polymer under different drip irrigation regimes in banana (Musa spp.) cv. Rajapuri. Six combinations of nominal polymer rates (0 and 15 kg ha⁻¹) and irrigation intervals (daily, every five days and every seven days) were arranged in a randomised block design with four replications. Irrigation volumes per event were identical across intervals within each growth stage. The polymer-treated daily-irrigation regime (T4) recorded the highest bunch weight (12.31 kg), hand weight (1.96 kg), finger length (15.08 cm), finger girth (4.10 cm) and estimated yield (30.76 t ha⁻¹). Polymer-treated plants flowered 15.00–17.75 days later than their corresponding untreated controls, and hand weight was greater under each matched irrigation schedule. The corresponding numerical yield increases were 9.08%, 2.17% and 6.07% for daily, five-day and seven-day irrigation, respectively; all three absolute differences were smaller than the reported critical difference of 3.15 t ha⁻¹. A factorial analysis of treatment summaries indicated variation in yield among irrigation regimes (approximate p = 0.020), whereas evidence of a polymer main effect or an interaction was inconclusive. No significant differences were detected in hands per bunch, fingers per hand or total soluble solids in the summary-based omnibus tests. Under a common cultivation cost of INR 422,500 ha⁻¹, T4 had the highest estimated net return (INR 346,562.50 ha⁻¹) and benefit:cost ratio (1.82). The findings distinguish responses in bunch and fruit development from changes in flowering duration and identify promising management combinations for further cultivar-specific irrigation and economic evaluation.",
+  "oa_url": "https://doi.org/10.9734/arja/2026/v19i4951",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.9734/arja/2026/v19i4951"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "banana",
+   "superabsorbent polymers",
+   "drip irrigation",
+   "irrigation interval",
+   "bunch weight",
+   "fruit traits",
+   "flowering time",
+   "yield"
+  ],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7250250858",
+  "doi": "10.30574/wjaets.2026.21.3.0524",
+  "title": "MICROBIAL BIOPESTICIDES IN INDIA",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "World Journal of Advanced Engineering Technology and Sciences",
+  "issn": "25828266",
+  "publisher": "GSC Online Press",
+  "authors": [
+   "Raju Krishna Chalannavar",
+   "Hosamani PA",
+   "Deepika Gupta",
+   "Ravindra B. Malabadi"
+  ],
+  "abstract": "Biopesticides can be defined as bio-based substances, derived from bacteria, entomopathogenic fungi, plants, nematodes, and viruses, acting against crop pests with different mechanisms of action. Biopesticides represent a promising solution for achieving sustainable agriculture in India by offering environmentally friendly alternatives to chemical pesticides. Microbial biopesticides consist majorly of fungi, bacteria, viruses or entomopathogenic nematodes as bioactive principles. The fungal based biopesticides especially Trichoderma spp., are abundant in Indian market than other microbe based formulations. In India, strains of B. thuringensis, Bacillus sphaericus and Bacillus subtilis are registered as bacterial biopesticides. Inappropriately using synthetic chemical pesticides on a large scale to protect crops has led to a number of threats, such as insecticide residues in crop products, outbreaks, resurgence, the creation of secondary pests, and insecticide resistance. Biopesticides are environment friendly and safer than classical chemical pesticides. Hence, in the recent years, considerable attention has been paid towards exploitation of biopesticides in protection of food crops/commodities from pest infestations and the associated losses. However, several challenges remain, including issues with formulation stability, limited farmer awareness, and supply chain complexities. Addressing these challenges through continued research, education, and policy support is crucial for maximizing the potential of biopesticides.",
+  "oa_url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2026-0524.pdf",
+  "pdf_url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2026-0524.pdf",
+  "pdf_urls": [
+   "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2026-0524.pdf",
+   "https://doi.org/10.30574/wjaets.2026.21.3.0524"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "microbial pesticides",
+   "biopesticide registration",
+   "Trichoderma",
+   "Bacillus thuringiensis",
+   "Bacillus sphaericus",
+   "Bacillus subtilis",
+   "entomopathogenic nematodes",
+   "entomopathogenic fungi"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7250199611",
+  "doi": "10.1186/s12890-026-05101-5",
+  "title": "Trends and disparities in mortality involving aspiration-related pneumonitis (ICD-10 J69) in the United States, 1999–2024: demographic, geographic, and urban–rural patterns",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "BMC Pulmonary Medicine",
+  "issn": "14712466",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Nazia Sharf Ud Din",
+   "Muhammad Hamza Dawood",
+   "Rabyiah Shakeel",
+   "Aqsa Yaqoob"
+  ],
+  "abstract": "Chemical aspiration pneumonitis and bacterial aspiration pneumonia are both coded on death certificates under International Classification of Diseases, Tenth Revision (ICD-10) code J69. We evaluated trends and disparities in mortality involving aspiration-related pneumonitis (ICD-10 J69) among U.S. adults aged ≥ 25 years, 1999–2024. We analyzed CDC WONDER multiple-cause-of-death data for deaths among U.S. adults aged ≥ 25 years with J69 recorded as an underlying or contributing cause. Age-adjusted mortality rates (AAMRs) per 100,000 and age-specific crude rates were calculated by sex, race and ethnicity, age group, census region, state, and urbanization. Trends were assessed with Joinpoint regression (annual percent changes [APCs] with 95% confidence intervals [CIs]). Sensitivity analyses restricted the outcome to J69 as the underlying cause and varied the model settings. Of 1,566,234 deaths with J69 recorded as an underlying or contributing cause, 29.9% had J69 as the underlying cause. The AAMR declined from 32.0 per 100,000 in 1999 to 24.0 in 2009 (APC: −2.5; 95% CI: −5.0 to − 1.6); from 2009 to 2024, the fitted trend showed no statistically significant sustained change (APC: −0.4; 95% CI: −1.0 to 1.2), although annual rates rose to 26.7 in 2021 before falling to 22.8 in 2024. Average annual AAMRs were 38.0 (men) and 20.2 (women); 29.3 (Black), 27.3 (White), 23.0 (American Indian or Alaska Native), and 21.2 (Hispanic adults); and 29.1 (South), 27.6 (Midwest), 26.8 (West), and 23.7 (Northeast). Average annual age-specific crude rates increased from 0.78 per 100,000 at 25–34 years to 470.5 at ≥ 85 years. Among Black adults, rates rose during 2019–2022 (APC: 5.9; 95% CI: 3.7 to 7.5) and declined thereafter, but these short segments were not robust to model settings. During 1999–2020, state AAMRs ranged from 13.9 (New York) to 43.1 (Washington), and urbanization-level AAMRs from 25.2 (large central metropolitan) to 29.6 (micropolitan). The underlying-cause analysis reproduced the decline to 2009, the 2021 rise, and the higher rates among men and Black adults, but regional and state rankings differed. Mortality involving aspiration-related pneumonitis declined during 1999–2009 and changed little thereafter, apart from a transient rise during the COVID-19 pandemic. Higher rates among men, older adults, Black adults, residents of the South, and residents outside large central metropolitan areas warrant study using individual-level clinical data. Not applicable.",
+  "oa_url": "https://doi.org/10.1186/s12890-026-05101-5",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12890-026-05101-5"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "aspiration pneumonia",
+   "mortality trends",
+   "mortality disparities",
+   "racial and ethnic disparities",
+   "sex differences",
+   "urban-rural disparities",
+   "regional variation",
+   "age-specific mortality"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7250209607",
+  "doi": "10.1186/s12884-026-10413-9",
+  "title": "Spatial distribution and associated factors of not receiving new born danger sign counselling in Ethiopia: evidence from the 2016 Ethiopian Demographic and Health Survey, a spatial and multilevel analysis",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "BMC Pregnancy and Childbirth",
+  "issn": "14712393",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Mequanente Dagnaw",
+   "Meera Indracanti",
+   "Melaku Hunie Asratie",
+   "Rahul Pothapragada",
+   "Yogaamruth Kavungala",
+   "Dinesh Govindraj",
+   "Pavan Chand Akkiraju",
+   "Basmah Abdulaziz Albabtain",
+   "Tabarak Malik"
+  ],
+  "abstract": "Newborn danger sign counselling is essential for promoting early recognition of neonatal complications, timely healthcare-seeking, and reducing preventable newborn morbidity and mortality. However, access to such counselling may vary across geographical areas and population groups in Ethiopia. Understanding its spatial distribution and associated factors is important for identifying underserved communities and informing targeted maternal and newborn health interventions. To assess the spatial distribution and identify individual- and community-level factors associated with not receiving newborn danger sign counselling among women in Ethiopia using data from the 2016 Ethiopian Demographic and Health Survey. The 2016 Ethiopian Demographic and Health Survey data, and 4307.79 postpartum women were included. Arc GIS version 10.7 and SaT Scan version 9.6 software were used. Mixed effects analysis was done by STATA version 14 software. Bivariate analysis was done, and variables with a p-value < 0.2 were taken as candidates for multilevel multivariable logistic regression. ICC, PCV, and MOR were used for model comparison, and AOR concerning a 95% confidence interval was used for declaring statistical significance. In the multivariable analysis, a p-value ≤ 0.05 was considered a cut point of statistical significance with outcome variable. The prevalence of not receiving newborn danger sign counselling was 87.8%, with a statistically significant non-random spatial distribution (Global Moran’s I = 0.324; p < 0.0001). SaTScan identified three significant spatial clusters, with the primary cluster located in the Somali region, western Oromia, and Harari (RR = 1.15; p < 0.0001). In the final multilevel logistic regression model, Muslim religion (AOR = 2.36; 95% CI: 1.64–3.37) and rural residence (AOR = 1.63; 95% CI: 1.12–2.60) were associated with higher odds of not receiving newborn danger sign counselling. Conversely, higher household wealth (AOR = 0.47; 95% CI: 0.33–0.66), three ANC visits (AOR = 0.41; 95% CI: 0.30–0.55), four or more ANC visits (AOR = 0.30; 95% CI: 0.21–0.43), high community-level media exposure (AOR = 0.65; 95% CI: 0.42–0.99), and high community-level education (AOR = 0.59; 95% CI: 0.38–0.92) were associated with lower odds of not receiving counselling. The prevalence of not receiving newborn danger sign counselling was high, with substantial spatial clustering and identifiable hotspots in Gambella, Somali, Afar, and Dire Dawa. Muslim religion and rural residence were associated with higher odds, while higher household wealth, adequate ANC attendance, community media exposure, and educational levels were associated with lower odds. Strengthening community-based health education through the Health Extension Program and integrating newborn danger sign counselling into routine ANC and postnatal care are essential to improving equitable access, particularly in geographically underserved areas.",
+  "oa_url": "https://doi.org/10.1186/s12884-026-10413-9",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12884-026-10413-9"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "spatial distribution",
+   "maternal and newborn health",
+   "postpartum women",
+   "spatial clustering",
+   "Muslim women",
+   "rural residence",
+   "household wealth",
+   "antenatal care visits"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7250241079",
+  "doi": "10.1183/13993003.00701-2025",
+  "title": "The risk factors and long-term burden of lower respiratory infections, an observational multinational community-cohort study in 25 high-, middle- and low-income countries: The Prospective Urban Rural Epidemiology (PURE) study",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "European Respiratory Journal",
+  "issn": "09031936",
+  "publisher": "European Respiratory Society",
+  "authors": [
+   "MyLinh Duong",
+   "Shofiqul Islam",
+   "Sumathy Rangarajan",
+   "Laura Heenan",
+   "Shameena R Parambath",
+   "Koon Kang Teo",
+   "P. V. M. Lakshmi",
+   "Prem Kumar Mony",
+   "Karunakaran Vidhukumar",
+   "Rita Yusuf",
+   "Andrzej Szuba",
+   "Patricio A López-Jaramillo"
+  ],
+  "abstract": "There is substantial difference in pneumonia burden among adults from diverse background. Addressing these risk factors can reduce the disparity in pneumonia burden and the long-term risks for adverse cardiovascular and health outcomes. Background The burden of lower respiratory infections (LRI) is rising among adults, calling for a better understanding into the risk factors and long-term health outcomes from LRI. Objectives Examine the variation in LRI burden and long-term consequences across high-(HIC), middle-(MIC) and low-(LIC)-income countries using standardized data. Design A multinational prospective community-based cohort study. Risk factors were collected at baseline and follow-up, occurred every 3 years for clinical events. Associations between LRI with baseline risk factors, long-term mortality and cardiovascular events (CVE) were assessed using multivariable Cox frailty models. Setting 703 urban and rural communities in 25 HIC, MIC and LIC. Results Among 173 813 participants (baseline mean age 50.7 [sd 10] years, 58.9% women), 5475 LRI were reported during a mean follow-up of 13.6 [sd 4.1] years. Age- and sex-standardized LRI incidence varied across country-income level, geographical region and community. Higher LRI incidence and lower fatality was reported in HIC and urban communities. Lower LRI incidence and higher fatality was reported in MIC and LIC and rural communities. Independent risk factors for fatal and non-fatal LRI were older age, current smoking, underweight, low handgrip strength, diabetes, COPD and low FEV 1. LRI was associated with a 2-fold increase in long-term mortality and CVE, which was consistent across different country-income levels, age, and LRI severity. Limitations No microbiological and vaccination data were available. Conclusions There is substantial variation in LRI burden across adult populations from diverse background. Addressing these risk factors will reduce the disparity in disease burden and improve long-term health outcomes. Primary funding source Internal.",
+  "oa_url": "https://doi.org/10.1183/13993003.00701-2025",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1183/13993003.00701-2025"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "lower respiratory tract infection",
+   "pneumonia",
+   "risk factors",
+   "long-term mortality",
+   "cardiovascular events",
+   "country income level",
+   "urban-rural disparities",
+   "smoking"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7225053668",
+  "doi": "10.1186/s12889-026-30796-w",
+  "title": "Trends and determinants of patient delay among pulmonary tuberculosis patients in Yantai City, Eastern China: a 16-year population-based surveillance study (2010–2025)",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "BMC Public Health",
+  "issn": "14712458",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Lili Zhen",
+   "Jing Zhou",
+   "Xiaohua Ren",
+   "Xinyi Hu",
+   "Huihui He",
+   "Jingyu Liu",
+   "Yuelei Wang"
+  ],
+  "abstract": "Prolonged patient delay (PrPD) increases disease severity and transmission risk, undermining tuberculosis (TB) control efforts. This study aims to describe the patient delay among patients with pulmonary tuberculosis (PTB) and identify the influencing factors. A retrospective cross-sectional study was conducted using data extracted from the national Tuberculosis Management Information System (TBMIS) in Yantai City between 2010 and 2025. Joinpoint regression evaluated annual trends in PrPD proportion. Univariable and multivariable logistic regression analyses were used to identify factors associated with PrPD. The overall PrPD proportion of PTB patients was 65.25% with a median delay of 26 days (IQR: 9–60 days). Despite an overall significant decline over the 16-year period (AAPC = − 1.362%, P = 0.013), joinpoint analysis revealed a markedly divergent pattern: a significant increase during 2010–2023 (APC = 1.552%, P < 0.001) followed by a sharp reversal and significant decline during 2023–2025 (APC = − 18.368%, P < 0.001). Multivariable analysis revealed that female sex (aOR = 1.076), older age (25–44 years, aOR = 1.233; 45–64 years, aOR = 1.581; ≥65 years, aOR = 1.441), migrant residential status (aOR = 1.608), passive case finding (aOR = 3.902), bacteriologically positive results (aOR = 1.249), and pandemic period (aOR = 1.253) were independent risk factors for PrPD. Conversely, non-farmers (aOR = 0.782), and post-pandemic period (aOR = 0.726) were protective factors associated with lower PrPD odds. PrPD among PTB patients in Yantai City was associated with demographic, clinical, and health system factors. Particular attention may be warranted for patients identified through passive case finding, migrants, older adults, and farmers, all of whom showed higher adjusted odds of PrPD in this analysis. Strengthened active case-finding, tailored health education for women and older adults, improved healthcare access for migrants, and more equitable allocation of medical resources may help reduce PrPD. Future TB control strategies could consider context-adapted, multi-sectoral approaches to facilitate early detection and timely treatment, with particular attention to these structurally vulnerable populations.",
+  "oa_url": "https://doi.org/10.1186/s12889-026-30796-w",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12889-026-30796-w",
+   "https://www.researchsquare.com/article/rs-10761713/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-10761713/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "pulmonary tuberculosis",
+   "passive case detection",
+   "migrants",
+   "elderly patients",
+   "farmers",
+   "bacteriologically confirmed tuberculosis",
+   "tuberculosis transmission",
+   "tuberculosis control"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 9
+ },
+ {
+  "id": "W7250276191",
+  "doi": "10.1158/1055-9965.epi-26-1064",
+  "title": "Perspectives about Extreme Heat, Wildfire Smoke and Environmental Cancer Risks from Patients and Providers in Rural Persistent Poverty Areas in Montana",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Cancer Epidemiology Biomarkers & Prevention",
+  "issn": "10559965",
+  "publisher": "American Association for Cancer Research",
+  "authors": [
+   "Andy J. King",
+   "Amber N. W. Raile",
+   "Parker J. Olson",
+   "Elisabeth R. Kimball"
+  ],
+  "abstract": "BACKGROUND: Wildfires and extreme heat increase population exposure to environmental cancer risks including inhaled particulate matter and, for those who spend extended time outdoors, solar ultraviolet (UV) radiation. Recommended mitigation strategies are often difficult to implement in rural regions with under-resourced infrastructure, such as persistent poverty areas. METHODS: To learn more about how patients and providers perceive environmental health risks related to extreme heat and wildfires, we analyzed interviews with 58 people (41 patients and 17 healthcare providers) living, or providing care, in rural persistent poverty areas in Montana. All participants were recruited from Community Health Center (CHC) clinics that serve these persistent poverty areas. RESULTS: The participants were predominantly female and low-income, with substantial Native American/American Indian representation and a subset of outdoor workers. We find misalignments between patients and providers in their perceptions of extreme heat and air quality environmental risks and the feasibility of mitigation recommendations. These disconnects relate to trusted information sources, framing environmental exposures as acute rather than chronic health threats, and limited belief that mitigation strategies would be successful in rural persistent poverty contexts. CONCLUSION: Patients identified CHC clinics as trusted information sources, even though providers rarely mentioned CHC clinics when asked about sources patients trust, suggesting an underused channel for cancer prevention outreach in these communities. IMPACT: Addressing environmental cancer risks, like inhaled particulate matter from wildfires and solar UV radiation, requires researchers and practitioners to prioritize multi-level solutions that empower individuals, mobilize communities, and provide clear platforms for broader policy change.",
+  "oa_url": "https://doi.org/10.1158/1055-9965.epi-26-1064",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1158/1055-9965.epi-26-1064"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "extreme heat",
+   "wildfire smoke",
+   "particulate matter",
+   "solar ultraviolet radiation",
+   "community health centers",
+   "reliable information sources",
+   "mitigation measures",
+   "Native American tribes"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 7
+ },
+ {
+  "id": "W7250268522",
+  "doi": "10.3389/fpubh.2026.2029671",
+  "title": "Breaking the cycle of malnutrition and tuberculosis: a public health priority for Somalia",
+  "date": "2026-12-10",
+  "year": "2026",
+  "journal": "Frontiers in Public Health",
+  "issn": "22962565",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Ibrahim Abubakar Abdi",
+   "Mohamed Ismael Iman",
+   "Mohamed Abdullahi Ibrahim",
+   "Najmo Ali Mohamed"
+  ],
+  "abstract": "Background Undernutrition is an important, modifiable risk factor for tuberculosis (TB) and for poor treatment outcomes. In Somalia, food insecurity, poverty, and limited health services may strengthen this link. Objective This Mini Review examines the relationship between malnutrition and TB in Somalia, how nutritional care could be integrated into TB services, and which implementation questions remain unanswered. Discussion World Health Organization (WHO) places Somalia among countries with an estimated 100–299 incident TB cases per 100,000 population in 2025, and 1.92 million children under five are expected to need treatment for acute malnutrition between July 2026 and June 2027. In Benadir, 37.6% of adults receiving TB care were undernourished, and nationally 68% of TB-affected households faced catastrophic costs. Somali studies were mainly cross-sectional or register-based, and none that we identified evaluated a nutrition intervention; trial evidence that supplements improve treatment outcomes also remains limited. We propose a phased package organized around four decisions: whom to assess, what to provide, how to deliver it, and how to judge benefit. Conclusion Nutritional care should be integral to Somalia's TB response, with scale-up linked to prospective evaluation.",
+  "oa_url": "https://doi.org/10.3389/fpubh.2026.2029671",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fpubh.2026.2029671"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "malnutrition",
+   "tuberculosis",
+   "Somalia",
+   "food insecurity",
+   "tuberculosis treatment outcomes",
+   "acute malnutrition",
+   "catastrophic health expenditure",
+   "dietary supplementation"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 0
  },
  {
   "id": "W4414043563",
@@ -257,6 +1422,209 @@
   "found_at": "2026-12-10",
   "summary_id": null,
   "relevance": 15
+ },
+ {
+  "id": "W7249689082",
+  "doi": "10.1177/00307270261514458",
+  "title": "Thirty years of the Pan-Africa Bean Research Alliance: A review of impacts on productivity, food security, nutrition, and economic returns",
+  "date": "2026-12-09",
+  "year": "2026",
+  "journal": "Outlook on Agriculture",
+  "issn": "00307270",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Paul Aseete",
+   "Jean Claude Rubyogo",
+   "Justus Ochieng",
+   "Sylvia Kalemera",
+   "Louise Sperling",
+   "Robin Buruchara",
+   "Enid Katungi"
+  ],
+  "abstract": "Between 1996 and 2026, the Pan-Africa Bean Research Alliance (PABRA) supported the release of 624 improved common bean (Phaseolus vulgaris L.) varieties across sub-Saharan Africa. This structured narrative review synthesizes fragmented evidence from 10 focal countries on adoption, productivity, food security, nutrition, and economic returns. Improved varieties reached over 46 million smallholders, 58.5% of them women. Headcount adoption ranged from 9% to 94%, but DNA-verified and area-coverage estimates were lower, indicating partial adoption and loss of varietal identity. Yield gains of 10–80% were greatest when improved genetics were combined with complementary agronomic practices and market incentives. Adoption also strengthened food security, shortened hunger seasons, and improved dietary diversity, though gains were seasonal and threshold-dependent. In Rwanda, iron-biofortified beans improved iron status, cognition, and work efficiency; however, real-world program effectiveness and zinc efficacy remain under-measured. Commercialization raised farm-level gross margins by 25–307% and generated US$264–633 million in macro-level net present value (benefit–cost ratios: 1.39–32.4), though benefits were unevenly distributed. Sustaining these gains amid climate change, land fragmentation, and urbanization will require faster demand-led breeding for drought and heat tolerance, better micronutrient bioavailability, closing the zinc efficacy gap, technology bundling, and scaling demand-led seed systems with market-pull incentives, vertical intensification, and tracking of environmental metrics for soil health, water use, and emissions.",
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/00307270261514458?download=true",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/00307270261514458?download=true",
+  "pdf_urls": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/00307270261514458?download=true",
+   "https://doi.org/10.1177/00307270261514458"
+  ],
+  "oa_status": "bronze",
+  "cited_by": 0,
+  "keywords": [
+   "Phaseolus vulgaris",
+   "improved bean varieties",
+   "varietal adoption",
+   "smallholder farmers",
+   "food security",
+   "nutrition",
+   "iron biofortification",
+   "zinc biofortification"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 54
+ },
+ {
+  "id": "W7249657510",
+  "doi": "10.1016/j.jrurstud.2026.104542",
+  "title": "The Engagement Ecology Framework. Rethinking participant engagement, research fatigue and the role of the ‘good researcher’",
+  "date": "2026-12-09",
+  "year": "2026",
+  "journal": "Journal of Rural Studies",
+  "issn": "07430167",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Caroline Nye",
+   "Rebecca Wheeler"
+  ],
+  "abstract": "Research fatigue is a commonly used trope cited by researchers across disciplines to explain lack of engagement among potential participants. This is no less the case for rural researchers, particularly those studying the cohort of farmers and land managers, as agricultural communities across the Global North face the brunt of policy, environmental, and public pressures. With food security, public health and climate change at the interface of such challenges, farmers often face the additional burden of receiving requests and invitations to participate in data collection procedures from multiple sources, including academia. Drawing on 16 interviews with rural social scientists in the UK, this paper critically examines the realities of engaging farmers in research and the strategies that might best facilitate ‘good’ research in this context. We propose the Engagement Ecology Framework as an alternative way of viewing the conditions under which research participation becomes either depleted or productive among potential participants. This reconceptualises ‘research fatigue’ as engagement depletion, falling on a spectrum of engagement, and resulting from a multi-level, systemic erosion of participation emerging from cumulative structural pressures, institutional design choices, and frayed relational reciprocity.",
+  "oa_url": "https://doi.org/10.1016/j.jrurstud.2026.104542",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.jrurstud.2026.104542"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "participant engagement",
+   "research fatigue",
+   "research ethics",
+   "researcher-participant relationship",
+   "rural studies"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 35
+ },
+ {
+  "id": "W7250254341",
+  "doi": "10.46488/nept.2026.v25is1.bs112",
+  "title": "A Critical Review on Smart Irrigation Systems for Enhancing Water Use Efficiency and Environmental Sustainability in Agriculture",
+  "date": "2026-12-09",
+  "year": "2026",
+  "journal": "Nature Environment and Pollution Technology",
+  "issn": "09726268",
+  "publisher": "Technoscience Publications",
+  "authors": [
+   "Ashay Devidas Shende"
+  ],
+  "abstract": "Under the changing climate and emerging scarcity of input resources, water has become a critical limiting factor for agricultural production and food security, especially because of its scarcity and inefficient use for agricultural purposes. In this context, smart irrigation technologies have become an innovative way to enhance the water management approach by combining the Internet of Things (IoT), artificial intelligence (AI), machine learning (ML), sensor networks, automation, and decision-support systems. This review critically assesses the latest developments, use, and performance of smart irrigation systems in precision agriculture as well as their implications for sustainability and issues in adoption. A structured literature review (SLR) was conducted based on a study selection framework, and the PRISMA was used, which identified relevant publications published between 2010 and 2026, using the sources of Scopus, Web of Science, ScienceDirect, and SpringerLink. The reviewed studies indicate that smart irrigation methods can optimize and enhance water-use efficiency (WUE), crop productivity, irrigation scheduling, and energy management and may lead to a reduction in water losses, nutrient leaching, and GHG emissions under favorable conditions. The study also revealed the potential for using AI-driven predictive models and IoT monitoring systems to complement more timely and informed irrigation decisions in the face of changing climatic conditions. Despite these technologies, they are not yet a common practice for many reasons, particularly the high cost of installation, lack of digital infrastructure, lack of technical knowledge, and lack of policies to support them, especially in developing areas. The review outlines the potential of smart irrigation in the context of sustainable and climate-resilient agriculture, underscoring the need for interdisciplinary research, farmer-centric approaches, institutional support, and cost-effective and scalable technologies to achieve this on a long-term basis.",
+  "oa_url": "https://doi.org/10.46488/nept.2026.v25is1.bs112",
+  "pdf_url": "https://doi.org/10.46488/nept.2026.v25is1.bs112",
+  "pdf_urls": [
+   "https://doi.org/10.46488/nept.2026.v25is1.bs112"
+  ],
+  "oa_status": "gold",
+  "cited_by": 1,
+  "keywords": [
+   "smart irrigation",
+   "water use efficiency",
+   "precision agriculture",
+   "Internet of Things",
+   "artificial intelligence",
+   "machine learning",
+   "sensor networks",
+   "irrigation scheduling"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7249746808",
+  "doi": "10.36948/ijfmr.2026.v08i06.93879",
+  "title": "Sustainable Fisheries Development in Yemen",
+  "date": "2026-12-09",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Nashwan Abo Ali"
+  ],
+  "abstract": "The fisheries sector is an important component of Yemen’s coastal economy, supporting employment, household income, food security, and export activity. Despite the country’s access to the Red Sea, Gulf of Aden, and Arabian Sea, the sector’s development is constrained by conflict, institutional weakness, inadequate infrastructure, limited investment, market inefficiencies, environmental degradation, and climate-related risks. This paper examines the condition of Yemen’s fisheries sector and analyses the principal barriers to its sustainable development, with particular attention to fisheries governance, artisanal livelihoods, value-chain limitations, resource sustainability, and climate pressures. The study adopts a qualitative review approach based on secondary sources, including academic literature, policy documents, and reports by international organisations and development agencies. The review indicates that the sector’s development potential is restricted less by marine-resource availability alone than by interconnected institutional, infrastructural, market, and ecological constraints. It argues that sustainable development requires coordinated action to strengthen governance and stock assessment, support small-scale fishers, rehabilitate fisheries infrastructure, improve value chains, and integrate climate adaptation into sectoral planning.",
+  "oa_url": "https://www.ijfmr.com/papers/2026/6/93879.pdf",
+  "pdf_url": "https://www.ijfmr.com/papers/2026/6/93879.pdf",
+  "pdf_urls": [
+   "https://www.ijfmr.com/papers/2026/6/93879.pdf",
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.93879"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "sustainable fisheries development",
+   "fisheries governance",
+   "small-scale fisheries",
+   "small-scale fishers",
+   "fish value chain",
+   "fisheries infrastructure",
+   "climate change impacts on fisheries",
+   "climate change adaptation"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 28
+ },
+ {
+  "id": "W7250219521",
+  "doi": "10.62177/apemr.v3i6.1911",
+  "title": "Financial Technology and Financial Resource Allocation in Ningxia: Theoretical Mechanisms and Practical Pathways",
+  "date": "2026-12-09",
+  "year": "2026",
+  "journal": "Asia Pacific Economic and Management Review",
+  "issn": "30059267",
+  "publisher": "Asia Pacific Science Publications Company Limited",
+  "authors": [
+   "Yunan Chen"
+  ],
+  "abstract": "Financial technology (FinTech) is reshaping financial resource allocation by improving information processing, credit assessment, and financial service delivery. However, how these technological capabilities can be translated into more effective regional financial resource allocation remains insufficiently understood. Focusing on Ningxia, this study develops a theoretical framework to examine the mechanisms through which FinTech promotes the optimal allocation of financial resources. It identifies four key mechanisms: data integration and information processing, intelligent credit assessment and risk pricing, digital platforms and financial service innovation, and dynamic monitoring and feedback. The analysis further examines four potential constraints in Ningxia’s financial resource allocation process, including insufficient financing-demand identification, limited credit-assessment capacity, inefficient supply-demand matching, and inadequate post-loan monitoring. Accordingly, the study proposes practical pathways centered on financial data integration, digital credit assessment, scenario-based financial services, and dynamic resource allocation. Particular attention is given to county-level financial services and agricultural supply chain finance. The study also highlights data security, algorithmic fairness, institutional capacity, and regulatory coordination as essential conditions for effective implementation. This study provides a theoretical framework and practical insights for improving regional financial resource allocation through FinTech.",
+  "oa_url": "https://ojs.apspublisher.com/index.php/apemr/article/download/1911/1501",
+  "pdf_url": "https://ojs.apspublisher.com/index.php/apemr/article/download/1911/1501",
+  "pdf_urls": [
+   "https://ojs.apspublisher.com/index.php/apemr/article/download/1911/1501",
+   "https://doi.org/10.62177/apemr.v3i6.1911"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "fintech",
+   "budget allocation",
+   "regional finance",
+   "Ningxia",
+   "creditworthiness assessment",
+   "financial data integration",
+   "financial service innovation",
+   "algorithmic fairness"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-11",
+  "summary_id": null,
+  "relevance": 23
  },
  {
   "id": "W7249514604",
