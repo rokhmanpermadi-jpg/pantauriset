@@ -1,5 +1,166 @@
 [
  {
+  "id": "W7253058502",
+  "doi": "10.11591/csit.v8i1.p11-23",
+  "title": "Deep learning techniques for banana disease detection and export quality grading for smallholder farmers",
+  "date": "2027-03-01",
+  "year": "2027",
+  "journal": "Computer Science and Information Technologies",
+  "issn": "27223221",
+  "publisher": "Institute of Advanced Engineering and Science (IAES)",
+  "authors": [
+   "Heriate Kudakwashe Chabata",
+   "Mainford Mutandavari"
+  ],
+  "abstract": "Banana production is an important source of food security and income to smallholder farmers, particularly in Sub-Saharan Africa. However, significant losses have been incurred due to disease outbreaks and inconsistent quality grading practices, which limit productivity and competitiveness in the market. This paper presented a dual-model deep learning system for resource-constrained agricultural environments that combined disease diagnosis and export quality assessment using smartphone images. Two EfficientNetB0-based models were developed using transfer learning with ImageNet weights and publicly available datasets for disease classification and Codex-inspired quality grading. To address the class imbalance in the dataset, data augmentation and class weighting were employed, and to enhance interpretability, gradient-weighted class activation mapping (Grad-CAM) visualizations were used. The two models were embedded in an offline-capable Streamlit dashboard with a knowledge engine providing disease management recommendations, grading guidance, and market value estimates. Unlike the majority of prior work focusing on disease detection or quality grading in isolation, this work combined both tasks into a single, explainable, offline-capable system for smallholder deployment. The quality grading and disease classification models achieved accuracies of 94% and 93.7%, respectively, demonstrating the potential of artificial intelligence (AI)-based decision support in smallholder farming settings, despite current limitations in Codex compliance and field variability.",
+  "oa_url": "https://doi.org/10.11591/csit.v8i1.p11-23",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.11591/csit.v8i1.p11-23"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "smallholder farmers",
+   "smartphone image classification",
+   "EfficientNetB0",
+   "transfer learning",
+   "class imbalance",
+   "Grad-CAM",
+   "explainable AI",
+   "agricultural decision support"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga",
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 44
+ },
+ {
+  "id": "W7253033920",
+  "doi": "10.11591/csit.v8i1.p213-218",
+  "title": "Multimodal deep learning versus statistical forecasting for agricultural market intelligence under small-sample conditions: evidence from Mbare Musika, Zimbabwe",
+  "date": "2027-03-01",
+  "year": "2027",
+  "journal": "Computer Science and Information Technologies",
+  "issn": "27223221",
+  "publisher": "Institute of Advanced Engineering and Science (IAES)",
+  "authors": [
+   "Tafadzwa Raymond Samuriwo",
+   "Brian Mupini"
+  ],
+  "abstract": "Smallholder agricultural producers and traders operating at Mbare Musika, Zimbabwe’s primary horticultural market handling 70% to 80% of national fresh produce—make critical selling decisions under severe information asymmetry. This study investigates whether complex multimodal deep learning architectures incorporating domain-specific financial sentiment can outperform parsimonious statistical time-series models under sparse, small-sample data conditions. Using a multi-stage optical character recognition (OCR) pipeline, 52 weekly price observations were extracted from social media bulletins and integrated with meteorological, macroeconomic, and Reserve Bank of Zimbabwe (RBZ) monetary policy text sentiment scores processed via FinBERT. A 243-feature pipeline was built to benchmark autoregressive integrated moving average (ARIMA) (2,1,1), a two-layer long short-term memory (LSTM), and a custom multimodal transformer with cross-modal attention. Under chronological evaluation, ARIMA achieved a mean absolute percentage error (MAPE) of 3.46% and a directional accuracy of 74.3%, significantly outperforming both deep learning architectures (p0.001, Diebold-Mariano test). This empirical finding demonstrates the bias-variance tradeoff in data-scarce agricultural regimes, proving that parameter-heavy deep architectures suffer from severe estimation variance when longitudinal observations are limited (N=52). The top-performing ARIMA model powers a containerized decision-support engine that delivers plain-language advisory signals to smallholders.",
+  "oa_url": "https://doi.org/10.11591/csit.v8i1.p213-218",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.11591/csit.v8i1.p213-218"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "agricultural price forecasting",
+   "small datasets",
+   "multimodal deep learning",
+   "optical character recognition",
+   "financial sentiment",
+   "FinBERT",
+   "smallholder farmers",
+   "horticultural market"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 25
+ },
+ {
+  "id": "W7253045903",
+  "doi": "10.11591/csit.v8i1.p145-155",
+  "title": "Deep learning for tobacco value chain intelligence in sub-Saharan Africa",
+  "date": "2027-03-01",
+  "year": "2027",
+  "journal": "Computer Science and Information Technologies",
+  "issn": "27223221",
+  "publisher": "Institute of Advanced Engineering and Science (IAES)",
+  "authors": [
+   "Ngonidzashe Jongwe",
+   "Mainford Mutandavari"
+  ],
+  "abstract": "Digital agriculture research in sub-Saharan Africa has concentrated on staple food crops, while the export cash crops that generate most agricultural foreign exchange have received little attention. This review asked what big data analytics and deep learning have so far contributed to farm decision support and value chain intelligence in the region, and where tobacco sits within that. Five databases and four grey literature sources spanning 1990 to 2025 were searched systematically inside a scoping review design. Of 2,847 records identified, 43 studies met the eligibility criteria and were synthesised narratively. Staple crops accounted for 58% of the corpus, whereas tobacco appeared in three studies and none integrated data across multiple value chain stages. Convolutional networks dominated at 63%, reporting accuracies of 87% to 95%, but 72% of studies validated internally only and fewer than one in five addressed explainability or governance. Drawing on socio-technical systems theory and design science research, a five-layer sector-adaptive decision support framework was derived, combining multi-modal data fusion, hybrid predictive analytics, governance protocols, explainable interfaces and adaptive learning. The framework is a hypothesis-generating artefact requiring empirical pilot validation.",
+  "oa_url": "https://doi.org/10.11591/csit.v8i1.p145-155",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.11591/csit.v8i1.p145-155"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "tobacco",
+   "deep learning",
+   "digital agriculture",
+   "agricultural decision support",
+   "sub-Saharan Africa",
+   "convolutional neural networks",
+   "explainability",
+   "multimodal fusion"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 22
+ },
+ {
+  "id": "W7253013855",
+  "doi": "10.11591/csit.v8i1.p36-42",
+  "title": "Automated field boundary detection using computer vision and remote sensing",
+  "date": "2027-03-01",
+  "year": "2027",
+  "journal": "Computer Science and Information Technologies",
+  "issn": "27223221",
+  "publisher": "Institute of Advanced Engineering and Science (IAES)",
+  "authors": [
+   "Collins Chamunorwa Muchenjekwa",
+   "Wellington Makondo"
+  ],
+  "abstract": "Accurate agricultural field-boundary delineation supports land management, field-area estimation, agricultural monitoring, and food-security planning. In Zimbabwean smallholder systems, irregular parcels and indistinct boundaries make manual mapping difficult to scale. This study presents a deep-learning framework for automated field-boundary detection in Marondera District, Zimbabwe, using Sentinel-1 synthetic aperture radar (SAR), Sentinel-2 multispectral imagery, unmanned aerial vehicle (UAV) orthophotography, and differential global positioning system (GPS) reference measurements. A U-Net model with a ResNet-34 encoder was evaluated against an attention-based convolutional baseline under optical-only, radar-only, and fused-input configurations. The manuscript reports 1,240 image tiles of 512×512 pixels resampled to a 1.0 m grid. The best reported configuration, fused U-Net, achieved an IoU of 0.84 and an F1-score of 0.88; the reported overall mean absolute percentage error (MAPE) for field-area estimates was 6.5%. A Python/PyQt5 desktop prototype using open neural network exchange (ONNX) Runtime reportedly processed tiles in under two seconds on central processing unit (CPU)-only hardware. These results suggest the potential value of combining optical and radar observations for field-boundary mapping, but the dataset details, training configuration, area-error table, and reported metrics require verification against the original experimental records before publication.",
+  "oa_url": "https://doi.org/10.11591/csit.v8i1.p36-42",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.11591/csit.v8i1.p36-42"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "field boundary detection",
+   "agricultural land mapping",
+   "smallholder farming",
+   "Sentinel-1 SAR",
+   "Sentinel-2 imagery",
+   "U-Net",
+   "attention-based convolutional neural network",
+   "radar-optical data fusion"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
   "id": "W7242358320",
   "doi": "10.4067/s0718-58392027000100056",
   "title": "Potassium efficiency in elite oil palm progenies: Growth, anatomical, and biochemical insights",
@@ -417,6 +578,56 @@
   "relevance": 23
  },
  {
+  "id": "W7253039085",
+  "doi": "10.1093/braincomms/fcag501",
+  "title": "Perivascular space network and cerebral small vessel disease in older adults: population-based study",
+  "date": "2026-12-20",
+  "year": "2026",
+  "journal": "Brain Communications",
+  "issn": "26321297",
+  "publisher": "Oxford University Press",
+  "authors": [
+   "Yan Wang",
+   "Chunyan Li",
+   "Qianqian Xie",
+   "Jiafeng Wang",
+   "Ziwei Chen",
+   "Xiaoyu Wang",
+   "Yixing Wang",
+   "Yongxiang Wang",
+   "Daniel Ferreira",
+   "Grégoria Kalpouzos",
+   "Lin Song",
+   "Yifeng Du"
+  ],
+  "abstract": "Emerging evidence suggests that imaging metrics derived from the perivascular space network are associated with cognitive function. Cerebral small vessel disease is a major contributor to dementia. Several studies have investigated the relationships between indirect glymphatic surrogates and small vessel disease markers, however, data on the association between the perivascular space network metrics and small vessel disease markers in the general older population, particularly among dementia-free older adults, remain limited. In this population-based study of 109 dementia-free older adults (age ≥60 years; 66.97% women) from the Multimodal Interventions to Delay Dementia and Disability in rural China MRI- diffusion tensor image substudy (2018–2019), we investigated the relationship between multiple perivascular space network imaging metrics and MRI markers of small vessel disease. We assessed conventional MRI markers for small vessel disease―white matter hyperintensities, lacunes, and cerebral microbleeds―and quantified perivascular space network metrics―perivascular space volume fraction, free water, and the diffusion tensor image analysis along the perivascular space index. Data were analyzed using correlation analysis and linear and logistic regression models. The correlation analysis suggested that perivascular space network metrics were significantly correlated with age (P<0.01). Adjusting for demographic factors, a lower diffusion tensor image analysis along the perivascular space index was associated with larger log-transformed white matter hyperintensities volume (β-coefficient=-0.04; 95% confidence interval: -0.09, -0.002; adjusted P-value=0.042), but the association became non-significant when further adjusting for cardiovascular confounders. In the multivariable-adjusted models, increased perivascular space volume fraction was associated with greater log-transformed white matter hyperintensities volume (β-coefficient=0.37; 95% confidence interval: 0.29, 0.44; adjusted P-value <0.001) and increased likelihoods of lacunes (OR=5.65; 95% confidence interval: 2.20, 17.28; adjusted P-value=0.004) and cerebral microbleeds (Odds ratio=2.91; 95% confidence interval: 1.37, 6.74; adjusted P-value =0.028); higher free water in white matter was associated with greater log-transformed white matter hyperintensities volume (β-coefficient=0.06; 95% confidence interval: 0.03, 0.09; adjusted P-value <0.001) and lacunes (Odds ratio=1.48; 95% confidence interval: 1.15, 1.98; adjusted P-value =0.008), but not with cerebral microbleeds. In conclusion, these findings support the notion that perivascular space network imaging metrics, which may indirectly reflect glymphatic-related processes, were associated with cerebral small vessel disease in dementia-free older adults. Specifically, perivascular space volume fraction and free water in white matter were independently associated with small vessel disease, whereas the association of the diffusion tensor image analysis along the perivascular space index with small vessel disease was not independent of vascular and white matter microstructural factors.",
+  "oa_url": "https://doi.org/10.1093/braincomms/fcag501",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1093/braincomms/fcag501"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "cerebral small vessel disease",
+   "white matter hyperintensities",
+   "lacunes",
+   "cerebral microbleeds",
+   "glymphatic system",
+   "diffusion tensor imaging",
+   "free water",
+   "older adults"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
   "id": "W7250330258",
   "doi": "10.24093/awej/vol17no4.27",
   "title": "EFL Learners’ Perceived Experiences with AI-Supported Learning: A Cross-Sectional Study of Digital Equity and Sustainability Orientation at Prince Sattam Bin Abdulaziz University",
@@ -455,6 +666,613 @@
   "found_at": "2026-12-12",
   "summary_id": null,
   "relevance": 24
+ },
+ {
+  "id": "W7253041334",
+  "doi": "10.30574/gscarr.2026.29.3.0384",
+  "title": "DETERMINANTS OF DIGITAL AGRICULTURAL INFORMATION ADOPTION AMONG CROP AND LIVESTOCK FARMERS IN ABIA STATE, NIGERIA: A COMPARATIVE STUDY",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "GSC Advanced Research and Reviews",
+  "issn": "25824597",
+  "publisher": "GSC Online Press",
+  "authors": [
+   "Ifeoma Vivian Nwankwo"
+  ],
+  "abstract": "Digital channels such as mobile phones, text messages and social media groups can give farmers timely agricultural information, but their use differs between farmer groups. This study compared the determinants of digital agricultural information adoption among crop and livestock farmers in Abia State, Nigeria. A multistage sampling procedure was used to select 340 farmers (170 crop farmers and 170 livestock farmers) from 20 communities in ten Local Government Areas, and data were collected with a structured questionnaire between March and June 2026. Data were analysed with descriptive statistics, t-tests, chi-square tests and binary logistic regression run separately for each group. Adoption was higher among crop farmers (68.2%) than livestock farmers (44.1%). Among crop farmers, training (B = 0.621, p < 0.001), smartphone ownership (B = 0.538, p = 0.001), education (B = 0.412, p = 0.007) and extension contact (B = 0.389, p = 0.009) significantly increased adoption. Among livestock farmers, digital literacy (B = 0.478, p = 0.010), cooperative membership (B = 0.334, p = 0.028) and smartphone ownership (B = 0.412, p = 0.038) were the significant determinants. The gender gap in adoption was wider among livestock farmers (24.9 percentage points) than crop farmers (9.2 percentage points, not significant). Poor internet connectivity and high data costs were the leading constraints for both groups, while lack of relevant content and inability to afford a smartphone were reported more often by livestock farmers. The study recommends livestock-specific digital content, basic digital skills training, gender-responsive support and better rural internet access.",
+  "oa_url": "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0384.pdf",
+  "pdf_url": "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0384.pdf",
+  "pdf_urls": [
+   "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0384.pdf",
+   "https://doi.org/10.30574/gscarr.2026.29.3.0384"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "crop farmers",
+   "livestock farmers",
+   "smartphone ownership",
+   "digital literacy",
+   "agricultural extension contact",
+   "farmer training",
+   "cooperative membership",
+   "internet connectivity constraints"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Pemberdayaan petani & gender",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 57
+ },
+ {
+  "id": "W7253037730",
+  "doi": "10.56578/jemse060101",
+  "title": "A System Dynamics Decision-Support Model for Sustainable Coffee Supply Chain Management: A Case Study in Malang Raya, Indonesia",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Journal of Engineering Management and Systems Engineering",
+  "issn": "29583519",
+  "publisher": "Acadlore Publishing Services Limited",
+  "authors": [
+   "Imam Santoso",
+   "Retno Astuti",
+   "Dodyk Pranowo",
+   "Izzum Wafi’uddin",
+   "Naila Maulidina Lu’ayya",
+   "Miftahus Sa’adah"
+  ],
+  "abstract": "Sustainable coffee supply chain management requires decision support that captures the interactions among economic, environmental, and social performance. This study developed a system dynamics model of the coffee supply chain in Malang Raya, East Java, Indonesia. The model covers three farmer groups, a roastery, and a downstream coffee business. Data came from field observations, interviews, operational records, and secondary sources. Validation on Cherry Bean Production reproduced the level and trend of the observed series (mean comparison error 1.8%) but not its year-to-year variability (error variance 76.5%). Four scenarios were simulated for 2019–2035 and compared with the baseline (cumulative values). Cost efficiency raised farmer income by 35% for Farmer 2. Upstream circular economy practices raised farmer income by 1.6%–3.7% without higher operating costs and cut farm-level emissions by 20%. Downstream circular economy practices changed cost and income by less than 0.1% and cut emissions by 6% at the roastery and 2% at the downstream coffee business. The integrated collaboration scenario gave the most balanced result, with the highest economic ($+$2.5%) and environmental ($-$22.1% aggregate emissions) gains. This emission reduction is an upper-bound estimate. It assumes complete diversion of by-products from landfill and excludes emissions from utilization processes. The results show that sustainability gains require combined cost-efficiency, waste-to-value, quality-assurance, and collaboration measures. The model supports managers and policymakers in strengthening sustainability and resilience in agroindustrial supply chains.",
+  "oa_url": "https://doi.org/10.56578/jemse060101",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.56578/jemse060101"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "coffee supply chain",
+   "sustainable supply chain management",
+   "system dynamics modeling",
+   "decision support",
+   "circular economy",
+   "farm income",
+   "greenhouse gas emissions",
+   "waste-to-value"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 51
+ },
+ {
+  "id": "W7253058907",
+  "doi": "10.18805/ag.rf-471",
+  "title": "Diversity, Breeding, Food and Economic Implications of Oromo Potato (Plectranthus edulis): A Comprehensive Review",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Agricultural Reviews",
+  "issn": "02531496",
+  "publisher": "Agricultural Research Communication Center",
+  "authors": [
+   "Desalegn Negasa Soresa"
+  ],
+  "abstract": "The oromo potato (Plectranthus edulis), locally known as Oromo Dinch, is a widespread, underutilized tuber crop cultivated mainly in the mid- and high-altitude zones of Ethiopia. Despite its deep cultural heritage and exceptional resilience within traditional agro-ecosystems, a comprehensive synthesis of its genetic resources, breeding progress and socio-economic potential remains largely not present. This review systematically evaluates the genetic diversity, breeding status, nutritional profiles and economic dynamics of the crop. Using a structured narrative review framework, data was synthesized from peer-reviewed field trials, germplasm evaluations and socioeconomic surveys spanning from 2000 to mid-2026. The synthesized literature demonstrates that P. edulis exhibits high morphological and molecular genetic polymorphism among local land races, though it faces severe genetic erosion. Selection and breeding trials shown remarkable phenotypic smoothness, with elite accessions yielding over 40 t/ha under optimal soil conditions. Nutritionally, the crop serves as a dual-purpose functional food; the starchy tubers provide a high carbohydrate matrix rich in minerals, essential amino acids (such as arginine) and antioxidants, while the leaves are consumed as an unbelievable, it can be used as animals feed or used as organic manure or organic mulch. Economically, its low-input, organic-based production cycle supports smallholder livelihoods and women farmers. However, the value chain is highly constrained by informal seed networks, lack of certified varieties and market neglect. Furthermore, its unique low-amylose starch exhibits minimal retro-gradation, presenting a lucrative entry point for pasteurized food and pharmaceutical industries. This review outlines a strategic blueprint for germplasm conservation, genomics-assisted breeding and market formalization to transform the Oromo potato into a mainstream driver of food security and bio-based economic development.",
+  "oa_url": "https://doi.org/10.18805/ag.rf-471",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18805/ag.rf-471"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "genetic diversity",
+   "germplasm conservation",
+   "crop breeding",
+   "nutritional composition",
+   "seed value chain",
+   "smallholder livelihoods",
+   "women farmers",
+   "food security"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 51
+ },
+ {
+  "id": "W7253046502",
+  "doi": "10.35492/docam/13/1/11",
+  "title": "Rethinking Natureculture Documentality: Oil Palm and the Limits of Representation",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Proceedings from the Document Academy",
+  "issn": "2473215X",
+  "publisher": "The Amish and Plain Anabaptist Studies Association",
+  "authors": [
+   "Suprayitno Suprayitno",
+   "Ken Fitria Indrawardani",
+   "Erti Ernawati"
+  ],
+  "abstract": "In late November 2025, catastrophic flash floods and landslides affected parts of Northern Sumatra, Indonesia. Drawing on the first author’s direct experience as a volunteer in emergency records recovery at the Vocational and Productivity Training Development Center (BBPVP), Ministry of Manpower of the Republic of Indonesia in Medan from 15 to 19 December 2025, we examine the physical vulnerability of conventional paper records when confronted with extreme material events. As waterlogged training registers and administrative logs dissolved into silt, this physical encounter with damaged paper highlighted a broader conceptual issue: the fragility of representational documents when confronted with extreme material events (Buckland, 1991). Simultaneously, the disaster sparked competing public explanations. While official meteorological accounts attributed the flooding primarily to severe hydrometeorological anomalies driven by Tropical Cyclone Senyar and climate change (Judijanto, 2026; UGM, 2025), environmental activists, critical scholars, and hydrological assessments highlighted upper-watershed forest degradation, land-use conversion, and reduced buffering capacity across plantation landscapes (Judijanto, 2026; Lestari, 2025; Lubis et al., 2024; UGM, 2025). This article does not evaluate the empirical causes of the Sumatra floods, nor does it use the disaster as evidence that oil palm directly caused the event. Rather, these competing public accounts serve as a reflexive point of departure for examining how environmental realities become intelligible through differing interpretive frameworks and documentary practices.",
+  "oa_url": "https://doi.org/10.35492/docam/13/1/11",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.35492/docam/13/1/11"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "oil palm",
+   "naturecultures",
+   "documentary practice",
+   "paper records",
+   "disaster narratives",
+   "environmental activism",
+   "forest degradation",
+   "land use conversion"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 43
+ },
+ {
+  "id": "W7203647392",
+  "doi": "10.1038/s41598-026-84339-9",
+  "title": "Filling survey gaps in food security monitoring with spatio-temporal additive Gaussian process models",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Scientific Reports",
+  "issn": "20452322",
+  "publisher": "Nature Portfolio",
+  "authors": [
+   "Emma Kopp",
+   "Sahoko Ishida",
+   "Rebecca Leygonie",
+   "Francesca Panero"
+  ],
+  "abstract": "Ensuring food security across all regions of a country requires continuous monitoring, yet household surveys often leave significant spatio-temporal gaps due to resource constraints and operational priorities. In this paper, we propose a spatio-temporal additive Gaussian process model to estimate sub-national food security time series by regions. To address the computational cost of Gaussian process models, we exploit Kronecker structure of the spatio-temporal covariance matrix for scalable inference. We evaluate the proposed approach on food security survey data from Nigeria and Chad comparing it against other statistical and machine learning models and show how our proposal achieves better accuracy while retaining reliable uncertainty, especially when covariates are informative. We further apply the model to generate estimates for Nigerian states not covered by the survey, demonstrating its operational value for filling geographic gaps in food security monitoring.",
+  "oa_url": "https://doi.org/10.1038/s41598-026-84339-9",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1038/s41598-026-84339-9",
+   "https://arxiv.org/pdf/2608.14314",
+   "https://arxiv.org/abs/2608.14314"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "food security monitoring",
+   "scalable inference",
+   "uncertainty estimation",
+   "household survey data",
+   "Nigeria",
+   "Chad"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 36
+ },
+ {
+  "id": "W7253009881",
+  "doi": "10.1007/s44282-026-00633-x",
+  "title": "Agricultural cash transfers and farmer income security in Telangana, India: implications for inclusive agricultural policy",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Discover Global Society",
+  "issn": "27319687",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Donthagani Veerababu",
+   "Kiran Kumar Gowd"
+  ],
+  "abstract": "Cash transfer schemes have become an important instrument of welfare governance in developing countries facing agrarian distress, rising cultivation costs, and volatile rural incomes. In India, the expansion of digital direct benefit transfers represents a shift from input-based to income-based agricultural support, with PM-KISAN and Telangana’s Rythu Bandhu (now Rythu Bharosa) representing household-based and acreage-based entitlement models. Drawing on comparative public policy analysis and data from 522 beneficiary farmers in Adilabad, Karimnagar, and Mahbubnagar, this study finds that both schemes improve short-term household liquidity and reduce reliance on informal borrowing, with Rythu Bandhu reporting higher debt avoidance associated with its larger and seasonally aligned transfers. Although household income increased significantly after the introduction of the schemes, inflation-adjusted gains were modest, suggesting that transfers primarily help farmers manage rising cultivation costs rather than generate substantial long-term income growth. Most transfers were spent on seeds, fertilizers, pesticides, and labour, with limited investment in fixed agricultural assets or structural transformation. The study highlights the exclusion of tenant farmers, gendered landholding patterns, and limited integration with broader agricultural reforms, and argues for inflation-responsive transfers, more inclusive entitlement design, and stronger linkages with productive agricultural interventions.",
+  "oa_url": "https://doi.org/10.1007/s44282-026-00633-x",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s44282-026-00633-x"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "PM-Kisan",
+   "Direct Benefit Transfer",
+   "household liquidity",
+   "informal borrowing",
+   "tenant farmers",
+   "agricultural policy",
+   "Telangana",
+   "rural welfare"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Pembangunan pedesaan & kebijakan pertanian"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 34
+ },
+ {
+  "id": "W7253053153",
+  "doi": "10.1186/s43058-026-01211-7",
+  "title": "Evaluation of strategies to support implementation of a mobile health application to promote behavioral management of urinary incontinence for women veterans: protocol for a type III effectiveness-implementation hybrid trial",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Implementation Science Communications",
+  "issn": "26622211",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Caitlin B. Kappler",
+   "Alayne D. Markland",
+   "Kayla W. Kilpatrick",
+   "Courtni France",
+   "Karen M. Stechuchak",
+   "Leah L. Zullig",
+   "Tayler Whitting",
+   "Matthew Tucker",
+   "Lindsay A Ballengee",
+   "Brystana G. Kaufman",
+   "Nina Sperber",
+   "Sarah M. Wilson"
+  ],
+  "abstract": "Background MyHealtheBladder (MHB) is an interactive mobile health application (app) that delivers evidence-based behavioral self-management strategies for women Veterans (WVs) experiencing urinary incontinence (UI). MHB is used without a clinic visit, offering the potential to expand access, reduce costs, and maintain comparable patient outcomes to traditional clinic-based care for UI. More evidence is needed on strategies for program adoption, reach, and sustainment. This study’s goal is to compare two implementation approaches to increase MHB reach. Methods This parallel, cluster-randomized study uses both the Replicating Effective Programs (REP) framework and Health Equity in Implementation Framework (HEIF) to guide implementation activities. Sites will be randomized to either: (1) Foundational Arm or (2) Reach Equity and Collective Health (REACH) Arm. Reach (primary outcome) is the percentage of WVs who accessed MHB at each participating site. Equitable reach reflects the extent to which MHB is accessed in a representative manner across target populations, described through participation-to-prevalence ratios (PPRs), with particular attention to WV’s who are older, part of racial minority groups, in rural areas, and/or experiencing post-traumatic stress disorder (PTSD) or military sexual trauma (MST). Secondary outcomes include patient engagement and time to adoption. Implementation outcomes will be examined at 18 months. Additional analyses will include exploratory outcomes (interest, patient engagement meeting a priori benchmark, adoption, and implementation approach cost), effectiveness outcomes (symptom improvement, diagnosis rates, and treatment satisfaction). We will conduct qualitative interviews, and a mixed-methods approach will be used to explore contextual factors that influence site-level reach and variation in implementation success. Discussion Findings will inform best practices for implementing evidence-based mobile health interventions. By identifying effective strategies to promote reach, patient engagement, and time to adoption, this work will advance understanding of how to scale digital app based self-management programs nationally and inform practices to address equitable access to care for WVs. Trial registration This study was registered on October 21, 2025 at ClinicalTrials.gov (identifier NCT07219433).",
+  "oa_url": "https://doi.org/10.1186/s43058-026-01211-7",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s43058-026-01211-7"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "urinary incontinence",
+   "women veterans",
+   "mobile health apps",
+   "behavioral self-management",
+   "implementation strategies",
+   "patient engagement",
+   "app adoption",
+   "post-traumatic stress disorder"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7253009807",
+  "doi": "10.9734/jeai/2026/v48i124711",
+  "title": "Assessing the Impact of ANGRAU Rice Varieties on Net Farm Income in Godavari Districts of Andhra Pradesh: An Empirical Analysis Using Endogenous Switching Regression Model",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Journal of Experimental Agriculture International",
+  "issn": "22310606",
+  "publisher": "Sciencedomain International",
+  "authors": [
+   "D. Chinni",
+   "V. Srinivasa Rao",
+   "K. N. Ravi Kumar",
+   "M. Sunil Kumar",
+   "Y. Suneetha",
+   "K. N. Sreenivasulu"
+  ],
+  "abstract": "The adoption of improved rice varieties represents an important approach to enhancing farm income. This study assessed the determinants of adoption of rice varieties developed by Acharya N. G. Ranga Agricultural University (ANGRAU) and their impact on the net farm income of rice farmers in the East and West Godavari districts of Andhra Pradesh during the kharif season of 2022–2023. Primary data were collected from 270 rice farmers, comprising 180 adopters and 90 non-adopters, selected through a multistage sampling procedure. An endogenous switching regression model was employed to account for selection bias and estimate income differences under observed and counterfactual adoption scenarios. Age, education, farming experience, membership in farmers’ organisations, rice area cultivated, family labour participation and access to extension services were positively associated with adoption, whereas seed quantity and distance to the major market exhibited significant negative associations. Rice area cultivated positively influenced net farm income in both groups, while expenditure on fertilisers and plant protection chemicals exhibited significant negative associations. The estimated average treatment effects on the treated and untreated farmers were 0.605 and 0.495 log-income units, respectively, both significant at the 1% level. These findings indicate that the adoption of ANGRAU rice varieties was associated with higher expected net farm income among the sampled farmers. Strengthening agricultural extension services, farmers’ organisations and access to improved rice varieties may facilitate wider adoption within the study region.",
+  "oa_url": "https://doi.org/10.9734/jeai/2026/v48i124711",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.9734/jeai/2026/v48i124711"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "rice variety adoption",
+   "net farm income",
+   "improved rice varieties",
+   "technology adoption factors",
+   "agricultural extension",
+   "farmer organisations",
+   "kharif season",
+   "East Godavari district"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 24
+ },
+ {
+  "id": "W7252992090",
+  "doi": "10.1057/s41599-026-10213-8",
+  "title": "How does the universalization of higher education influence patterns of first marriage?",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Humanities and Social Sciences Communications",
+  "issn": "20551045",
+  "publisher": "Palgrave Macmillan",
+  "authors": [
+   "Tiantian Li",
+   "Handong Li"
+  ],
+  "abstract": "Since the beginning of the twenty-first century, the distribution of first-marriage ages in China has shifted markedly. Not only have the mean ages at first marriage for both men and women continued to rise, but the dispersion of those ages has also widened. At the same time, China’s higher-education sector has undergone rapid expansion, moving from the massification stage to the universalization stage. This study examines, from a nonlinear perspective, the interplay between evolving patterns of first marriage and the universalization of higher education in China. A neural-network-based functional-regression model was employed to analyze the complex dynamics linking first-marriage patterns and higher-education development in China over the period 1980–2020. The results show that the gross enrollment ratio in higher education is associated with first-marriage-age patterns, with both main and interaction effects identified in the model. Specifically, increases in the gross enrollment ratio are associated with lower first-marriage rates among individuals aged 15–22, higher rates among those aged 23–34 at certain enrollment levels, and lower rates among those aged 35 and above, with the latter association varying across ages. Furthermore, the evolution of first-marriage patterns in China exhibits pronounced differences between urban and rural areas and between men and women. Overall, the expansion of higher education in China is associated with first-marriage patterns in complex, nonlinear ways. These associations vary in both magnitude and direction across age groups and over time. These findings offer new insights into the relationship between higher-education development and first-marriage-age patterns in China and provide useful evidence for related policy discussions.",
+  "oa_url": "https://doi.org/10.1057/s41599-026-10213-8",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1057/s41599-026-10213-8"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "universalization of higher education",
+   "first marriage age",
+   "gross enrollment ratio",
+   "higher education expansion",
+   "marriage timing",
+   "urban-rural differences",
+   "gender differences in marriage",
+   "China"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7253051360",
+  "doi": "10.1016/j.eist.2026.101241",
+  "title": "Transitioning to circularity in regional agri-food and energy systems through co-creation and social innovation",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Environmental Innovation and Societal Transitions",
+  "issn": "22104224",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Ronja Herzberg",
+   "Marie von Meyer-Höfer",
+   "Gérald Schwarz",
+   "Jonathan Friedrich"
+  ],
+  "abstract": "The transition towards circular agri-food systems is essential for reducing resource intensity and mitigating environmental effects. Experimentation plays a pivotal role in sustainability transitions and in fostering transformative local development. In this study, we build on the notion of co-creation to illustrate how a socially innovative experiment is governed and what effects it generates locally and beyond. Empirically, the study co-creates and examines a cross-sectoral experiment at the intersection of agriculture and energy sectors in northern Germany, oriented at building a cooperative regional circular system. Spanning over one and a half years, our transdisciplinary research design initiated a co-creation process in which regional actors were engaged through workshops and other participatory activities, actively shaping the process themselves. The paper makes two contributions: first, it identifies systemic barriers, incentives, and enablers for circularity emerging from the co-creation process; second, it analyzes critical factors of the co-creation process itself. Our results reveal that regional circular transition depends on persistent socio-cultural, regulatory, and economic barriers and countervailing enablers and incentives, such as private sector and political incentives, and collective learning and communication. Concerning governance, we show that the socially innovative experiment is shaped by an evolving interplay of factors such as context, resources, trust, motivation, leadership, and power dynamics. We also reflect on the potential of co-creation in facilitating cross-sectoral collaboration in circular transition and discuss how place-specific conditions shape the replicability of such processes. These insights contribute to developing an adaptable approach for scaling circular initiatives across space potentially leading to system-level effects.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2210422426001413/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2210422426001413/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2210422426001413/pdf",
+   "https://doi.org/10.1016/j.eist.2026.101241"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "circular economy",
+   "energy systems",
+   "co-creation",
+   "social innovation",
+   "intersectoral collaboration",
+   "barriers and facilitators",
+   "governance",
+   "collective learning"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 18
+ },
+ {
+  "id": "W7253019533",
+  "doi": "10.1186/s12905-026-05236-x",
+  "title": "Detecting depression in maternal and child health settings: adapting and validating the Primary Health Questionnaire (PHQ-2 and PHQ-9) for use in post-conflict Northern and Eastern Uganda",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "BMC Women's Health",
+  "issn": "14726874",
+  "publisher": "BioMed Central",
+  "authors": [
+   "Josephine Akellot",
+   "Raymond Felix Odokonyero",
+   "BreeOna Namukowa",
+   "Samuel Wasereka",
+   "Brandon A. Kohrt",
+   "Dorothy Kizza",
+   "Hafsa Lukwata",
+   "Juliet E. M. Nakku",
+   "Kenneth Kalani",
+   "Ruth M. H. Peters",
+   "Eugene Kinyanda",
+   "Wietse Anton Tol"
+  ],
+  "abstract": "Women in Northern and Eastern Uganda continue to experience psychological distress due to past conflict and ongoing structural adversities. Maternal depression affects women’s functioning and risks children’s health and developmental outcomes. We adapted and validated the Patient Health Questionnaire (2-item and 9-item versions: PHQ-2 and PHQ-9) in post-conflict, rural, primary health care settings to detect depression and facilitate care. We translated and adapted the PHQ-2 and PHQ-9 systematically, including transcultural translation and adaptation, blind-back translation, and focus group discussions with end users. The PHQ-2 and PHQ-9 were examined in two languages (Ateso and Acholi) spoken in Soroti and Kitgum districts. We assessed the translated and adapted PHQ-2 and PHQ-9 criterion validity against the Mini-International Neuropsychiatric Interview (MINI) among 330 perinatal women. We examined the internal consistency of the PHQ-2 and PHQ-9 and conducted ROC analyses to determine the sensitivity, specificity, predictive values, and Areas Under the Curve (AUC). We assessed the validity of both an original version of the PHQ-2 (i.e., close, lexical translation), as well as a culturally adapted version of the PHQ-2. Our cultural adaptation of the PHQ-2 was built on a ‘thinking too much’ concept present in both settings. The adapted PHQ-2 and PHQ-9 in Ateso and Acholi showed good criterion validity against the MINI. The optimal PHQ-9 cut-off score for major depression was 11.00 and 9.10 with standard deviations of 6.50 and 8.00 for Ateso and Acholi versions, respectively. Cronbach’s Alpha of the original PHQ-2, culturally adapted PHQ-2, and PHQ-9 was above 0.80 in both Soroti and Kitgum. The Area Under the Curve (AUC) of the original PHQ-2 was 0.82 [95% CI: 0.76 – 0.89] and 0.81 [95.% CI: 0.74 – 0.89], of the culturally-adapted PHQ-2 was 0.84 [95% CI: 0.79—0.90] and 0.85 [95% CI: 0.79 – 0.92], and of the PHQ-9 was 0.86 [95% CI: 0.80–0.91] and 0.86 [95% CI: 0.78–0.93] in Soroti and Kitgum, respectively. The PHQ-9 cut-off of ≥ 10 was optimal for the Acholi version, with a sensitivity of 79.3%, specificity of 81.8%, correctly classified as 80.78%, and a positive Likelihood Ratio (LR + ) of 4.36 and the Negative Likelihood Ratio (LR-) of 0.25. The PHQ-9 cutoff of ≥ 8 for the Ateso version resulted in a sensitivity of 82.73%, a specificity of 77.05%, correctly classified as 79.0% with an LR + of 2.80 and LR- of 0.22. The adapted PHQ-2 and PHQ-9 demonstrated good criterion validity against the structured interview. The culturally adapted versions exhibited slightly improved screening accuracy relative to the original versions. These findings underscore the importance of integrating culturally relevant concepts of distress to enhance the detection of perinatal depression in rural primary health care settings in Eastern and Northern Uganda.",
+  "oa_url": "https://doi.org/10.1186/s12905-026-05236-x",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12905-026-05236-x"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "maternal depression",
+   "perinatal depression",
+   "PHQ-2",
+   "PHQ-9",
+   "depression screening",
+   "cross-cultural adaptation",
+   "cross-cultural translation",
+   "post-conflict societies"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7253027806",
+  "doi": "10.1007/s44155-026-00538-9",
+  "title": "Functional limitations in household and travel activities among visually impaired women in rural Tamil Nadu, India",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Discover Social Science and Health",
+  "issn": "27310469",
+  "publisher": "Springer Nature",
+  "authors": [
+   "Sampath Kumar Srinivasan",
+   "Pitchaimani Govindharaj"
+  ],
+  "abstract": "Functional activity is essential for visually impaired women to navigate daily activities and engage in social interactions. Therefore, this study aims to assess functional limitations in household and travel-related activities among visually impaired women in selected districts of Tamil Nadu, India. A community-based cross-sectional study was conducted among 333 married visually impaired women aged between 18 and 44 years in two districts of Tamil Nadu, India. A semi-structured questionnaire was used to collect the socio-demographic details. Functional limitation was assessed using the Functional Limitations Scale (FLS) developed by the authors, mainly measuring household (6 items) and travel-related activities (7 items). Participants demonstrated high independence in household activities and required assistance in travel-related activities, indicating mobility and community engagement challenges. Multiple linear regression showed that individual income was significantly associated with functional limitations in household, travel and combined activities. Spouse disability and number of children were also significant predictors of travel and combined activity limitations. Visually impaired women showed greater independence in household activities. However, they experienced substantial limitations in travel-related activities, highlighting the need for targeted rehabilitation and mobility support. Not applicable.",
+  "oa_url": "https://doi.org/10.1007/s44155-026-00538-9",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1007/s44155-026-00538-9"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "visual impairment",
+   "women",
+   "functional limitations",
+   "housework",
+   "travel activities",
+   "mobility (physical function)",
+   "community participation",
+   "income"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7253019874",
+  "doi": "10.1016/j.biombioe.2026.110511",
+  "title": "Chemical composition and opportunities for sustainable valorization of cork industry byproducts",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Biomass and Bioenergy",
+  "issn": "09619534",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Lara Campos",
+   "Marta Helena Fernandes Henriques",
+   "Sara Barbosa",
+   "Daniela Vidinha",
+   "Ana C. A. Veloso",
+   "Carla Silva",
+   "Solange Inês Mussatto"
+  ],
+  "abstract": "The cork industry generates substantial amounts of byproducts whose valorization is crucial for improving resource efficiency and promoting sustainability. Among these, cork powder (CP), black condensate (BC), and cork boiling wastewater (CBW) represent the most abundant residual streams; however, their chemical composition and functional potential remain insufficiently explored. This study provides a comprehensive characterization of these three byproducts to identify opportunities for their integration into new value chains. Results revealed that CP is rich in carbon (496 g/kg) and minerals, particularly calcium (1085 mg/kg), iron (232 mg/kg), and manganese (113 mg/kg). CP also exhibited the highest content of bioactive compounds, with a total phenolic content (TPC) of 562 mg GAE/g extract, and strong antioxidant activity (IC 50 = 6.7 μg/mL). These characteristics highlight CP as a promising feedstock for diverse applications, including agriculture, biopolymers, composites, pharmaceuticals, and cosmetics. BC exhibited lower TPC (<55 mg GAE/g extract) but was characterized by a high proportion of soluble lignin (39%) and a substantial iron concentration (159 g/kg), suggesting its potential as a source of inorganic compounds and lignin-based materials. CBW contained soluble mineral elements, mainly sodium (576 mg/L) and potassium (221 mg/L), indicating opportunities for valorization through fertigation, microbial cultivation, or water treatment and reuse. Overall, this study highlights the distinct characteristics and complementary valorization opportunities of major cork industry byproducts, providing a scientific basis for developing integrated valorization strategies that contribute to resource circularity, waste reduction, and improved environmental and economic performance of the cork industry.",
+  "oa_url": "https://doi.org/10.1016/j.biombioe.2026.110511",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.biombioe.2026.110511"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "cork powder",
+   "chemical composition",
+   "total phenolic content",
+   "antioxidant activity",
+   "lignin",
+   "mineral content",
+   "valorization",
+   "circular economy"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7252983395",
+  "doi": "10.17582/journal.jahp/2027/15.1.323.329",
+  "title": "Supplementation of Black Cumin (Nigella sativa) in Feed to Accelerate Sexual Maturity and Improve Production Performance and First Egg Quality of Lohmann Brown Laying Hens",
+  "date": "2026-12-19",
+  "year": "2026",
+  "journal": "Journal of Animal Health and Production",
+  "issn": "23082801",
+  "publisher": "",
+  "authors": [
+   "Mohammad Hasil Tamzil",
+   "Sulaiman Ngongu Depamede",
+   "I Ketut Gede Wiryawan"
+  ],
+  "abstract": "Age at sexual maturity is one of the key parameters determining the success of the productive phase in laying hens. This study aimed to evaluate the effects of dietary black cumin ( N. sativa ) supplementation on age at sexual maturity, first egg production performance, and initial egg quality of Lohmann Brown laying hens. The experiment was conducted for 14 weeks at the Laying Hen Farmers Group Farm in Keramajaya Village, Narmada District, West Lombok Regency. A total of 200 Lohmann Brown laying hens aged 12 weeks were used in a Completely Randomized Design (CRD) consisting of four dietary treatments and five replicates. Each replicate consisted of 10 hens housed in individual battery cages. Dietary treatments were applied at the replicate level; therefore, replicates were considered the experimental units, while individual hens served as observation units. The treatments consisted of: basal diet without N. sativa supplementation as Treatment 1 (control); basal diet supplemented with 0.6 g N. sativa /kg feed as Treatment 2; basal diet supplemented with 1.2 g N. sativa /kg feed as Treatment 3; and basal diet supplemented with 1.8 g N. sativa /kg feed as Treatment 4. Data collected from individual hens were averaged within each replicate prior to analysis using analysis of variance (ANOVA). The results showed that dietary N. sativa supplementation had highly significant effects (P < 0.01) on age at sexual maturity, body weight at sexual maturity, first egg weight, egg volume, egg specific gravity, albumen weight, yolk weight, yolk height, yolk color intensity, feed intake, and feed conversion ratio. Supplementation of N. sativa at 1.2 g/kg feed resulted in earlier sexual maturity, higher body weight at sexual maturity, and lower feed intake and feed conversion ratio compared with the other treatments. These findings indicate that N. sativa supplementation at 1.2 g/kg feed can optimize reproductive development and improve feed utilization efficiency during the pre-laying phase of Lohmann Brown laying hens.",
+  "oa_url": "https://api.researcherslinks.com/storage/article-files/16137/phVXdTOdBq2DZi5Xzx2F3J5ewrHJTr2UHPNkGsWP.pdf",
+  "pdf_url": "https://api.researcherslinks.com/storage/article-files/16137/phVXdTOdBq2DZi5Xzx2F3J5ewrHJTr2UHPNkGsWP.pdf",
+  "pdf_urls": [
+   "https://api.researcherslinks.com/storage/article-files/16137/phVXdTOdBq2DZi5Xzx2F3J5ewrHJTr2UHPNkGsWP.pdf",
+   "https://doi.org/10.17582/journal.jahp/2027/15.1.323.329"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "Nigella sativa",
+   "black cumin seed",
+   "dietary supplementation",
+   "Lohmann Brown laying hens",
+   "age at sexual maturity",
+   "egg quality",
+   "feed conversion ratio",
+   "feed intake"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-21",
+  "summary_id": null,
+  "relevance": 6
  },
  {
   "id": "W4400164422",
