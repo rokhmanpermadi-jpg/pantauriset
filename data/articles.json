@@ -331,6 +331,43 @@
   "relevance": 21
  },
  {
+  "id": "W7253247380",
+  "doi": "10.22306/al.v13i4.826",
+  "title": "Time-series forecasting for agricultural supply chains: a case study of seasonal forage production",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Acta Logistica",
+  "issn": "13395629",
+  "publisher": "4S go, s.r.o.",
+  "authors": [
+   "Ratchada taengphukieo"
+  ],
+  "abstract": "This study aims to compare statistical models for forecasting the yield of dwarf Napier grass in Kalasin Province to support feed-production planning in livestock farming systems. Yield data collected from local farmers, covering the period from January 2017 to June 2021, were utilized to analyze trends, fluctuations, and statistical patterns. A comparison of five forecasting methods revealed that the Holt–Winters’ Exponential Smoothing model achieved the highest predictive accuracy, producing the lowest forecasting errors with MAPE = 9.58% and RMSE/MSE = 65,789. The superior performance of the Holt–Winters model reflects the inherent characteristics of the data, which exhibit clear trend and seasonal components. This enables the model to accurately capture and estimate the level, trend, and seasonality inherent in Napier grass yield patterns. The forecasting results obtained in this study were further applied to support production planning for dwarf Napier grass, particularly in determining the appropriate monthly planting volume and developing plans for feedstock inventory in advance. Integrating seasonal information and yield forecasts into land-use planning, labor allocation, and forage stock management can help reduce the risk of roughage shortages during the dry season. Moreover, it enhances production stability and supports sustainable livestock farm management in beef and dairy systems within the region.",
+  "oa_url": "https://doi.org/10.22306/al.v13i4.826",
+  "pdf_url": "https://doi.org/10.22306/al.v13i4.826",
+  "pdf_urls": [
+   "https://doi.org/10.22306/al.v13i4.826"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "time series forecasting",
+   "forage yield",
+   "agricultural supply chain",
+   "Holt-Winters exponential smoothing",
+   "seasonal forecasting",
+   "Kalasin Province"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
   "id": "W7251708401",
   "doi": "10.35633/inmateh-80-15",
   "title": "AGRICULTURAL PRODUCT LOGISTICS PATH PLANNING BASED ON IMPROVED ANT COLONY ALGORITHM AND SUPPLY CHAIN INTEGRATED OPTIMIZATION",
@@ -576,6 +613,254 @@
   "found_at": "2026-12-10",
   "summary_id": null,
   "relevance": 23
+ },
+ {
+  "id": "W7253442039",
+  "doi": "10.3389/fsufs.2026.2036165",
+  "title": "Multivariate pork price forecasting in China using genetic algorithm-based feature selection and a Bayesian-optimized long short-term memory network",
+  "date": "2026-12-21",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Yuze Zhang",
+   "Shuli Wang",
+   "Keling Wang",
+   "Yongen Zhang",
+   "Jianbo Shen"
+  ],
+  "abstract": "China is the world’s largest pork producer, and swings in pork prices affect household food access, farm incomes, and the stability of livestock supply chains. This study evaluates a two-stage forecasting procedure in which a genetic algorithm (GA) selects the input variables and Bayesian optimization (BO) tunes a long short-term memory (LSTM) network. Monthly Chinese data from January 2003 to January 2026 on pork prices, related agricultural commodity prices, the consumer price index, and economic policy uncertainty were split chronologically into training, validation, and test periods; scaling parameters, feature selection, and hyperparameter tuning used only pre-test data. Over a 42-month test period (August 2022 to January 2026), the GA retained live pig, egg, and corn prices and reduced the root mean square error (RMSE) of an all-feature LSTM from 3.389 to 2.141. BO lowered the RMSE further to 2.088 but slightly raised the mean absolute percentage error, and a Diebold–Mariano test did not reject equal accuracy between GA-LSTM and GA-BO-LSTM (p = 0.71). The improvement of GA-BO-LSTM over the all-feature LSTM was large but not significant at the 5% level (p = 0.11). Naive, ARIMA, and ARIMAX benchmarks achieved similar or lower RMSE, and GA-BO-LSTM could not be distinguished statistically from the naive forecast (p = 0.94). In a three-fold nested expanding-window evaluation, GA-LSTM outperformed GA-BO-LSTM on pooled RMSE (4.007 vs. 4.107), and repeated GA runs selected different predictor subsets. Selecting a small set of market prices therefore mattered more than tuning the network, but the evidence does not show that the GA-BO-LSTM procedure is more accurate than simple benchmarks. Such models are best used alongside simple benchmarks in market monitoring, and the real-time availability of the inputs should be verified before operational use.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.2036165",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.2036165"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "genetic algorithm feature selection",
+   "Bayesian optimization",
+   "long short-term memory networks",
+   "agricultural commodity prices",
+   "economic policy uncertainty",
+   "consumer price index",
+   "livestock supply chain",
+   "Diebold-Mariano test"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7253403520",
+  "doi": "10.3389/fsufs.2026.1977915",
+  "title": "Gendered household decision-making and soil and water conservation adoption: technology-specific patterns and organizational context",
+  "date": "2026-12-21",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Yiping Zhang",
+   "Qian Lu"
+  ],
+  "abstract": "Introduction Female participation in household decision-making may be associated with agricultural technology adoption differently depending on the implementation requirements of the technology involved. This study examines the relationship between female participation in household decision-making and the adoption of two soil and water conservation practices: furrow tillage and water-saving irrigation. Methods Using survey data from 727 fruit- and melon-growing households in China’s Loess Plateau–middle Yellow River region, a bivariate probit model is used to account for correlated adoption decisions, complemented by propensity score matching, a supplementary instrumental-variable specification, and sensitivity analyses. Results The results show a clear technology-specific pattern: female participation is positively associated with furrow tillage adoption but negatively associated with water-saving irrigation adoption. These associations remain directionally stable across alternative specifications and supplementary identification analyses. Female participation is also associated with lower measured risk tolerance, lower stated willingness to pay for water-saving irrigation, and less demonstration-based learning, patterns consistent with the greater implementation requirements typically associated with water-saving irrigation. Conditional average marginal effects differ in magnitude across organizational-participation groups, but the formal between-group differences are not statistically significant, providing no conclusive evidence of moderation. Discussion Given the observational design, the estimates are interpreted as conditional associations. Overall, the findings highlight the importance of distinguishing household decision participation from the capacity to implement technologies requiring substantial investment, technical knowledge, and external support.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.1977915",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.1977915"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "women's participation",
+   "soil and water conservation",
+   "furrow tillage",
+   "water-saving irrigation",
+   "agricultural technology adoption",
+   "implementation requirements",
+   "risk tolerance",
+   "willingness to pay"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 39
+ },
+ {
+  "id": "W7253262617",
+  "doi": "10.1080/23311886.2026.2756114",
+  "title": "Determinants of female farmers’ participation in agricultural training programs: evidence from South Africa",
+  "date": "2026-12-20",
+  "year": "2026",
+  "journal": "Cogent Social Sciences",
+  "issn": "23311886",
+  "publisher": "Cogent OA",
+  "authors": [
+   "Raesetse Baloyi",
+   "Lloyd J. S. Baiyegunhi"
+  ],
+  "abstract": "Training remains a key mechanism for improving agricultural productivity, yet women smallholder farmers often face structural barriers that limit their participation in such programs, thereby reinforcing gender productivity gaps in the agricultural sector. Community-based NGOs have emerged offering targeted agricultural training programs in many rural communities. This study examines women’s participation and completion rates in NGO-led training, and identifies the factors that motivate or inhibit their involvement. 346 women smallholder farmers were interviewed. Descriptive statistics and a Double Hurdle model were employed for analysis. Results show that 51% of respondents participated in the training program, with an average completion rate of 55%. Key constraints on participation include household responsibilities and training implementation methods. The Double Hurdle model show that participation decisions are shaped by personal characteristics, social and cultural norms, market orientation, and training perceptions, while participation intensity is driven by resource availability, training perceptions, and training design. The study recommends redesigning training programs to better accommodate the social and cultural realities of female farmers, alongside community dialogues to address socio-cultural barriers that discourage women’s active participation. Complementing these efforts with improved access to productive resources is essential for sustaining participation over time.",
+  "oa_url": "https://doi.org/10.1080/23311886.2026.2756114",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1080/23311886.2026.2756114"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "women farmers",
+   "agricultural education programs",
+   "training participation",
+   "smallholder farmers",
+   "socio-cultural barriers",
+   "training perceptions",
+   "training program design",
+   "household responsibilities"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 35
+ },
+ {
+  "id": "W7253413258",
+  "doi": "10.1186/s12302-026-01627-x",
+  "title": "Particulate matter pollution from waste management and agricultural activities: an integrative review of health and ecosocial impacts on vulnerable populations",
+  "date": "2026-12-20",
+  "year": "2026",
+  "journal": "Environmental Sciences Europe",
+  "issn": "21904715",
+  "publisher": "Springer Science+Business Media",
+  "authors": [
+   "Thompson Faraday Ediagbonya",
+   "Christophe Mupenzi",
+   "Jonas Nzabamwita",
+   "Justin Mwenemico Nzayinambaho",
+   "Athalie Mukankusi"
+  ],
+  "abstract": "Particulate matter (PM) from waste management and agricultural activities presents significant yet often under-recognised risks to human health and ecosystems, especially for vulnerable populations in low- and middle-income countries. This integrative review synthesises findings from 42 peer-reviewed studies, examining PM sources such as open waste burning, landfill dust resuspension, crop residue incineration, and intensive tillage, alongside its chemical composition, including trace metals, polycyclic aromatic hydrocarbons (PAHs), and bioaerosols. Evidence indicates that PM 2 . 5 and PM 10 are enriched with toxic constituents, contributing to respiratory, cardiovascular, neurodevelopmental, and carcinogenic effects, disproportionately impacting children, pregnant women, informal waste workers, and smallholder farmers. Environmental degradation, including soil contamination, water pollution, and food chain transfer, further exacerbates vulnerability through feedback loops connecting ecological decline and socio-economic marginalisation. The review identifies critical gaps in size-resolved toxicity, longitudinal exposure data, and representation of rural and informal settings. It underscores the need for equity-centred, circular economy-informed interventions that integrate air quality governance, occupational safety, and community engagement to promote sustainability and environmental justice. This review applies a PRISMA-informed screening and quality-appraisal process and explicitly maps PM source, composition and health-risk relationships across both waste and agricultural pathways within one comparative framework, a combination of scope and structured synthesis not undertaken in prior single-sector reviews.",
+  "oa_url": "https://doi.org/10.1186/s12302-026-01627-x",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1186/s12302-026-01627-x"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "particulate matter",
+   "waste management",
+   "agricultural activities",
+   "open waste burning",
+   "intensive tillage",
+   "PM2.5",
+   "PM10",
+   "trace metals"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7253099924",
+  "doi": "10.1057/s41599-026-10082-1",
+  "title": "Suicide trends in Chitral, Pakistan: a retrospective analysis (2013–2025)",
+  "date": "2026-12-20",
+  "year": "2026",
+  "journal": "Humanities and Social Sciences Communications",
+  "issn": "20551045",
+  "publisher": "Palgrave Macmillan",
+  "authors": [
+   "Qinyi Tan",
+   "Luyan Teng",
+   "Shafi Ullah"
+  ],
+  "abstract": "Suicide in Pakistan, particularly in remote and low-income areas such as Chitral, is a relatively unrecognized and under-addressed social issue in the country. Even though the level of awareness of suicide prevention has been increasing, there is still limited district-level research investigating sociodemographic and contextual factors associated with suicide patterns in rural communities. The paper is retrospective research on 261 reported suicide cases in both Upper and Lower Chitral from 2013 to June 2025, based on official medico-legal and police records. SPSS version 26 was used to perform statistical analysis, and chi-square tests were used to determine the relationships between demographic factors and methods of suicide. Comparative visual representations were created in GraphPad Prism. On the whole, the most widespread were drowning (44.1%) and hanging (22.6%). Firearms (43.3%) and drowning (34.3%) were the most commonly used methods among females, whereas drowning (47.2%) and hanging (45.7%) were commonly used by males. Reported mental disturbance was the most common reason for suicide in males (74.0%), whilst the most common reasons in females were family conflict, illness, and school failure. Descriptive differences were observed across regions, with firearm use being more frequently reported in Upper Chitral, although the overall district-wise distribution of methods was not statistically significant. These findings indicate an urgent requirement for localized suicide prevention approaches that are gender sensitive, consider structural inequalities, improve access to mental health services, and take into account the sociocultural specificities of rural mountainous areas.",
+  "oa_url": "https://www.nature.com/articles/s41599-026-10082-1.pdf",
+  "pdf_url": "https://www.nature.com/articles/s41599-026-10082-1.pdf",
+  "pdf_urls": [
+   "https://www.nature.com/articles/s41599-026-10082-1.pdf",
+   "https://doi.org/10.1057/s41599-026-10082-1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "suicide trends",
+   "Chitral",
+   "suicide methods",
+   "firearm suicide",
+   "drowning",
+   "hanging",
+   "gender differences in suicide",
+   "suicide motives"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7253223698",
+  "doi": "10.13052/jmm1550-4646.22622",
+  "title": "MonkeyGuard: A YOLOv8n-based Real-Time Monkey Detection Framework for Smart Crop Protection",
+  "date": "2026-12-20",
+  "year": "2026",
+  "journal": "Journal of Mobile Multimedia",
+  "issn": "15504646",
+  "publisher": "River Publishers (Denmark)",
+  "authors": [
+   "Faizul Haque",
+   "Indrani Das"
+  ],
+  "abstract": "Wild animals, especially monkeys, are causing lots of damage to crop field especially to smallholder farmers in forest-adjacent regions of Assam, India. Traditional monkey detection systems and deterrence techniques are labour-intensive and inconsistent due to challenges such as limited visual contrast between monkeys and the background, and difficulty spotting small or distant monkeys. Our proposed model, MonkeyGuard, focuses on a real-time monkey detection system intended for intelligent agricultural applications. A YOLOv8n model was trained using COCO-pretrained transfer learning on Google Colab Pro (NVIDIA A100/T4 GPU) using a custom field dataset of 320 annotated photos that were taken directly from monkey habitats at Sital Pathar Gaon, Golaghat, Assam. The model was tested with some real-time monkey images and in a live video feed, where a laptop was used as a fog computing device and a mobile phone camera was used as an edge computing device for a live video feed. The proposed model achieved the results as mAP50=90.8%, precision = 86.1%, and recall = 82.4% on the held-out validation set. Implementation of the system architecture on affordable IoT hardware (ESP32 edge nodes, Raspberry Pi communication, inference, and NRF24L01 GPIO-driven deterrents) is proposed.",
+  "oa_url": "https://doi.org/10.13052/jmm1550-4646.22622",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.13052/jmm1550-4646.22622"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "crop protection",
+   "wildlife damage to crops",
+   "YOLOv8n",
+   "real-time object detection",
+   "smallholder farmers",
+   "Assam",
+   "fog computing",
+   "edge computing"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-22",
+  "summary_id": null,
+  "relevance": 19
  },
  {
   "id": "W7253039085",
