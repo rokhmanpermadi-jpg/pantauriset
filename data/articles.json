@@ -737,6 +737,411 @@
   "relevance": 23
  },
  {
+  "id": "W7254723790",
+  "doi": "10.38124/ijisrt/26dec096",
+  "title": "Microbial Contamination and Antibiotic Resistance in the Solanum Lycopersicum (Tomato) Supply Chains in West Africa: Implications for Food Safety and Economic Losses",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "International Journal of Innovative Science and Research Technology (IJISRT)",
+  "issn": "24562165",
+  "publisher": "",
+  "authors": [
+   "Ahmed Wopa Wurie",
+   "Helen Shnada Auta",
+   "Hadiza Lami Muhammad",
+   "Anthony Hussaini Makun",
+   "Mark Fallah",
+   "Sahr Solomon Foryoh",
+   "Lucas K. Kanu",
+   "Tamba Turay",
+   "Ansumana Daramy"
+  ],
+  "abstract": "Tomato (Solanum lycopersicum) is one of the most widely grown and consumed vegetables in West Africa, yet a significant proportion of the crop is lost or damaged prior to reaching the consumer. This review synthesises the available published evidence on the microbiology of tomato contamination along the supply chain, the extent of antibiotic resistance in tomato-associated bacteria and the economic cost of spoilage and unsafe produce with a particular focus on West Africa and Sierra Leone. The bacterial pathogens most commonly associated with tomatoes are Salmonella, Escherichia coli, Staphylococcus aureus and Shigella. The spoilage fungi and enteric viruses are also part of the picture. The route of contamination is via irrigation water, manure, harvest handling, transport and market display. Multidrug resistance has been documented in bacteria from fresh produce as well as from the farms where the produce is grown and sold and the resistance is mediated by plasmids, efflux pumps, biofilms and chromosomal mutations. Postharvest losses of tomato are reported to be very high in developing countries and the contamination of produce adds a health cost to the direct loss of product. The burden of spoilage and contamination is largely borne by smallholder farmers, informal vendors and women. The published data from Sierra Leone is very limited. We conclude with a set of priorities for surveillance, market hygiene, good agricultural practice and future research.",
+  "oa_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26DEC096.pdf",
+  "pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26DEC096.pdf",
+  "pdf_urls": [
+   "https://www.ijisrt.com/assets/upload/files/IJISRT26DEC096.pdf",
+   "https://doi.org/10.38124/ijisrt/26dec096"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "tomato",
+   "foodborne pathogens",
+   "microbial contamination",
+   "antibiotic resistance",
+   "multidrug resistance",
+   "Salmonella",
+   "Escherichia coli",
+   "Staphylococcus aureus"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 42
+ },
+ {
+  "id": "W7254581012",
+  "doi": "10.36956/rwae.v7i4.105776",
+  "title": "Determinants of Agricultural E-Commerce Development in Kazakhstan: A Regional Panel Analysis (2019–2024)",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "Research on World Agricultural Economy",
+  "issn": "27374777",
+  "publisher": "Nan Yang Academy of Sciences Pte Ltd",
+  "authors": [
+   "Azamat Zhanseitov",
+   "Bazoumana Ouattara",
+   "Gulnar Saparova",
+   "Abai KALYKOV",
+   "Yerbolsyn Akbayev"
+  ],
+  "abstract": "This study examines the regional determinants of agricultural e-commerce development across Kazakhstan’s 17 regions over 2019–2024 (N = 102 region-year observations). Because no official source publishes regional agricultural e-commerce turnover, the dependent variable is an author-constructed proxy: the food-and-agriculture component of the national e-commerce series is allocated across regions, and the 17 cells for 2024 are flagged estimates. A log-log panel fixed-effects estimator with region-clustered standard errors yields positive elasticities for cooperative count (β = 5.550, p < 0.001), subsidies (β = 1.184, p < 0.001), road density (β = 1.403, p < 0.05), and platform access (β = 0.287, p < 0.001), and a negative elasticity for agricultural production (β = −0.964, p < 0.001), consistent with large-scale producers relying on established wholesale channels. Year fixed effects are not included because the proxy’s construction makes ln(volume) almost exactly decomposable into region and year components; a two-way specification leaves a residual standard deviation of 0.002 in which no coefficient is estimable. The elasticities are therefore within-region associations identified largely from the common national diffusion path, not causal effects. Signs and significance are robust to excluding the three city-administrations, dropping the estimated 2024 cells, and deflating monetary variables to constant 2019 tenge, while magnitudes move moderately (cooperative elasticity 4.67–5.55). Because ln(cooperatives) is correlated within regions at 0.99 with ln(subsidies) and 0.96 with ln(platform access), the ranking of the institutional elasticities is indicative only. The results point to cooperative development and institutional support as priorities for Kazakhstan’s digital agricultural trade.",
+  "oa_url": "https://doi.org/10.36956/rwae.v7i4.105776",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36956/rwae.v7i4.105776"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "agricultural e-commerce",
+   "regional determinants",
+   "agricultural cooperatives",
+   "agricultural subsidies",
+   "road density",
+   "agricultural production",
+   "Kazakhstan"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 22
+ },
+ {
+  "id": "W7254711039",
+  "doi": "10.1136/oemed-2026-111075",
+  "title": "Heat-related illness and associated risk factors among migrant agricultural workers in Southern Europe",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "Occupational and Environmental Medicine",
+  "issn": "00071072",
+  "publisher": "BMJ",
+  "authors": [
+   "Lena van Selm",
+   "Sarah Williams",
+   "Giacomo Guido",
+   "Manuela De Sario",
+   "Helena Martí-Soler",
+   "Alejandro Rodríguez",
+   "Juan Agustín González- Rodríguez",
+   "Kader Diabate",
+   "Daniel Izuzquiza-Regalado",
+   "Sebastian Notario-Gallego",
+   "Seydou Diop",
+   "Erica Briones‐Vozmediano"
+  ],
+  "abstract": "Objectives Occupational heat exposure places migrant agricultural workers (MAW) at risk of heat-related illnesses (HRI). Therefore, this study aimed to assess HRI among MAW and its association with demographics, working conditions and behavioural characteristics in Italy and Spain. Methods This participatory, cross-sectional study used a purposive sampling strategy to recruit MAW across four major agricultural settings in Spain and Italy between 2024 and 2025. The questionnaire was codesigned together with local stakeholders and administered face-to-face. The prevalence of HRI, defined as self-reported presence of at least three symptoms, was estimated. Logistic regression analysis was conducted to assess the association between HRI and sociodemographic, employment and behaviour-related factors. Results Among 710 participants, 285 (40.1%) reported HRI. The most frequent symptoms were headache (n=463; 65.2%), extreme thirst (n=313; 44.1%) and muscle cramps (n=255; 35.9%). In the combined multivariable analysis, female sex (aOR 2.12, 95% CI 1.11 to 4.04), heat-relevant chronic disease and/or chronic medication use (3.40, 1.80 to 6.42), intense physical effort (1.93, 1.22 to 3.07), hours of occupational heat exposure (1.21, 1.07 to 1.37), headwear use when hot (1.68, 1.04 to 2.72) and energy drink consumption (1.89, 1.17 to 3.05) were associated with higher HRI odds. Recruitment in the host country (0.51, 0.27 to 0.98), consistent workplace drinking water provision (0.59, 0.39 to 0.89) and supervisor-provided heat instructions (0.61, 0.42 to 0.90) were associated with lower odds. Compared with Almeria, HRI odds were lower in Huelva (0.34, 0.17 to 0.67) and Lleida (0.26, 0.10 to 0.65), but not significantly different in Foggia (0.56, 0.23 to 1.36). Conclusions HRI was frequently found among MAW, particularly in Southern Spain and in women. With increasing temperatures, HRI becomes more frequent among farmworkers and MAW will be among those most affected. Occupational heat-related prevention guidance needs to take into account MAW and their specific vulnerabilities and needs.",
+  "oa_url": "https://doi.org/10.1136/oemed-2026-111075",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1136/oemed-2026-111075"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "heat-related illness",
+   "migrant farmworkers",
+   "occupational heat exposure",
+   "risk factors",
+   "headwear",
+   "energy drinks",
+   "physical exertion",
+   "chronic disease"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 9
+ },
+ {
+  "id": "W7254293186",
+  "doi": "10.1016/j.foodpol.2026.103252",
+  "title": "Who owns the data? Governance and agency in emerging data value chains",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "Food Policy",
+  "issn": "03069192",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Marine Jouvin",
+   "Christoph Oberlack",
+   "Mikayla Hug",
+   "Eva‐Marie Meemken"
+  ],
+  "abstract": "The digitalization of global agri-food supply chains, accelerated by binding public sustainability regulations such as the EU Deforestation Regulation (EUDR), has given rise to what we term “sustainability data value chains”, in which information on farmers and their farms is collected, processed, held, exchanged and sometimes commercialized. Yet the governance arrangements determining who controls these data and who benefits from them remain largely unexamined. Focusing on the cocoa sector in Côte d’Ivoire, the world’s largest producer, we draw on 30 semi-structured interviews and one focus group discussion with stakeholders across the value chain. We find that this data value chain has developed without an industry-wide governance framework, through bilateral commercial agreements. Ownership rights over raw farm-level data follow the financing of their collection and therefore concentrate among exporters. Cooperatives, which often help buyers carry out data collection in the field, retain limited rights, while farmers, the subjects of much of these data, hold almost none and receive no direct compensation. Once collected, these data become an asset in their own right, priced in contracts and increasingly required as a condition of market entry. This allocation reproduces, and may reinforce, existing power asymmetries in the cocoa value chain. Emerging contestation by better-resourced cooperatives and the Ivorian cocoa regulatory authority signals a growing awareness of data power imbalances, though such initiatives remain confined to a limited number of actors. Integrating data governance into sustainability regulations is therefore essential to prevent the digitalization they drive from deepening inequalities along agricultural supply chains.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0306919226002216/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0306919226002216/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0306919226002216/pdf",
+   "https://doi.org/10.1016/j.foodpol.2026.103252"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "data ownership",
+   "data governance",
+   "agency",
+   "data value chain"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 55
+ },
+ {
+  "id": "W7254317040",
+  "doi": "10.1016/j.agsy.2026.105138",
+  "title": "Heterogeneity in the adoption of integrated pest management among farmers: Insights from a latent class analysis approach in Flanders",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "Agricultural Systems",
+  "issn": "0308521X",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Clara Sciffer",
+   "Robert Finger",
+   "Sharmin Akter",
+   "Jeroen Buysse",
+   "Erwin Wauters"
+  ],
+  "abstract": "Context Integrated pest management (IPM) can reduce the dependence on chemical pesticides and contribute to more sustainable crop protection. Despite its legal embeddedness, research indicates that the policy-level ambition to promote IPM has not translated uniformly into implementation in practice. Objective To better understand IPM adoption behaviour, this study examines whether latent adoption patterns can be identified among farmers. By explicitly addressing heterogeneity, this study aims to better understand the socio-economic and behavioural factors associated with IPM uptake and to support the development of more tailored IPM adoption strategies. Methods We analysed survey data from 252 Flemish strawberry and potato farmers using Latent Class Analysis. Farmers are grouped according to their IPM adoption patterns, taking into account both the complexity and intensity of IPM adoption. Socio-economic characteristics and behavioural factors are included to further explore differences between the identified adoption classes. Results and conclusions We identify three latent adoption classes: 1) a “state-of-the-art” class, represented by the majority of farmers and with an overall moderate IPM adoption intensity, 2) a “basic IPM” class, with systematically lower adoption intensities across all IPM dimensions, particularly for monitoring and decision-making practices, and 3) an “advanced IPM” class, characterized by consistently high adoption intensities across all IPM dimensions. These classes differ not only in the intensity and complexity of IPM adoption, but also in farm and farmer characteristics and behavioural factors, including income specialization, farm size, gender, and the perceived barriers and effects of a 50% pesticide reduction. Significance By assessing heterogeneity explicitly, this study provides a richer and more nuanced understanding of farmers' IPM adoption behaviour. Our findings highlight where untapped potential for further IPM uptake remains and the need for more tailored strategies that stimulate the uptake of IPM practices, taking into account specific farm and farmer characteristics and behavioural factors of different farmer groups.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0308521X26005068/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0308521X26005068/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0308521X26005068/pdf",
+   "https://doi.org/10.1016/j.agsy.2026.105138"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "integrated pest management",
+   "technology adoption",
+   "farmer heterogeneity",
+   "latent class analysis",
+   "agricultural innovation",
+   "Flanders"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 51
+ },
+ {
+  "id": "W7254541550",
+  "doi": "10.1080/27685241.2026.2780385",
+  "title": "The hidden cost: Exploring farmers’ agrochemical practices and health implications in Sissala East Municipality, Ghana",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "NJAS: Impact in Agricultural and Life Sciences",
+  "issn": "27685241",
+  "publisher": "Taylor & Francis",
+  "authors": [
+   "John Bosco Baguri Sumani",
+   "Godwin Kumpong Naazie",
+   "Suleman Mula"
+  ],
+  "abstract": "Globally, agrochemical exposure is a persistent occupational health challenge in smallholder farming; however, evidence from rural Africa is limited regarding why farmers, who recognize the health risks of agrochemicals, do not adopt preventive practices. From Health Belief Model (HBM), the study examines how farmers’ health beliefs influence preventive behaviours related to agrochemical use in the Sissala East Municipality, Ghana. A cross-sectional quantitative design was employed to collect data from 382 smallholder farmers using structured questionnaires. From Stata 18, descriptive statistics, correlation analysis, and multiple regression were analysed. The findings show that farmers were aware that agrochemical exposure was severe and harmful, but their perception of susceptibility was only moderate, indicating a gap between recognition of health consequences and perceptions of personal vulnerability. Risk awareness alone was insufficient to promote safe practices, as personal protective equipment related barriers hindered adoption, while self-efficacy, health training, and peer influence encouraged preventive behaviour. Gender and household size influenced exposure dynamics and women with higher indirect risks. The study concludes that the HBM provides a useful theoretical framework for understanding farmers’ behavioural responses to agrochemical risks. The Ministry of Food and Agriculture should strengthen self-efficacy through training, addressing structural barriers, and reinforcing cues to action through extension and media programmes. These are critical for promoting safe agrochemical use and protecting farmers’ health in rural Ghana. The study extends the HBM by showing that agrochemical safety behaviour is shaped not only by risk perceptions but also by self-efficacy, social influences, and structural barriers with interdisciplinary explanation.",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/27685241.2026.2780385?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/27685241.2026.2780385?needAccess=true",
+  "pdf_urls": [
+   "https://www.tandfonline.com/doi/pdf/10.1080/27685241.2026.2780385?needAccess=true",
+   "https://doi.org/10.1080/27685241.2026.2780385"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "agrochemical exposure",
+   "smallholder farmers",
+   "occupational health",
+   "Health Belief Model",
+   "preventive behavior",
+   "self-efficacy",
+   "personal protective equipment",
+   "risk perception"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 42
+ },
+ {
+  "id": "W7254430543",
+  "doi": "10.1922/comdem.v4i1.1.19517",
+  "title": "Agricultural Liberalisation, Constrained Farmer Autonomy and The Productivity-Profitability Nexus in Uzbekistan’s Cotton and Wheat Sectors",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "Computer and Decision Making: An International Journal",
+  "issn": "30081416",
+  "publisher": "",
+  "authors": [
+   "Asamov Ravshan Bakhodirovich",
+   "Bekzod Khujamkulov",
+   "Achilov Mashrab Ulugbekovich",
+   "Furkat Eshev",
+   "Нигора Ядгарова",
+   "Mukhsina Khusanova",
+   "Bekzod Toshmatov"
+  ],
+  "abstract": "Agricultural liberalisation will be expected to increase farmer autonomy and enhance the (productive) economic returns. The link between agricultural productivity and profitability, however, can be undermined by institutional constraints on market access and financing, and contractual contracts. This paper examines the impact of limited farmer autonomy on productivity–profitability relationship in the cotton and wheat production systems of Uzbekistan. The analysis combines the official agricultural statistical reports (Form 1-FKh) along with the tax reports of the 510 farms in Karakalpakstan and Kashkadarya in 2021-2025, which include 3,671 crop/farm-year observations. A quantitative approach, which integrates several analytical methods, namely the stochastic frontier analysis, fixed-effects regression, Spearman rank correlations, bootstrap inference and regional profitability comparisons, is used to assess the farmer autonomy, technical efficiency and economic results. The results show farm-gate prices are not very responsive to the published reference prices and allocation of crops is not very responsive to the profitability of the previous year. The technical efficiency has a strong relationship with yield and moderate relationship with cotton profitability (ρ = 0.45) and weak relationship with wheat profitability (ρ = 0.18). In Karakalpakstan, the profit per hectare is increased by UZS 0.306 million with the increase of cotton yield by 1 centner and an increase of 121 thousand UZS per hectare in Kashkadarya. Variations in production-cost absorption are related to regional differences in the returns to productivity. The results show that under limited institutional options, gains in technical efficiency do not correspond to gains in income. The study adds to the economic and statistical basis of decision making in agricultural procurement policies, transparency and contractual relationships, autonomy and farmer management of resources for profitability. Findings provide support for evidence-informed institutional assessment and have geographical and causal-inference limitations.",
+  "oa_url": "https://comdem.org/index.php/comdem/article/download/19517/13034",
+  "pdf_url": "https://comdem.org/index.php/comdem/article/download/19517/13034",
+  "pdf_urls": [
+   "https://comdem.org/index.php/comdem/article/download/19517/13034",
+   "https://doi.org/10.1922/comdem.v4i1.1.19517"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "agricultural market liberalization",
+   "farmer autonomy",
+   "cotton production",
+   "wheat production",
+   "technical efficiency",
+   "farm profitability",
+   "agricultural contracts",
+   "farm-gate prices"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W4390918116",
+  "doi": "10.1136/bmjopen-2026-118730",
+  "title": "Hypertension prevalence and the cascade of care in Iran: a cross-sectional analysis of the 2021 STEPS Survey",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "BMJ Open",
+  "issn": "20446055",
+  "publisher": "BMJ",
+  "authors": [
+   "Mahsa Heidari‐Foroozan",
+   "Negar Rezaei",
+   "Mohammad‐Reza Malekpour",
+   "Amir Hossein Behnoush",
+   "Naser Ahmadi",
+   "Mohsen Abbasi‐Kangevari",
+   "Masoud Masinaei",
+   "Sina Azadnajafabad",
+   "Seyyed‐Hadi Ghamari",
+   "Mohammad‐Mahdi Rashidi",
+   "Mohammad Keykhaei",
+   "Ali Golestani"
+  ],
+  "abstract": "OBJECTIVES: To estimate hypertension prevalence, diagnosis, treatment and blood pressure control in Iran and assess variation across population groups. DESIGN: Cross-sectional secondary analysis of a multistage, stratified cluster survey. SETTING: Urban and rural communities across Iran's 31 provinces, surveyed in 2020 and 2021. PARTICIPANTS: Of 27 874 adults aged 18 years or older who completed the questionnaire, 27 748 had data to determine hypertension status and were included. PRIMARY AND SECONDARY OUTCOME MEASURES: The primary outcome was hypertension prevalence, defined using systolic blood pressure (SBP) ≥140 mm Hg, diastolic blood pressure (DBP) ≥90 mm Hg or current antihypertensive medication use. Secondary outcomes were previous diagnosis and current treatment among participants with hypertension, and control (SBP<140 mm Hg and DBP<90 mm Hg) among treated participants. RESULTS: Weighted hypertension prevalence was 32.03% (95% CI 31.42% to 32.64%) and reached 66.68% (95% CI 65.32% to 68.01%) among adults older than 60 years. Age-standardised provincial prevalence ranged from 19.1% in Alborz to 34.0% in North Khorasan. Among adults with hypertension, 61.48% (95% CI 60.36% to 62.61%) reported a prior diagnosis and 52.02% (95% CI 50.86% to 53.17%) reported current treatment. Among those treated, 41.9% (95% CI 40.30% to 43.48%) met the control threshold. Men had lower adjusted odds of prior diagnosis than women (adjusted OR 0.52, 95% CI 0.47% to 0.58%). CONCLUSIONS: About a third of adults in Iran had hypertension. Gaps in diagnosis and treatment, together with low blood pressure control among those treated, highlight opportunities for earlier detection and follow-up.",
+  "oa_url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e118730.full.pdf",
+  "pdf_url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e118730.full.pdf",
+  "pdf_urls": [
+   "https://bmjopen.bmj.com/content/bmjopen/16/12/e118730.full.pdf",
+   "https://doi.org/10.1136/bmjopen-2026-118730",
+   "https://www.researchsquare.com/article/rs-3842876/latest.pdf",
+   "https://doi.org/10.21203/rs.3.rs-3842876/v1"
+  ],
+  "oa_status": "gold",
+  "cited_by": 16,
+  "keywords": [
+   "hypertension prevalence",
+   "hypertension diagnosis",
+   "antihypertensive therapy",
+   "blood pressure control",
+   "cascade of care",
+   "STEPS survey",
+   "Iran",
+   "urban-rural variation"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7254585430",
+  "doi": "10.36948/ijfmr.2026.v08i06.94891",
+  "title": "Farmers’ Perception towards Intermediaries in Vegetable Marketing in Cuddalore District",
+  "date": "2026-12-24",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "C. Selvarani",
+   "S. Janarthanan"
+  ],
+  "abstract": "Intermediaries such as commission agents, wholesalers, village traders and retailers play a major part in moving vegetables from farm to consumer. They provide credit, transport and quick payment, but they also take a large share of the consumer's rupee. This study examines the types of intermediaries used by vegetable producers in Cuddalore District, the reasons producers depend on them, and the problems of producers face in dealing with them. Primary data were collected from 225 vegetable producers, 75 from each of the three revenue divisions (Cuddalore, Chidambaram and Virudhachalam), through a structured interview schedule. Percentage analysis, Garrett's ranking technique, mean score analysis, the chi-square test and one-way ANOVA were used. Commission agents were the most common intermediaries. Advance credit and immediate cash payment were the main reasons for depending on them. The producer's share in the consumer's rupee was 50.0 per cent in the longest channel and 93.1 per cent in direct sale through Uzhavar Sandhai. Farm size was significantly associated with the level of dependence on intermediaries. The study suggests easier institutional credit, more Uzhavar Sandhais, collective marketing through Farmer Producer Organisations and regulation of commission rates.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.94891",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.94891"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "vegetable marketing",
+   "agricultural intermediaries",
+   "farmer perceptions",
+   "commission agents",
+   "wholesalers",
+   "village traders",
+   "retail companies",
+   "producer share"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-27",
+  "summary_id": null,
+  "relevance": 0
+ },
+ {
   "id": "W7254307324",
   "doi": "10.3390/land0004739325",
   "title": "Impact of Market-Oriented Farmland Transfer on Smart Agricultural Technology Adoption: Evidence from China",
