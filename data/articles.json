@@ -737,6 +737,400 @@
   "relevance": 23
  },
  {
+  "id": "W4406357077",
+  "doi": "10.1108/jadee-06-2025-0247",
+  "title": "Unveiling sustainability challenges in tropical apple farming: a multidimensional perspective from Batu City, Indonesia",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Journal of Agribusiness in Developing and Emerging Economies",
+  "issn": "20440839",
+  "publisher": "Emerald Publishing Limited",
+  "authors": [
+   "Zainuri Hanif",
+   "Nor Aidillah Jamhari",
+   "Jangkung Handoyo Mulyo",
+   "Iriana Bakti",
+   "Lyli Mufidah",
+   "Diah Arina Fahmi",
+   "Supriyadi",
+   "Andrianto Ansari",
+   "Renie Ms Oelviani",
+   "Cahyati Setiani",
+   "Munir Eti Wulanjari",
+   "Farmawaty Malik"
+  ],
+  "abstract": "Purpose This study evaluated the sustainability of apple farming in Batu City by identifying key challenges and leverage points for improvement. Design/methodology/approach Using mixed methods, this study analysed data from 100 respondents across five villages. A sustainability index and expert insights were employed to identify key indicators and leverage points for improving economic, social, environmental, technological and institutional aspects of apple farming. Findings The study identifies that economic, social and institutional factors are the principal obstacles to sustainability, with financial constraints, restricted access to technology and inadequate farmer regeneration seen as significant challenges. Research limitations/implications The environmental and technological dimensions were excluded from the final multidimensional index due to model-fit limitations, which may reduce the comprehensiveness of the assessment. The analysis also provides limited depth on youth regeneration, cooperative participation and access to finance. Future research should broaden coverage for more holistic sustainability strategies. Social implications The decline of apple farming affects rural livelihoods, youth engagement and community cohesion. Strengthening farmer groups and promoting youth participation are key to preserving local identity and sustaining rural economies. Originality/value This study presents a multidimensional sustainability assessment of tropical apple farming in Batu, Indonesia, integrating economic, social and institutional aspects. It offers strategic insights and policy recommendations to revitalise the sector.",
+  "oa_url": "https://doi.org/10.2139/ssrn.5075087",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.2139/ssrn.5075087"
+  ],
+  "oa_status": "green",
+  "cited_by": 0,
+  "keywords": [
+   "apple farming",
+   "sustainable agriculture",
+   "sustainability index",
+   "leverage points",
+   "farm income",
+   "farmer regeneration",
+   "farmer groups",
+   "agricultural cooperatives"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Pembangunan pedesaan & kebijakan pertanian"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 61
+ },
+ {
+  "id": "W7254800456",
+  "doi": "10.36948/ijfmr.2026.v08i06.95111",
+  "title": "Digital Governance and Gender Inclusion: Re-Examining Substantive Equality in Rural Panchayat Administration in Karnataka",
+  "date": "2026-12-26",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Bharath M",
+   "Eranna -"
+  ],
+  "abstract": "The constitutionalization of decentralization through the Constitution (Seventy - Third Amendment) Act, 1992 and the digitization of governance under the Digital India Programme represent two transformative developments in India’s democratic architecture. While the former institutionalized representation of women in Panchayati Raj Institutions, the latter introduced technology-driven administrative reforms in rural governance. This paper critically examines whether digital governance in Karnataka meaningfully enhances women’s participation in Panchayat administration or merely reorganizes governance through procedural compliance. The study adopts a doctrinal and analytical approach by examining constitutional provisions, decentralization policies, and governance practices within Panchayati Raj Institutions. Drawing upon constitutional doctrine, decentralization theory, and the principle of substantive equality, the study evaluates the relationship between digital access, institutional design, and democratic empowerment. Engaging constitutional principles of participatory democracy and gender justice, the paper argues that representation and digitization, though normatively progressive, do not automatically translate into effective political agency for women representatives. Structural constraints such as digital illiteracy, socio-patriarchal mediation, infrastructural deficits, and proxy leadership patterns continue to influence participation. The paper contends that digital governance must be reconceptualized as a gender-responsive institutional obligation rather than a technologically neutral administrative reform. Without integrating capacity building, digital literacy, and accountability safeguards within the Panchayat governance framework, digitization risks reinforcing bureaucratic compliance rather than deepening inclusive democratic participation.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95111",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.95111"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "digital governance",
+   "gender inclusion",
+   "substantive equality",
+   "Panchayati Raj Institutions",
+   "rural governance",
+   "women's political participation",
+   "Digital India",
+   "decentralization"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 35
+ },
+ {
+  "id": "W7254791811",
+  "doi": "10.18805/lr-5693",
+  "title": "Sustainable Management of Post-harvest Losses in Legume Supply Chains using Neuro-symbolic Multispectral AI Technology",
+  "date": "2026-12-26",
+  "year": "2026",
+  "journal": "Legume Research - An International Journal",
+  "issn": "02505371",
+  "publisher": "Agricultural Research Communication Center",
+  "authors": [
+   "Preetha Balusamy",
+   "Vijayalakshmi Palaniappan"
+  ],
+  "abstract": "Background: The post-harvest losses in legume supply chains have a substantial impact on food security, farmer profitability and environmental sustainability. Thus, a new recommendation system is required for Legumes to address the problem of accurate and interpretable food loss detection and optimization in legume supply chains. Methods: This paper presents a new Multispectral Neuro-symbolic Learning Algorithm for Legumes (MNSLA-L) to address the problem of accurate and interpretable food loss detection and optimization in legume supply chains. A novel framework is proposed that incorporates a multispectral sensor with a neuro-symbolic learning algorithm, where domain-specific agricultural knowledge is encoded in a neuro-symbolic reasoning layer based on various agricultural rules. A constraint-aware learning algorithm is also proposed to improve the accuracy of the proposed framework by ensuring the consistency of domain-specific knowledge during the learning phase. Result: Experimentation results show that the proposed MNSLA-L, achieves 97.1% accuracy in spoilage detection, improves early decay prediction by 31% and reduces post-harvest losses by 34%. Furthermore, storage utilization efficiency is also improved by 26% and supply chain response time is reduced by 23%.",
+  "oa_url": "https://doi.org/10.18805/lr-5693",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18805/lr-5693"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "post-harvest losses",
+   "Fabaceae",
+   "supply chain",
+   "neuro-symbolic learning",
+   "multispectral imaging",
+   "food spoilage detection",
+   "food security"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7254729358",
+  "doi": "10.1016/j.ssaho.2026.104323",
+  "title": "Co-creating sustainable pathways in the restaurant supply chain: Participatory visioning and back-casting in Bangkok Metropolitan Region and Phuket, Thailand",
+  "date": "2026-12-26",
+  "year": "2026",
+  "journal": "Social Sciences & Humanities Open",
+  "issn": "25902911",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Natapol Thongplew",
+   "Kanang Kantamaturapoj",
+   "Sittidaj Pongkijvorasin"
+  ],
+  "abstract": "Studies on sustainability are increasingly gaining attention. Regarding Thailand's restaurant supply chain, this study aimed to use participatory visioning and back-casting to co-create sustainable pathways, after which the derived interventions were implemented and evaluated through real-world experimentation. This study employed an action-oriented co-creation approach across three stages: 1) sustainability assessment, 2) participatory visioning/back-casting, and 3) real-world intervention. It involved 38 diverse stakeholders—including farmers, restaurateurs, consumers, academics, and policymakers—in the Bangkok Metropolitan Region and Phuket, Thailand. Back-casting produced actionable strategies, such as educational initiatives, organic food networks, and integrated policy support, and these strategies were operationalized in a real-world experiment in Phuket, connecting local organic farmers with a local café to sell organic Som-Kwai (Phuket Garcinia ) beverages. Market viability was confirmed using a survey of 145 consumers, which revealed strong acceptance of local, organic beverages and a 44.4% willingness-to-pay premium, confirming the market potential of sustainable food initiatives. The results demonstrate that participatory co-creation methods could effectively translate shared sustainability visions into practical interventions. This study contributes to sustainability transition studies by demonstrating the role of co-creation in fostering social learning, trust-building, and collaborative governance. In addition, we recommend integrating participatory frameworks into institutional practices to accelerate inclusive and resilient transformations in sustainable restaurant supply chains.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590291126018929/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590291126018929/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2590291126018929/pdf",
+   "https://doi.org/10.1016/j.ssaho.2026.104323"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "restaurant supply chain",
+   "supply chain sustainability",
+   "participatory visioning",
+   "backcasting",
+   "co-creation",
+   "Bangkok metropolitan area",
+   "Phuket",
+   "food supply chain sustainability"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7254800219",
+  "doi": "10.1177/03000605261519122",
+  "title": "Fourteen-year patterns of breast diseases at a regional breast center: A retrospective study of clinical presentation, imaging, and histopathological findings",
+  "date": "2026-12-26",
+  "year": "2026",
+  "journal": "Journal of International Medical Research",
+  "issn": "03000605",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Mezjda Ismail Rashaan"
+  ],
+  "abstract": "Objective The clinical presentation, histopathological profile, and diagnostic trends of breast diseases over a period of 14 years (2007-2020) were evaluated. MethodsA retrospective observational study of the medical records of 5699 patients presenting to a regional breast center with breast complaints was conducted. The data consisted of clinical, demographic, sonographic, mammographic, magnetic resonance imaging, cytological, and histopathological data (in 630 cases). Associations between demographic factors and diagnoses were evaluated using statistical analyses. Results Benign breast disease was the most common (4349 (76.3%)), followed by normal breast tissue (1000 (17.5%)), malignant neoplasms (341 (6.0%)), and precancerous lesions (9 (0.2%)). Most patients were female (97.6%) and aged 21-40 years (61.5%). Multivariable regression confirmed age >40 years as an independent predictor of malignancy (adjusted odds ratio = 7.82, 95% confidence interval: 5.91-10.35, p < 0.001) and urban residency as an independent risk factor (adjusted odds ratio = 1.38, 95% confidence interval: 1.09-1.75, p = 0.008). The most frequent symptom was pain (70.9%), followed by palpable lumps (30.8%). Sonography most frequently detected fibrocystic disease (36.2%) and fibroadenoma (14.4%). Fibroadenoma was the leading benign lesion (44.0%), and carcinoma (22.1%) was the predominant tissue-confirmed malignancy. Tru-cut core biopsies (320) confirmed invasive carcinoma of no special type in 82.6% of core cancer cases and idiopathic granulomatous mastitis in 80.0% of core granulomatous cases. Male patients (134) presented predominantly with benign entities, led by gynecomastia. Temporal magnetic resonance imaging analysis demonstrated a significant reduction in equivocal/suspicious interpretations (p = 0.03). Conclusions Most breast complaints are benign, particularly among younger women, whereas malignancy is more likely to occur in older women and those living in urban areas than in rural areas. The ratios of benign or malignant diagnoses remained relatively stable. However, significant variation was observed in magnetic resonance imaging assessment categories, with fewer equivocal and suspicious cases under the later category protocols. These findings also have implications for breast health service planning in the region.",
+  "oa_url": "https://doi.org/10.1177/03000605261519122",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1177/03000605261519122"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "breast diseases",
+   "breast cancer",
+   "fibroadenoma",
+   "fibrocystic breast disease",
+   "idiopathic granulomatous mastitis",
+   "gynecomastia",
+   "benign breast tumors",
+   "breast imaging"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7254774690",
+  "doi": "10.1093/aesa/saag047",
+  "title": "Options for action and policy to conserve insects",
+  "date": "2026-12-26",
+  "year": "2026",
+  "journal": "Annals of the Entomological Society of America",
+  "issn": "00138746",
+  "publisher": "Oxford University Press",
+  "authors": [
+   "Eliza M. Grames",
+   "Matthew Shepherd",
+   "Anna Eichert",
+   "Mariana Abarca",
+   "Andrew J. Bladon",
+   "Jess A Tyler",
+   "Scott Black",
+   "Aimee Code",
+   "Tara M. Cornelisse",
+   "Elizabeth E. Crone",
+   "Amelia C. Dolan",
+   "Richard G. Hatfield"
+  ],
+  "abstract": "The conservation status of most insects has not been assessed, yet rapid declines in insect biodiversity and abundance over the past half century underscore the urgent need for conservation actions to benefit insects across all sectors of society. We review the evidence base for effective insect conservation actions that can be undertaken by the agriculture, livestock, fisheries, forestry, energy, excavation, construction, manufacturing, engineering, transportation, healthcare, and entertainment industries, as well as educational, religious, and nonprofit organizations, and governments at all levels. There is potential for many private industries to engage more in insect conservation through industry-led standards and certifications as well as voluntary conservation actions that reduce financial risk such as supply chains that support insect biodiversity. Land management actions to benefit insects include limiting pesticide use, reducing light pollution, and increasing habitat complexity and connectivity, which can be implemented by individuals, governments, and nongovernmental organizations. Increasing data availability for species status assessments and global-scale metrics of insect biodiversity should be key priorities for researchers and funders to facilitate integrating insects into global conservation frameworks. While there is strong evidence to support the need for insect conservation, many proposed actions have received little scientific attention and there is an urgent need to grow the evidence base to improve the effectiveness and cost efficiency of insect conservation.",
+  "oa_url": "https://doi.org/10.1093/aesa/saag047",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1093/aesa/saag047"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "insect conservation",
+   "conservation policy",
+   "conservation interventions",
+   "pesticide reduction",
+   "light pollution",
+   "land management",
+   "species status assessment",
+   "conservation metrics"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 11
+ },
+ {
+  "id": "W7254353893",
+  "doi": "10.1016/j.afres.2026.103009",
+  "title": "Milk hygiene knowledge, attitudes, and practices of smallholder dairy farmers in Indonesia’s largest milk hub: a cross-sectional mixed-methods study in Boyolali",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "Applied Food Research",
+  "issn": "27725022",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Farouq Heidar Barido",
+   "Adi Magna Patriadi Nuhriawangsa",
+   "Lilik Retna Kartikasari",
+   "Bayu Setya Hertanto",
+   "Winny Swastike",
+   "Heri Akhmadi",
+   "Ary Dwi Handika",
+   "Naya Aretha Dewi",
+   "Hadya Rhasya Putra",
+   "Thoriq Nafaiz Ismail",
+   "Miftah Nurul Azmi"
+  ],
+  "abstract": "The aim of this present study is to evaluate knowledge, attitude and practice (KAP) regarding safety and hygiene aspects of milk among smallholder dairy farmers in Indonesia, particularly through the application of good farming practices (GFP). The focus is on describing farm level hygiene and disease prevention practices and examining how they are associated with farmer age cohort and with socio economic, market, and infrastructural characteristics. A cross-sectional, mixed-methods approach combining qualitative focus group discussions (FGDs) and individual interviews with a structured quantitative survey conducted across diverse dairy system types and age cohorts (B1: 20–35, B2: 36–50, B3: >50 years) was employed. Stratified sampling was used, with farmers selected via randomization to ensure representativeness. Data collection included pretested questionnaires, FGD transcripts, and farm observations, analyzed through descriptive statistics, regression models, and thematic content analysis. Study findings reveal significant heterogeneity in knowledge and practices. Awareness of antibiotic-residue contamination risks was low and declined with age (B1: 42.34%, B2: 36.55%, B3: 21.50%), whereas understanding of withdrawal periods was uniformly low (36.20-36.70%) and did not differ among age cohorts (p>0.05). Practices were self-reported, and milk quality was not measured. Most farmers (85%) wash udder with water only, though antiseptic use remains low (9%). Knowledge of zoonoses such as brucellosis was modest (<50%). Formal market participation correlated with higher hygiene awareness and practice adherence (p<0.05). Conversely, resource constraints, especially water access, limited hygiene implementation. Notably, 70% lacked formal training in milk safety, impacting management and recordkeeping. Because education, herd size, and cooperative membership differed among age cohorts, cohort differences are reported as associations and should not be attributed to age itself. As a cross-sectional, farm-level assessment without microbiological or processor-side data, this study cannot establish whether hygiene limits processor uptake of smallholder milk, which also depends on purchasing quotas and cold-chain constraints. Targeted training, water and sanitation infrastructure, and stronger market linkages are proposed as interventions whose effects on milk safety and processor uptake remain to be tested.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2772502226013430/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2772502226013430/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2772502226013430/pdf",
+   "https://doi.org/10.1016/j.afres.2026.103009"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "milk hygiene",
+   "smallholder dairy farmers",
+   "knowledge, attitudes and practices",
+   "good agricultural practices",
+   "antibiotic residues",
+   "withdrawal time",
+   "udder washing",
+   "brucellosis"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 54
+ },
+ {
+  "id": "W7254773641",
+  "doi": "10.36948/ijfmr.2026.v08i06.95034",
+  "title": "Fisheries, Livelihoods, and Food Security in Yemen: A Conflict-Sensitive Analysis of a Fragile Coastal Economy",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Nashwan Abo Ali",
+   "Sanjay Aswale"
+  ],
+  "abstract": "Yemen’s fisheries sector is one of the country’s most important livelihood and food security assets. Despite Yemen’s rich marine environment and long coastline, the sector has been severely weakened by conflict, institutional fragility, infrastructure damage, rising operating costs, declining exports, weak cold-chain systems, and limited resource governance. This paper examines the relationship among fisheries, livelihoods, and food security in Yemen using a descriptive-analytical approach, supported by verified secondary data from the FAO, the World Bank, IFAD, UN Yemen, and related development sources. The paper argues that fisheries in Yemen should not be treated solely as a productive economic sector, but as a livelihood security system that links income generation, food availability, household purchasing power, nutrition, exports, and coastal resilience. The analysis shows that fish production declined sharply from 195,370 tonnes in 2014 to 83,865 tonnes in 2019, while fish export volumes declined from 97,685 tonnes to 31,988 tonnes during the same period. These declines reveal the depth of the disruption affecting fishing communities, value-chain actors, and local markets during the conflict era. At the same time, Yemen continues to face severe food insecurity, with FAO reporting that 18.1 million people were projected to face IPC Phase 3 or above between September 2025 and February 2026. The paper concludes that fisheries recovery must be integrated into national food security planning through investment in landing sites, cold chains, cooperative governance, women's and youth participation, sustainable resource management, and domestic market access.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95034",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.95034"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "fisheries",
+   "livelihoods",
+   "food security",
+   "Yemen conflict",
+   "conflict-affected economies",
+   "fish production decline",
+   "fish exports",
+   "cold chain"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7254803081",
+  "doi": "10.32674/s37t7829",
+  "title": "Stressors and stress among STEM undergraduate students: Demographic differences and key predictors",
+  "date": "2026-12-25",
+  "year": "2026",
+  "journal": "American Journal of STEM Education",
+  "issn": "30651190",
+  "publisher": "",
+  "authors": [
+   "Christopher Owens",
+   "Hope Owens",
+   "Jamilia J. Blake"
+  ],
+  "abstract": "While known that undergraduate STEM students experience high stress and unique stressors, how these are distributed across underrepresented minority (URM) groups in STEM remain unknown. This cross-sectional study compared distress and stressors between undergraduate STEM students enrolled at a large public university in the southern U.S. using nonparametric group comparisons and multiple linear regression. Students reported mild distress, with higher levels among agricultural and biological science students, first-generation students, women, and lesbian, gay, bisexual, and queer students. Stressors differed across URM groups. Stress normalization culture, mental health communication challenges, peer stressors, and career competition were positively associated with distress. Findings highlight heterogeneity in STEM stress and stressors experiences that underscore the need for targeted supportive and mental health interventions.",
+  "oa_url": "https://ojed.org/STEM/article/view/11541",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://ojed.org/STEM/article/view/11541"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "student stress",
+   "stressors",
+   "STEM undergraduates",
+   "underrepresented minority students",
+   "first-generation college students",
+   "LGBTQ students",
+   "gender differences",
+   "mental health communication"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-28",
+  "summary_id": null,
+  "relevance": 18
+ },
+ {
   "id": "W7254723790",
   "doi": "10.38124/ijisrt/26dec096",
   "title": "Microbial Contamination and Antibiotic Resistance in the Solanum Lycopersicum (Tomato) Supply Chains in West Africa: Implications for Food Safety and Economic Losses",
