@@ -737,6 +737,46 @@
   "relevance": 23
  },
  {
+  "id": "W7254837822",
+  "doi": "10.3389/fsufs.2026.2044205",
+  "title": "Governing circular bioeconomy transitions: stakeholder collaboration, implementation capacity and competing biomass uses",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Frontiers in Sustainable Food Systems",
+  "issn": "2571581X",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Tamara Besednjak Valič",
+   "Erika Džajić Uršič"
+  ],
+  "abstract": "Circular Bioeconomy (CB) transitions require not only technological options for biological resource use but also institutional arrangements that connect actors, implementation stages, and competing uses of resources. This study examines how stakeholders perceive governance coordination, collaboration, implementation capacity, and sustainability trade-offs. The analysis draws on 18 semi-structured expert interview sessions involving 20 participants from research and higher education, public and regional support organizations, civil society, renewable energy, food processing, and bio-based entrepreneurship. Using a deductive–inductive thematic approach, the study distinguishes between the presence of bioeconomy activities and their sustained coordination. Respondents described sectoral fragmentation, project-dependent relationships, and discontinuities between research, demonstration, and market application as constraints on the development of circular value chains. They also emphasized that agricultural residues and food-processing side streams may fulfill existing soil, feed, and other productive functions, creating potential trade-offs when alternative material or energy uses are considered. The findings suggest that CB governance involves two connected challenges: maintaining coordination and implementation capacity beyond individual projects, and accounting for competing uses of finite biological resources. The study contributes a stakeholder-based interpretation of these challenges.",
+  "oa_url": "https://doi.org/10.3389/fsufs.2026.2044205",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3389/fsufs.2026.2044205"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "circular bioeconomy",
+   "bioeconomy governance",
+   "stakeholder collaboration",
+   "implementation capacity",
+   "sustainability trade-offs",
+   "circular value chains",
+   "agricultural residues",
+   "renewable energy"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-29",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
   "id": "W4406357077",
   "doi": "10.1108/jadee-06-2025-0247",
   "title": "Unveiling sustainability challenges in tropical apple farming: a multidimensional perspective from Batu City, Indonesia",
@@ -786,6 +826,127 @@
   "found_at": "2026-12-28",
   "summary_id": null,
   "relevance": 61
+ },
+ {
+  "id": "W7254850873",
+  "doi": "10.1016/j.jestch.2026.102647",
+  "title": "Design and performance evaluation of a hydraulic-assisted oil palm harvesting tool based on cutting force characterization",
+  "date": "2026-12-27",
+  "year": "2026",
+  "journal": "Engineering Science and Technology, an International Journal",
+  "issn": "22150986",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Nongyao Mueangdee",
+   "Nutthajit Onmek",
+   "Jirapond Muangprathub"
+  ],
+  "abstract": "Manual harvesting of oil palm ( Elaeis guineensis Jacq.) fresh fruit bunches (FFB) with traditional chisels and sickles is labour-intensive and requires considerable operator skill. This study presents the design, fabrication, and laboratory evaluation of a hydraulically actuated cutting tool for detaching oil palm fronds and FFB, with actuator sizing driven by a systematic characterization of the cutting forces required to sever palm tissue. Because conventional universal testing machines (UTM) load only a portion of the specimen cross-section, a purpose-built shear-cutting force rig was developed using a 127 mm (5-inch) chisel blade, a 2 t hydraulic bottle jack, and a 1000 kgf ( ≈ 9.81 kN) S-type load cell with digital readout, enabling the full cross-section to be sheared in a single quasi-static cut. Cutting tests were performed on fronds (transverse and inclined cross-sections) and on bunch stalks. The transverse frond cut required the highest force, reaching a maximum of 8210.97 N (minimum 4993.29 N), whereas the inclined cut at 45° to the frond axis required substantially less (2469.60–3684.80 N; 59% lower on average at the same positions, and 39% lower in nominal shear stress after normalizing by the cut area). Bunch-stalk cutting required the least force (889.84–2035.46 N; mean 1606.92 N, 95% CI 1197–2017 N). Peak force decreased linearly from the frond base towards the tip (−16.4 N cm \\protect \\relax \\special {t4ht=−}1 , 95% CI −18.2 to −14.6), whereas the nominal shear stress of the transverse cut increased towards the tip because the cut area decreased faster than the force; maximum nominal shear stresses were 3.38 MPa (transverse frond), 1.36 MPa (inclined frond) and 0.71 MPa (bunch stalk). The highest measured force ( ≈ 8.2 kN) was adopted as the design load for selecting the hydraulic cylinder and pump (design thrust ≥ 12.3 kN with a safety factor of 1.5). Four blade-and-hook configurations were designed and screened; the full-face blade with a shape-matched hook (Model 4) was the only configuration that met all screening criteria and cut both fronds and bunches. The integrated 12 V DC battery-powered prototype, controlled by an up/down remote, severed all bunches (10/10) in 2.0 ± 0.5 s and all fronds (7/7) in 3.0 ± 0.7 s per cut under laboratory conditions. The absolute force values carry considerable uncertainty due to the limited number of specimens (three fronds per position and seven bunch stalks). Because of this uncertainty, the quasi-static loading and the absence of field trials, the results constitute a laboratory-scale design basis. The cutting-force database (Supplementary Data S1) provides a quantitative input for actuator sizing and a starting dataset for force-prediction models, pressure-adaptive hydraulic control and digital-twin development in future smart harvesting systems.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2215098626003733/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2215098626003733/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2215098626003733/pdf",
+   "https://doi.org/10.1016/j.jestch.2026.102647"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "oil palm harvesting",
+   "fresh fruit bunches",
+   "shear stress",
+   "actuator sizing",
+   "hydraulic cylinders",
+   "manual harvesting"
+  ],
+  "topics": [
+   "Kelapa sawit",
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-29",
+  "summary_id": null,
+  "relevance": 38
+ },
+ {
+  "id": "W7254840150",
+  "doi": "10.48175/ijarsct-42101",
+  "title": "Impact of UPI in Financial Inclusion Among Rural India",
+  "date": "2026-12-27",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Deepa V",
+   "Rehna John M",
+   "Remya P"
+  ],
+  "abstract": "The Unified Payments Interface (UPI) has emerged as one of the most significant innovations in India's digital payment ecosystem, providing a convenient, secure and cost-effective platform for financial transactions. It plays an important role in promoting financial inclusion, particularly among rural communities where access to traditional banking services may be limited. The present study, titled “Impact of UPI on Financial Inclusion in Rural India,” aims to examine the awareness and adoption patterns of UPI among rural people and analyse its impact on financial inclusion. The study focuses on UPI usage frequency, transaction preferences and purposes, along with its contribution to banking accessibility, transaction convenience, savings habits, financial awareness and economic empowerment. The study adopts a descriptive and analytical research design. Primary data are proposed to be collected from 200 rural respondents through a structured questionnaire, while secondary data are gathered from books, journals, reports and relevant publications. The collected data are analysed using percentage analysis, mean, standard deviation, Pearson correlation and multiple regression analysis. The illustrative findings indicate that UPI has gained considerable acceptance among rural respondents, with 73% reporting regular or occasional usage. Transaction convenience and reduced time and cost emerge as important perceived benefits. The analysis also indicates positive associations between UPI usage and various dimensions of financial inclusion. However, challenges such as limited digital literacy, inadequate internet connectivity, lack of smartphone access and security concerns may restrict wider adoption. The study highlights the potential of UPI to strengthen rural financial inclusion by improving access to digital financial services and encouraging greater participation in the formal financial system. It also emphasises the need for digital literacy programmes, improved infrastructure and enhanced cybersecurity awareness to ensure inclusive and sustainable digital payment adoption.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42101",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42101",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42101"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "Unified Payments Interface",
+   "financial inclusion",
+   "rural India",
+   "digital payments",
+   "UPI adoption",
+   "digital literacy",
+   "internet access",
+   "smartphone access"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-29",
+  "summary_id": null,
+  "relevance": 33
+ },
+ {
+  "id": "W7254837027",
+  "doi": "10.48175/ijarsct-42109",
+  "title": "Impact of Microfinance Services on Rural Entrepreneurship and Poverty Reduction",
+  "date": "2026-12-27",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Sangeeta Jain"
+  ],
+  "abstract": "Microfinance services play a significant role in promoting rural entrepreneurship and reducing poverty by providing financial assistance to individuals and small business owners who have limited access to traditional banking facilities. In rural areas, many people face financial challenges due to low income, unemployment, lack of capital, and limited economic opportunities. Microfinance institutions help overcome these challenges by offering small loans, savings facilities, micro-insurance, and other financial services. These services encourage individuals, particularly women and economically disadvantaged communities, to establish small businesses, develop self-employment opportunities, and improve their living standards. Microfinance also supports agricultural activities, handicrafts, livestock management, retail businesses, and other rural enterprises. This study examines the impact of microfinance services on rural entrepreneurship, income generation, employment creation, and poverty reduction. It also explores the role of financial inclusion, entrepreneurship development, and access to institutional credit in strengthening rural economies. Furthermore, the study highlights challenges such as high interest rates, repayment difficulties, limited financial literacy, and inadequate institutional support. The findings emphasize that effective microfinance services, combined with financial education and sustainable lending practices, can contribute to rural economic development, improve household financial stability, and promote inclusive growth.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42109",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42109",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42109"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "microfinance",
+   "rural entrepreneurship",
+   "poverty reduction",
+   "financial inclusion",
+   "access to credit",
+   "microcredit",
+   "microinsurance",
+   "small business development"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-29",
+  "summary_id": null,
+  "relevance": 19
  },
  {
   "id": "W7254800456",
