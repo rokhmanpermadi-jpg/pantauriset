@@ -613,6 +613,170 @@
   "relevance": 21
  },
  {
+  "id": "W7254862202",
+  "doi": "10.7160/aol.2026.180410",
+  "title": "Effectiveness of Policy Interventions on Cocoa Productivity Improvement: A Case Study of Smallholding Farmers in Indonesia",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Agris on-line Papers in Economics and Informatics",
+  "issn": "18041930",
+  "publisher": "Czech University of Life Sciences Prague",
+  "authors": [
+   "Ï Putu Wardana",
+   "Agus Syarip Hidayat",
+   "Fatimatuzzahro Diah Putri Dani",
+   "Saktyanu Kristyantoadi Dermoredjo",
+   "Delima Hasri Azahari",
+   "Bambang Sayaka",
+   "Endang Yuli Purwani",
+   "Silmi Tsurayya",
+   "Nur Laili",
+   "Asep Husni Yasin Rosadi",
+   "Agnes Verawaty Silalahi"
+  ],
+  "abstract": "Despite being a major global cocoa producer, Indonesia's cocoa sector faces a structural decline driven by agronomic constraints, low technology adoption, and extreme climatic events. This study evaluates the causal impact of policy interventions on the productivity of smallholder cocoa farmers. Utilizing a two-period panel dataset (2020–2024) from 463 farmers across Southeast Sulawesi and Bali, we employ a Propensity Score Matching Difference-in-Differences (PSM-DiD) econometric framework to overcome baseline selection bias and unobserved time-invariant heterogeneity. The empirical results demonstrate that the policy intervention yielded a highly robust, statistically significant average productivity gain of 186.75 kg/ha (p<0.01). Furthermore, the analysis reveals that institutional affiliation via farmer cooperatives significantly amplifies yield (+84.20 kg/ha), while accumulated farming experience, optimal tree density, and labor productivity remain critical drivers of farm-level performance. The findings underscore the necessity of bundling technical interventions with institutional capacity building to ensure the long-term sustainability and global competitiveness of the agricultural sector.",
+  "oa_url": "https://doi.org/10.7160/aol.2026.180410",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.7160/aol.2026.180410"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "cocoa productivity",
+   "smallholder farmers",
+   "agricultural policy instruments",
+   "agricultural cooperatives",
+   "institutional affiliation",
+   "tree density",
+   "labor productivity",
+   "farming experience"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 59
+ },
+ {
+  "id": "W7254919359",
+  "doi": "10.7160/aol.2026.180404",
+  "title": "Assessing Supply Chain Performance of Traditional Smallholder Granulated Arenga Palm Sugar Producers in Indonesia: An Integrated SCOR–DEA Approach",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Agris on-line Papers in Economics and Informatics",
+  "issn": "18041930",
+  "publisher": "Czech University of Life Sciences Prague",
+  "authors": [],
+  "abstract": "The Supply Chain Operations Reference (SCOR) model is widely applied in formal and large-scale industries, yet its use in traditional and smallholder-based agroindustry remains limited. This study evaluates the supply chain performance of the traditional granulated Arenga palm sugar sector in Indonesia by applying the SCOR framework to two structurally distinct actor groups operating within the same supply chain: small-scale artisanal producers and artisanal producers who also function as collectors. Performance was evaluated using SCOR indicators, complemented by a Data Envelopment Analysis (DEA) to measure relative efficiency. SCOR results show that small-scale artisanal producers exhibit superior performance in delivery, conformity, and responsiveness, driven by short local distribution channels and a make-to-order production system. In contrast, artisanal producer–collectors achieve stronger order fulfillment and conformity due to their ability to consolidate supplies, but face considerably longer lead times as a result of stock aggregation, secondary processing, and wider market coverage. Asset analysis indicates strong cash-to-cash cycle performance for both groups, although artisanal producer–collectors maintain higher inventories. Cost performance favors small-scale artisanal producers. DEA results further reveal heterogeneity in operational efficiency. Six small-scale artisanal producers operated at high efficiency, while the remaining seven were inefficient due to prolonged lead times, suboptimal inventory practices, and elevated production costs. In contrast, all artisanal producer–collectors were efficient, although their financial cycles remained constrained by consignment-based transactions. These insights offer practical guidance for designing targeted interventions to improve supply stability, product quality, and market integration in smallholder-based agroindustry.",
+  "oa_url": "https://doi.org/10.7160/aol.2026.180404",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.7160/aol.2026.180404"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "supply chain performance",
+   "smallholder farmers",
+   "SCOR model",
+   "data envelopment analysis",
+   "lead time",
+   "inventory management",
+   "cash conversion cycle",
+   "operational efficiency"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 46
+ },
+ {
+  "id": "W7254866755",
+  "doi": "10.7160/aol.2026.180402",
+  "title": "Factors Affecting the Development of Digital Competence Among MSME Actors in the Agricultural Sector for Business Sustainability: A Case Study on Lombok Island, West Nusa Tenggara",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Agris on-line Papers in Economics and Informatics",
+  "issn": "18041930",
+  "publisher": "Czech University of Life Sciences Prague",
+  "authors": [],
+  "abstract": "The digital era presents both opportunities and challenges for business actors to adapt, as digital technology can add value through increased efficiency and competitiveness. Therefore, this study aims to identify the factors affecting the development of digital competencies among MSME actors in the agricultural sector on Lombok Island, West Nusa Tenggara, to ensure business sustainability. Using a mixed-methods research approach with a sequential explanatory design, this study involved 211 MSME actors in agricultural product processing, selected through proportional random sampling in the quantitative phase, followed by in-depth interviews in the qualitative phase. The results of the study show that the characteristics of MSME actors are dominated by women of productive age with a secondary level of education and micro-scale business capacity, reflecting basic readiness but remaining limited in their mastery of digital technology. Empirically, internal factors, including motivation, perception, and creativity, have a positive and significant effect on digital competence, although their role is more as a foundation of individual readiness. Meanwhile, external factors such as the availability of digital infrastructure, government support, and the quality of assistance exert a more significant effect on enhancing digital competence. The novelty of this study lies in integrating internal and external factor analyses into a single empirical model that simultaneously examines their effect on the digital competence of MSMEs in the agricultural sector within an archipelagic context. The conclusion of the study confirms that strengthening digital competence requires an integrated approach between individual capacity and external ecosystem support. Therefore, more adaptive and contextual policies are recommended through improving the quality of assistance, strengthening digital partnerships, and providing equitable infrastructure to promote the sustainability of MSME businesses.",
+  "oa_url": "https://doi.org/10.7160/aol.2026.180402",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.7160/aol.2026.180402"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "digital skills",
+   "micro, small and medium enterprises",
+   "agricultural sector",
+   "corporate sustainability",
+   "digital infrastructure",
+   "government support",
+   "digital technology adoption",
+   "motivation"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 25
+ },
+ {
+  "id": "W7254918986",
+  "doi": "10.7160/aol.2026.180401",
+  "title": "Effects of Digitalization on Agricultural Production in Africa",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Agris on-line Papers in Economics and Informatics",
+  "issn": "18041930",
+  "publisher": "Czech University of Life Sciences Prague",
+  "authors": [
+   "Houda ELHAJOUI",
+   "Anouar Ghazi"
+  ],
+  "abstract": "This study investigates the dynamic relationship between digital development and agricultural production across 28 African countries during 1995–2023. Digital development is measured separately by mobile cellular subscriptions and Internet use. Using panel ARDL-PMG, which distinguishes short- and long-run relationships while allowing heterogeneous short-run adjustment, complemented by Mean Group (MG) and Dynamic Fixed Effects (DFE) estimators, results show that both digital indicators are positively and significantly associated with agricultural production in the long run. A 1% increase in mobile subscriptions and Internet use is associated with increases of approximately 0.024% and 0.035%, respectively. In the short run, Internet use is insignificant, while mobile subscriptions are negative and weakly significant at 10%. The negative and significant error-correction terms indicate annual adjustments of approximately 35% and 32% in the Mobile and Internet models. Although statistically significant, the estimated long-run associations are modest in magnitude, indicating that digital connectivity should be considered an enabling rather than a stand-alone driver of agricultural production. Policies should therefore combine improved digital infrastructure with affordable access, digital literacy, agricultural extension services, and support for farmers’ effective use of digital technologies.",
+  "oa_url": "https://doi.org/10.7160/aol.2026.180401",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.7160/aol.2026.180401"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "digitalization",
+   "agricultural production",
+   "mobile cellular subscriptions",
+   "internet use",
+   "digital connectivity",
+   "digital infrastructure",
+   "digital literacy",
+   "agricultural extension"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 11
+ },
+ {
   "id": "W7252716918",
   "doi": "10.9770/s4689235994",
   "title": "Inclusive employment and sustainable labour market development in Kazakhstan: empirical evidence and policy implications",
@@ -737,6 +901,1120 @@
   "relevance": 23
  },
  {
+  "id": "W7254891095",
+  "doi": "10.30574/gscarr.2026.29.3.0394",
+  "title": "SUSTAINABILITY ANALYSIS OF INDEPENDENT OIL PALM PLANTATIONS IN BAJUBANG DISTRICT, BATANG HARI REGENCY",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "GSC Advanced Research and Reviews",
+  "issn": "25824597",
+  "publisher": "GSC Online Press",
+  "authors": [
+   "Mona Juniasari Tamba",
+   "Saidin Nainggolan"
+  ],
+  "abstract": "This study describes independent oil palm farming in Bajubang District, Batang Hari Regency, Jambi Province, Indonesia; evaluates sustainability across economic, social, ecological, technological, and institutional dimensions; and identifies sensitive attributes in each. Data from 60 respondents in Bungku, Ladang Peris, and Penerokan villages, selected via quota sampling, were analyzed using qualitative and quantitative descriptive methods, Rapid Appraisal for Palm Oil (RAP-PalmOil) based on Multidimensional Scaling (MDS) across 30 attributes, leverage analysis, and Monte Carlo validation. Results show self-managed farms averaging 6.2 hectares (ha), 17-year-old palms, productivity of 19.0 tons of fresh fruit bunches (FFB)/ha/year, and net income of Indonesian Rupiah (IDR) 50,604,491.06/ha/year. The multidimensional sustainability index is 66.74, categorized as moderately sustainable, with stress of 0.13, coefficient of determination (R²) of 0.98, and Monte Carlo difference of 0.11. The economic (78.49) and technological (78.15) dimensions are sustainable, while institutional (68.21), ecological (57.57), and social (51.27) dimensions are moderately sustainable. The most sensitive attributes are FFB price fluctuation (8.75) and productivity (6.95) in the economic dimension; education level (14.89) and agricultural extension access (13.65) in the social dimension; legume cover crop (LCC) planting (10.47) and pest and disease incidence (7.90) in the ecological dimension; superior seedling use (3.74) in the technological dimension; and land ownership legality (6.35) and Indonesian Sustainable Palm Oil (ISPO) certification readiness (3.61) in the institutional dimension. In conclusion, improving sustainability requires prioritizing agricultural extension, certified seedlings, and LCC practices.",
+  "oa_url": "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0394.pdf",
+  "pdf_url": "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0394.pdf",
+  "pdf_urls": [
+   "https://gscarr.gsconlinepress.com/sites/default/files/fulltext_pdf/GSCARR-2026-0394.pdf",
+   "https://doi.org/10.30574/gscarr.2026.29.3.0394"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "fresh fruit bunches",
+   "agricultural extension",
+   "legume cover crops",
+   "pest and disease incidence",
+   "ISPO certification"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 52
+ },
+ {
+  "id": "W7254900133",
+  "doi": "10.14719/pst.17991",
+  "title": "Influence of canopy architecture on the fraction of intercepted radiation in Dura × Dura oil palm progenies grown on peat soil",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Plant Science Today",
+  "issn": "23481900",
+  "publisher": "",
+  "authors": [
+   "Momodu Jalloh",
+   "Mohd Yusop Rafii",
+   "Mashitah Jusoh",
+   "Nazmin Yaapar",
+   "Senesie Swaray",
+   "M Mohamed",
+   "Mohamed Sesay",
+   "A Fatorma",
+   "V John",
+   "A A Sei",
+   "E Amara"
+  ],
+  "abstract": "Canopy architecture plays a critical role in regulating light interception, photosynthesis and productivity in oil palm; however, the influence of aerial architectural traits on fraction of intercepted radiation among Dura × Dura (D × D) oil palm progenies grown on peat soil remains insufficiently understood. This study evaluated the effects of canopy architectural characteristics on fraction of intercepted radiation and identified the traits that contribute strongly to its variation. The present study assessed 252 palms representing 16 D × D progenies in a randomised complete block design with 4 replications at the Malaysian Palm Oil Board Research Station, Teluk Intan, Malaysia. Fraction of intercepted radiation was estimated from leaf area index (LAI) using the Beer-Lambert law. We measured and analysed eleven architectural traits using forward stepwise regression and Pearson correlation analysis. The results showed that LAI was strongly associated with fraction of intercepted radiation, with the fitted regression model accounting for 92.71 % of the variation in fraction of intercepted radiation (R² = 0.9271). Petiole cross-sectional area (PCS) and plant height (PHT) provided small but significant additional contributions, increasing the model explanatory power to 93.08 %. Correlation analysis revealed very strong positive relationships between fraction of intercepted radiation and LAI (r = 0.96) and leaf area (r = 0.93), while leaflet width showed a moderate positive association (r = 0.59). Other architectural traits exhibited weak or non-significant relationships. The best-fitting regression model included traits of LAI, PCS and PHT, indicating that canopy size and leaf surface availability are the most important factors governing radiation capture. These findings suggest that LAI could serve as the principal selection criterion for improving light interception in oil palm on peat soils, with PCS and PHT as supporting traits; however, their selection value requires validation across palm ages, planting densities, seasons and non peat environments.",
+  "oa_url": "https://horizonepublishing.com/journals/index.php/PST/article/download/17991/17690",
+  "pdf_url": "https://horizonepublishing.com/journals/index.php/PST/article/download/17991/17690",
+  "pdf_urls": [
+   "https://horizonepublishing.com/journals/index.php/PST/article/download/17991/17690",
+   "https://doi.org/10.14719/pst.17991"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "oil palm",
+   "canopy structure",
+   "leaf area index",
+   "light interception",
+   "plant height",
+   "leaflet width",
+   "peat soils",
+   "selection criteria"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 45
+ },
+ {
+  "id": "W7254862451",
+  "doi": "10.33259/jlivestsci.2026.1170-1180",
+  "title": "Knowledge, institutional and market constraints affecting organic dairy standard adoption among dairy farmers",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Journal of Livestock Science",
+  "issn": "22776214",
+  "publisher": "",
+  "authors": [
+   "P. Kumar",
+   "P. S. Slathia"
+  ],
+  "abstract": "Organic dairy farming is increasingly recognized as a sustainable livestock production system; however, adoption of organic dairy standards remains limited among smallholder farmers. This study identified and prioritized the perceived constraints affecting the adoption of organic dairy standards among dairy farmers in the subtropical region of Jammu, India. An ex post facto research design was employed using a multistage purposive-cum-random sampling procedure to select 240 dairy farmers, comprising 180 from Organic Farming Clusters (OFCs) and 60 from neighbouring non-OFC areas. Data were collected through a structured interview schedule and analysed using Garrett's Ranking Technique. Both farmer groups reported relatively similar constraints, with inadequate knowledge of organic dairy standards, limited awareness of approved organic inputs and prohibited practices, insufficient training, weak extension support, costly organic feed, poor market incentives, lengthy conversion periods, and cumbersome certification procedures emerging as the principal barriers. The findings highlight the need for strengthened extension services, capacity building, affordable certification mechanisms, and market support to promote sustainable organic dairy production.",
+  "oa_url": "https://doi.org/10.33259/jlivestsci.2026.1170-1180",
+  "pdf_url": "https://doi.org/10.33259/jlivestsci.2026.1170-1180",
+  "pdf_urls": [
+   "https://doi.org/10.33259/jlivestsci.2026.1170-1180"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "organic dairy farming",
+   "barriers to adoption",
+   "smallholder dairy farmers",
+   "farmer knowledge",
+   "agricultural extension",
+   "organic certification costs",
+   "market incentives",
+   "conversion period"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 40
+ },
+ {
+  "id": "W7254901843",
+  "doi": "10.18805/ag.rf-474",
+  "title": "Sustainable Seaweed Farming for Coastal Livelihoods and Rural Development - A Systematic Review of Multidimensional Sustainability Pathways",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Agricultural Reviews",
+  "issn": "02531496",
+  "publisher": "Agricultural Research Communication Center",
+  "authors": [
+   "Rusdi Hi. Ishak",
+   "Lili Zalizar",
+   "Hany Handajani"
+  ],
+  "abstract": "Seaweed cultivation is increasingly recognized as a coastal economic activity that has the potential to support livelihoods, community resilience and sustainable rural development. This systematic literature review (SLR) was conducted following the PRISMA guidelines to systematically identify, screen, assess and synthesize relevant studies on multidimensional sustainability pathways in seaweed farming and their implications for coastal livelihoods and sustainable rural development. A comprehensive literature search was conducted using the Scopus database, with a combination of keywords related to seaweed cultivation, sustainability, livelihoods and rural development. The search initially identified 231 documents. After applying predefined eligibility criteria and filters, 76 articles were retained for further screening. Title and abstract screening resulted in 47 articles, while full-text assessment and methodological quality evaluation yielded 41 studies that met the inclusion criteria and were included in the final synthesis. Thematic synthesis of the 41 included studies identified seven interrelated dimensions of sustainability and formed five main pathways to livelihood sustainability, namely adaptation and production resilience; livelihood diversification; social capital and collective action; market chain added value; and institutions and governance. The results of the review suggest that increased production is not necessarily associated with improved well-being or sustainable development; rather, its potential benefits may be influenced by adaptive capacity, market access, value distribution, social inclusion, infrastructure and institutional support. Seaweed farming may contribute to coastal and rural development when benefits at the business and household levels are associated with stronger local economies, community empowerment, enhanced resilience and sustainable resource management.",
+  "oa_url": "https://doi.org/10.18805/ag.rf-474",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18805/ag.rf-474"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "seaweed cultivation",
+   "aquaculture",
+   "coastal livelihoods",
+   "rural development",
+   "livelihood sustainability",
+   "multidimensional sustainability",
+   "livelihood diversification",
+   "social capital"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 39
+ },
+ {
+  "id": "W7254859400",
+  "doi": "10.14719/pst.16734",
+  "title": "Genetic basis and molecular mechanisms of plant immunity in spices and plantation crops: A comprehensive review",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Plant Science Today",
+  "issn": "23481900",
+  "publisher": "",
+  "authors": [
+   "N Olirmathian",
+   "Raja Arunkumar",
+   "R. Indirani",
+   "Murugappan Shanmuganathan",
+   "M. Djanaguiraman",
+   "S. Velmurugan"
+  ],
+  "abstract": "Plants have evolved intricate, multilayered immune systems to defend against diverse pathogens, including fungi, bacteria, viruses, oomycetes and nematodes. In economically important spice and plantation crops, including black pepper (Piper nigrum L.), cardamom (Elettaria cardamomum (L.) Maton), turmeric (Curcuma longa L.), ginger (Zingiber officinale Roscoe), tea (Camellia sinensis (L.) Kuntze), coffee (Coffea arabica L.), rubber (Hevea brasiliensis (Willd. ex A. Juss.) and oil palm (Elaeis guineensis Jacq.), diseases cause substantial economic losses, threatening food security, livelihoods and biodiversity. This review synthesises research on the genetic architecture and molecular mechanisms of plant immunity across these 8 crops, focusing on 2 fundamental defence layers, pattern-triggered immunity (PTI) and effector-triggered immunity (ETI). It examines the roles of pattern-recognition receptors (PRRs), nucleotide-binding leucine-rich repeat (NLR) proteins, WRKY transcription factors, mitogen-activated protein kinase (MAPK) cascades and jasmonic acid (JA), salicylic acid (SA) and ethylene (ET) signalling pathways in pathogen recognition and defence activation. Comparative synthesis of findings across the 8 crops highlights conserved immune mechanisms, crop-specific defence responses and gaps in our understanding of resistance gene diversity and functional validation. The review further discusses systemic acquired resistance (SAR), induced systemic resistance (ISR) and the molecular basis of major diseases affecting these crops. Evidence synthesised through crop-specific tables and figures illustrates the current state of knowledge, emerging genomic resources and opportunities for comparative investigation. Finally, it evaluates limitations in genomic and functional research, the potential of clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated protein (Cas)-based genome editing and complementary breeding approaches and future research priorities for developing durable, broad-spectrum disease resistance in globally important spice and plantation crops.",
+  "oa_url": "https://horizonepublishing.com/journals/index.php/PST/article/download/16734/17684",
+  "pdf_url": "https://horizonepublishing.com/journals/index.php/PST/article/download/16734/17684",
+  "pdf_urls": [
+   "https://horizonepublishing.com/journals/index.php/PST/article/download/16734/17684",
+   "https://doi.org/10.14719/pst.16734"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "plant immunity",
+   "pattern-triggered immunity",
+   "effector-triggered immunity",
+   "pattern recognition receptors",
+   "NLR proteins",
+   "WRKY transcription factors",
+   "MAPK signaling",
+   "jasmonic acid signaling"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 38
+ },
+ {
+  "id": "W7254906080",
+  "doi": "10.3390/su0004739166",
+  "title": "Can Structural Monetary Policy Reduce the Urban–Rural Income Gap? Evidence from China’s Targeted Reserve Requirement Ratio Reduction Policy",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Sustainability",
+  "issn": "20711050",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Xiaoli Wan",
+   "Aixin Gan",
+   "Junyu Ji"
+  ],
+  "abstract": "Reducing the urban–rural income gap is essential for achieving inclusive growth and sustainable socioeconomic development. This study examines whether structural monetary policy can contribute to more equitable income distribution by investigating China’s targeted reserve requirement ratio reduction policy. Using provincial-level panel data from 2009 to 2022, this study employs an intensity-based difference-in-differences (DID) design to estimate the impact of the policy on the urban–rural income gap. The results show that the policy significantly narrows the urban–rural income gap. Mechanism analysis incorporating micro-level household survey data reveals that the policy primarily reduces this gap by increasing lending to rural enterprises, thereby raising rural residents’ wage income and expanding employment opportunities, which in turn helps narrow the urban–rural wage income gap. This effect is more pronounced in regions with lower levels of financial development. The reduction in the urban–rural wage income gap is primarily driven by changes in the wage income of women, middle-aged individuals, and people with medium or high levels of educational attainment. Further analysis suggests that, following the policy implementation, rural households experienced a relative increase in enjoyment-oriented consumption compared to urban households, while no statistically significant relative changes were found in total consumption, subsistence consumption, or development-oriented consumption. These findings highlight the role of structural monetary policy in promoting inclusive growth, reducing socioeconomic inequalities, and supporting sustainable urban–rural development.",
+  "oa_url": "https://doi.org/10.3390/su0004739166",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/su0004739166"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "urban-rural income gap",
+   "inclusive growth",
+   "financial development",
+   "consumption patterns",
+   "rural employment",
+   "China"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 37
+ },
+ {
+  "id": "W7254886829",
+  "doi": "10.1111/1477-9552.70108",
+  "title": "Aligning Farmers' and Consumers' Preferences for Soil Health Improving Business Models: Empirical Evidence From Discrete Choice Experiments in Germany",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Journal of Agricultural Economics",
+  "issn": "0021857X",
+  "publisher": "Wiley",
+  "authors": [
+   "Carina Ober",
+   "Fabian Frick",
+   "Johannes Sauer"
+  ],
+  "abstract": "Healthy soils are crucial for producing nutritious food, promoting biodiversity and achieving climate neutrality. Many European soils are degraded, making the improvement of soil health an urgent priority. Farmers can help by increasing soil organic carbon, which stores CO 2. This study compares three carbon farming business models, including agri‐environmental schemes, voluntary carbon markets and supply chain approaches, which compensate farmers for adopting soil carbon‐increasing practices that promote climate‐friendly outcomes. The uniqueness lies in the fact that individuals must choose between the different business models, which goes beyond the limits of many other preference studies that consider individual business models in isolation. By comparing two discrete choice experiments with farmers and consumers, the preferences of farmers and consumers are contrasted in order to identify business model configurations that may be acceptable to both groups. Through the choice experiments, we find that farmers prefer short, action‐based contracts and state‐funded business models, such as agri‐environmental climate schemes, while consumers favour short, result‐based contracts but show no strong preference for specific business models. Comparing farmers' and consumers' stated preferences highlights result‐based monitoring with contracts of less than 20 years as configurations that are potentially acceptable to both groups.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1477-9552.70108",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1477-9552.70108",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1477-9552.70108",
+   "https://doi.org/10.1111/1477-9552.70108"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "soil health",
+   "soil organic carbon",
+   "carbon farming",
+   "business models",
+   "farmer preferences",
+   "consumer preferences",
+   "agri-environmental schemes",
+   "voluntary carbon markets"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7154263456",
+  "doi": "10.1371/journal.pone.0364449",
+  "title": "The association between household use of unclean cooking fuels and depression symptoms among older adults in India: A cross-sectional study",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "PLoS ONE",
+  "issn": "19326203",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Kauser Mohsini",
+   "Georgia R. Gore‐Langton",
+   "Sujit D. Rathod",
+   "Kathryn E. Mansfield",
+   "Charlotte Warren‐Gash"
+  ],
+  "abstract": "Aims Indoor air pollution resulting from combustion of unclean cooking fuels has been linked to adverse health outcomes, but evidence regarding its association with mental health in low- and middle-income countries remains limited. We investigated the association between household use of unclean cooking fuels, as a proxy for indoor air pollution, and depression symptoms among adults aged 45 years and older in India, and assessed effect modification by age, sex, caste, and rural/urban residence. Methods We conducted a cross-sectional analysis of the first wave (2017–2018) of data from the Longitudinal Aging Study in India (LASI), a nationally representative survey of adults aged ≥45 years. Cooking fuel type was classified as clean or unclean, and depression symptoms were assessed using the 10-item Centre for Epidemiologic Studies Depression (CES-D-10) scale. We used logistic regression to estimate odds ratios for depression symptoms, and linear regression to compare mean CES-D-10 scores by cooking fuel type, adjusting for sociodemographic and housing characteristics. Results We included 62,650 respondents. Median age was 57 years (IQR: 50–65), 46.7% were women, 47.6% reported using unclean cooking fuels, and 27.6% screened positive on the CESD-10. After adjusting for sociodemographic and housing characteristics, use of unclean cooking fuels was associated with higher odds of screening positive on the CESD-10 (aOR: 1.08; 95% CI: 1.02, 1.15), and higher mean CES-D-10 scores (adjusted mean difference: 0.34; 95% CI: 0.24, 0.44). The association was more pronounced among individuals living in urban areas (aOR: 1.36; 95% CI: 1.21, 1.53). Conclusion Use of unclean cooking fuels was associated with depression symptoms among older adults in India, and especially among those living in urban areas.",
+  "oa_url": "https://doi.org/10.1371/journal.pone.0364449",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pone.0364449",
+   "https://www.medrxiv.org/content/medrxiv/early/2026/04/14/2026.04.13.26350749.full.pdf",
+   "https://doi.org/10.64898/2026.04.13.26350749"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "indoor air pollution",
+   "depressive symptoms",
+   "older adults",
+   "mental health",
+   "household energy consumption",
+   "urban-rural differences",
+   "caste",
+   "sex differences"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7254898909",
+  "doi": "10.1017/gmh.2026.10387",
+  "title": "Lived Experiences of Mental Distress among Rural Women in Northern Bangladesh: Domestic Violence, Food Insecurity, and Nutritional Deprivation",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Cambridge Prisms: Global Mental Health",
+  "issn": "20544251",
+  "publisher": "Cambridge University Press",
+  "authors": [
+   "Fahima Jahan",
+   "Sumona Jahan",
+   "Umma Fatema Kuntu"
+  ],
+  "abstract": "Mental distress among rural women in northern Bangladesh is shaped by multiple social and material hardships, yet much of the existing evidence has emphasised prevalence and risk factors rather than women's lived experiences. This study explored how domestic violence, food insecurity, and nutritional deprivation were experienced and understood in relation to mental distress among rural women in two districts of northern Bangladesh. A descriptiveinterpretive qualitative phenomenological design was used, drawing on Moustakas (1994) and van Manen (1990). Fifteen married women were purposively recruited and interviewed face to face in Bangla between July and September 2025. Interviews lasted approximately 60-90 minutes, were audio-recorded with consent, and were analysed through an inductive",
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C5474E7C724707A1F7DA396DA4A36E5D/S2054425126103872a.pdf/div-class-title-lived-experiences-of-mental-distress-among-rural-women-in-northern-bangladesh-domestic-violence-food-insecurity-and-nutritional-deprivation-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C5474E7C724707A1F7DA396DA4A36E5D/S2054425126103872a.pdf/div-class-title-lived-experiences-of-mental-distress-among-rural-women-in-northern-bangladesh-domestic-violence-food-insecurity-and-nutritional-deprivation-div.pdf",
+  "pdf_urls": [
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C5474E7C724707A1F7DA396DA4A36E5D/S2054425126103872a.pdf/div-class-title-lived-experiences-of-mental-distress-among-rural-women-in-northern-bangladesh-domestic-violence-food-insecurity-and-nutritional-deprivation-div.pdf",
+   "https://doi.org/10.1017/gmh.2026.10387"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "psychological distress",
+   "rural women",
+   "domestic violence",
+   "food insecurity",
+   "nutritional deficiency",
+   "lived experience",
+   "northern Bangladesh",
+   "married women"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 31
+ },
+ {
+  "id": "W7254867903",
+  "doi": "10.48175/ijarsct-42144",
+  "title": "AgriPredict: AI-Powered Smart Agriculture Platform Using Machine Learning",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Heramb Bendale",
+   "Omkar Arsul",
+   "Kunal Kadam",
+   "Srusti Mane",
+   "Dnyaneshwar V. Kudande",
+   "Tanuja Phirke"
+  ],
+  "abstract": "Agriculture is a major livelihood sector in India, yet farmers continue to face interconnected challenges such as uncertain weather, fluctuating crop prices, crop diseases, limited market information and difficulty in accessing timely agricultural guidance. This paper presents AgriPredict, a proposed AI-powered smart agriculture platform that aims to combine Machine Learning (ML), Deep Learning (DL), Generative AI and Agentic AI within a unified web application. The proposed platform comprises seven functional modules: smart crop recommendation, crop price forecasting, plant disease detection, market intelligence, farmer profit estimation, an AI-powered multilingual assistant, and government scheme recommendation. The design uses farmer-provided information, agricultural datasets, weather services and market information as inputs. ML models are proposed for structured agricultural prediction tasks, a Convolutional Neural Network (CNN) is proposed for image-based disease classification, and time-series methods are considered for crop price forecasting. A web interface and backend service coordinate the modules and present decision-support outputs through a dashboard. The paper describes the proposed architecture, workflow, technology model and evaluation plan. Since the system is at the proposal stage, no implementation accuracy or experimental performance is claimed. The proposed work aims to provide accessible, integrated and data-informed support for crop planning and agricultural decision-making.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42144",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42144",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42144"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "crop recommendation",
+   "crop price forecasting",
+   "plant disease detection",
+   "agricultural decision support",
+   "agentic AI",
+   "generative AI",
+   "weather forecasting",
+   "time series forecasting"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7254861195",
+  "doi": "10.1017/gmh.2026.10400",
+  "title": "Suicide Prevention in the Occupied Palestinian Territories: A Qualitative Study of Palestinian Mental Health Workers in the West Bank",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Cambridge Prisms: Global Mental Health",
+  "issn": "20544251",
+  "publisher": "Cambridge University Press",
+  "authors": [
+   "Mohammad Marie",
+   "Caesar Hakim",
+   "Shereen Abughoush"
+  ],
+  "abstract": "Suicidal behavior in the occupied Palestinian territories is a complex phenomenon shaped by intersecting geopolitical, socio-cultural, and psychological stressors. This qualitative study explores the multi-level drivers of suicidal behavior in Palestine using reflexive thematic analysis of interviews with 16 mental health professionals. Findings were organized across four interconnected socio-ecological levels: at the structural level, Israeli occupation, severe economic collapse, and constricted horizons foster pervasive hopelessness; at the interpersonal level, family conflict, academic pressure, and gendered cyber-extortion threaten social dishonor, particularly targeting young women; at the intrapsychic level, underlying psychiatric conditions interact with chronic \"toxic stress,\" exhausting adaptive coping capacity; and at the institutional level, central-rural service disparities and stigma prompt families to covertly conceal completed suicides, distorting epidemiological reporting. Participants described Islamic prohibitions against self-harm as an important perceived protective influence, while also noting that associated stigma may contribute to concealment and delayed help-seeking. Mitigating suicidal distress requires decentralizing rural mental healthcare, establishing confidential support channels for cyber-extortion victims, and engaging religious leaders (sheikhs) to destigmatize help-seeking behaviors.",
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E1FA4A9B68D5B82C7C6A75D9D651FC53/S2054425126104002a.pdf/div-class-title-suicide-prevention-in-the-occupied-palestinian-territories-a-qualitative-study-of-palestinian-mental-health-workers-in-the-west-bank-div.pdf",
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E1FA4A9B68D5B82C7C6A75D9D651FC53/S2054425126104002a.pdf/div-class-title-suicide-prevention-in-the-occupied-palestinian-territories-a-qualitative-study-of-palestinian-mental-health-workers-in-the-west-bank-div.pdf",
+  "pdf_urls": [
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E1FA4A9B68D5B82C7C6A75D9D651FC53/S2054425126104002a.pdf/div-class-title-suicide-prevention-in-the-occupied-palestinian-territories-a-qualitative-study-of-palestinian-mental-health-workers-in-the-west-bank-div.pdf",
+   "https://doi.org/10.1017/gmh.2026.10400"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "suicide prevention",
+   "suicidal behavior",
+   "Israeli occupation",
+   "economic collapse",
+   "hopelessness",
+   "family conflict",
+   "academic stress",
+   "toxic stress"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 26
+ },
+ {
+  "id": "W7254872403",
+  "doi": "10.54254/2754-1169/2027.ab40649",
+  "title": "Market Diversification or Market Substitution? Price Stability and Adjustment Costs after the Chinese Mainland's 2021 Suspension of Pineapple Imports from China's Taiwan Region",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Advances in Economics, Management and Political Sciences",
+  "issn": "27541169",
+  "publisher": "",
+  "authors": [
+   "Yuhan Chen"
+  ],
+  "abstract": "After the Chinese mainland suspended its imports of pineapples from China's Taiwan region in 2021, Taiwan adjusted its pineapple exports. It is then of some interest to ask how alternative markets contribute to the recovery in Taiwan. This study combines a descriptive analysis of the official data for 2018–2024 with policy documents to assess the export concentration, the outcomes in price and the cost of adjustment. Japan accounted for 92.4% of the export volume by 2024, while total shipments were still at 46.0% of their level in 2020. In addition, between 2020 and 2024, the annual nominal farmgate price of the Tainung No. 17 pineapple rose by 27.5%, while the total production of pineapples dropped by 14.4%. The adaptation has been financed at least in part by public funding; the grading and packaging assistance is conditional on an organised supply relationship and compliance with quality and traceability requirements. The reorientation has established a persistent alternative outlet but has not achieved sustained diversification. Higher prices do not establish improved net incomes. This adjustment is therefore to be assessed with attention to the costs of growers and the terms on which they can access supported sales.",
+  "oa_url": "https://aemps.ewaoa.com/article/view/40649.pdf",
+  "pdf_url": "https://aemps.ewaoa.com/article/view/40649.pdf",
+  "pdf_urls": [
+   "https://aemps.ewaoa.com/article/view/40649.pdf",
+   "https://doi.org/10.54254/2754-1169/2027.ab40649"
+  ],
+  "oa_status": "bronze",
+  "cited_by": 0,
+  "keywords": [
+   "pineapple exports",
+   "export market diversification",
+   "export concentration",
+   "farm-gate prices",
+   "price stability",
+   "adjustment costs",
+   "export support policy"
+  ],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 26
+ },
+ {
+  "id": "W7254899687",
+  "doi": "10.26650/jecs2026-1801235",
+  "title": "Beyond Availability: Structural Drivers And External Shocks In Global Food Security",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Journal of Economy Culture and Society",
+  "issn": "26022656",
+  "publisher": "Istanbul University",
+  "authors": [
+   "Nisa Şansel TANDOĞAN",
+   "İhsan Erdem Kayral"
+  ],
+  "abstract": "This study investigates the structural drivers and external shocks influencing global food (in)security, with a particular focus on the COVID-19 pandemic. Utilizing a panel dataset covering 138 countries over the period 2004-2022, which represents approximately 94% of the world’s population. The analysis employs the System Generalized Method of Moments (System GMM) to identify key determinants across agricultural, demographical, economic, environmental, governmental, political, and external shock dimensions. The study yields striking findings about food (in)security. The findings reveal that the lagged Prevalence of Undernourishment (PoU), food price inflation (INF), food production index (PROD), rural population (RURPOP), cereal import dependency ratio (IMPDEP), and the COVID-19 pandemic (COVID) significantly influence food insecurity. The lagged PoU, COVID, PROD, INF, and IMPDEP act as triggering and aggravating factors in descending order of impact, while RURPOP positively contributes to food security. These results highlight the persistence of undernourishment, the exacerbating effects of economic pressures and external shocks, and the need for equitable agricultural systems to enhance resilience. The study underscores the importance of addressing structural deficiencies in production, distribution, income levels, infrastructure, and policies to strengthen national food systems and thus mitigate the severity of food insecurity.",
+  "oa_url": "https://doi.org/10.26650/jecs2026-1801235",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.26650/jecs2026-1801235"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "global food security",
+   "determinants of food insecurity",
+   "COVID-19 pandemic",
+   "malnutrition",
+   "food inflation",
+   "food production",
+   "rural population",
+   "external shocks"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 25
+ },
+ {
+  "id": "W4402823989",
+  "doi": "10.1093/oxfclm/kgag018",
+  "title": "Association between perceived climate change and food insecurity: a mixed methods study in a Last Mile district of rural Ghana",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Oxford Open Climate Change",
+  "issn": "26344068",
+  "publisher": "Oxford University Press",
+  "authors": [
+   "Jessica L. Boxall",
+   "Braimah Baba Abubakari",
+   "Bruce Ayabilla Abugri",
+   "Bright Yammaha Amoore",
+   "Maria Ayichuru",
+   "Ken Brackstone",
+   "Winfred Dotse‐Gborgbortsi",
+   "Natasha Fothergill‐Misbah",
+   "Martin Horacio Kunc",
+   "Kennedy Miah",
+   "Eric Tweneboah",
+   "Jim Wright"
+  ],
+  "abstract": "Climate change is a significant and growing threat to food insecurity. Ghana is experiencing rising temperatures, unpredictable rainfall, and extreme weather events. Northern Ghana is especially vulnerable, where high incidence of poverty, and dependence on climate-sensitive activities, such as rain-fed agriculture, for livelihoods and food limit the capacity of under-served communities to withstand climate shocks, threatening food security and health. This study aims to understand the association between perceived impacts and knowledge of climate change and household food insecurity in Mion (Northern Region, Ghana). Survey (n=397) and focus group (n=16) data were analysed from a mixed-methods study conducted in May 2023. Data were analysed in parallel using Rasch modelling, multivariate regression, thematic analysis and geospatial analysis. The prevalence of moderate or severe food insecurity in Mion was 61.5%, and the prevalence of severe was 26.4%, higher than national and global prevalence (2020-2022). Monthly precipitation during the survey recall period was similar to the preceding 20-years. Most (99.95%) participants reported that climate change negatively affected household food supply, and 75.6% felt climate change had made a difference to their health. Larger households, 20–29-year-olds, unemployed individuals, and those who reported weaker knowledge of climate change, experienced significantly greater food insecurity (p<0.05). Focus groups strongly reinforced these findings. Consistent with current data, food insecurity in Mion is high, and participants perceive this to be worsening due to climate change. Participants who are most food insecure also reported lowest knowledge of climate change, which may exacerbate their ability to adapt to a changing climate. National and regional decision-makers must consider specific nutrition and health challenges faced by rural, agriculture-dependent populations to improve food security in the face of climate change.",
+  "oa_url": "https://doi.org/10.1093/oxfclm/kgag018",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1093/oxfclm/kgag018",
+   "https://doi.org/10.2139/ssrn.4965932",
+   "https://eprints.soton.ac.uk/495833/1/ssrn-4965932.pdf",
+   "https://eprints.soton.ac.uk/id/eprint/495833/1/ssrn-4965932.pdf"
+  ],
+  "oa_status": "gold",
+  "cited_by": 3,
+  "keywords": [
+   "household food insecurity",
+   "climate change knowledge",
+   "rural households",
+   "rainfall variability",
+   "bush burning",
+   "climate shocks",
+   "household food supply",
+   "unemployment"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 24
+ },
+ {
+  "id": "W7254918170",
+  "doi": "10.36948/ijfmr.2026.v08i06.95020",
+  "title": "Social Justice and Political Participation of Weaker Sections in the Panchayati Raj System: An Analytical Study",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Basavaraj BK"
+  ],
+  "abstract": "When Parliament gave constitutional status to rural local government in 1992, it also promised that villagers long shut out of public life by caste, tribe and gender would hold office in meaningful numbers. This paper asks how far that promise has been kept. It examines the design of reservation in Part IX of the Constitution, the presence of Scheduled Castes, Scheduled Tribes, women and Other Backward Classes in panchayats, and the conditions that decide whether an elected member of a weaker section can actually govern. It draws on constitutional texts, official data and parliamentary replies, Supreme Court judgments, and empirical studies from Kerala, Karnataka, West Bengal, Rajasthan, Madhya Pradesh and Tamil Nadu. Its argument is that descriptive representation has largely been achieved while substantive representation remains uneven. Proxy rule, rotation of seats, thin devolution, weak gram sabhas and violence against reserved-category office-holders all narrow what a reserved seat can deliver. Where devolution is real and civil society organised, as in parts of Kerala, members of weaker sections govern with visible effect.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95020",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.95020"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "Panchayati Raj",
+   "reservations",
+   "weaker sections",
+   "Scheduled Castes",
+   "Scheduled Tribes",
+   "women in local government",
+   "Other Backward Classes",
+   "descriptive representation"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7254914480",
+  "doi": "10.1016/j.trip.2026.102432",
+  "title": "Can reducing transport-related non-tariff barriers improve food security? An economy-wide analysis of transport facilitation policies in Jordan",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Transportation Research Interdisciplinary Perspectives",
+  "issn": "25901982",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Sara Ashour",
+   "Jonas Luckmann",
+   "Harald Grethe"
+  ],
+  "abstract": "Transport-specific non-tariff measures (T-NTMs) shape trade costs, yet their distinct economic channels remain underexplored in import-dependent economies. This study develops a framework combining a qualitative taxonomy of T-NTMs from Jordanian customs records (2016–2021) with a Computable General Equilibrium model calibrated to a 2021 Social Accounting Matrix that explicitly isolates land freight transport. T-NTMs are decomposed into two mechanisms: transport margins, capturing corridor-level cost wedges from geopolitical disruptions (e.g., the Jaber crossing closure), and land-transport productivity, reflecting regulatory friction. We simulate a 30% reduction in transport margins, a 30% improvement in land-transport productivity, and a combined shock. Both shocks raise GDP (0.7–1.7%) and household welfare (USD 358–567 million), but impacts are uneven. Margin reductions lower consumer food prices and boost import availability; productivity gains create price pressures in export-oriented food sectors, yet food consumption rises as income gains outweigh price increases. Transport-intensive non-food sectors capture larger benefits than agri-food sectors, and land returns decline while wages and capital returns rise. Food security improves even when some food prices rise, because the income channel dominates. These findings show that heterogeneous T-NTMs should be modeled according to their underlying mechanisms, as representation fundamentally shapes welfare and food security conclusions.",
+  "oa_url": "https://doi.org/10.1016/j.trip.2026.102432",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.trip.2026.102432"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "transport facilitation",
+   "food security",
+   "trade costs",
+   "land freight transport",
+   "customs records",
+   "geopolitical disruption",
+   "household welfare",
+   "food prices"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7142190571",
+  "doi": "10.1016/j.ssaho.2026.104319",
+  "title": "Transportation insecurity among rural veterans: Evidence from the U.S. Midwest and Upper Great Plains",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Social Sciences & Humanities Open",
+  "issn": "25902911",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Bright Parker Quayson",
+   "Jeremy W. Mattson",
+   "Jill A. Hough"
+  ],
+  "abstract": "Transportation insecurity, the inability to reach essential destinations regularly in a safe, timely, and reliable manner poses a significant barrier for rural veterans in the United States. Despite growing attention to transportation insecurity, limited empirical research has examined this issue among rural veterans, particularly in the U.S. Midwest and Upper Great Plains. We surveyed 223 rural veterans in Iowa, Kansas, Minnesota, North Dakota, and South Dakota and measured transportation insecurity with the validated 16-item Transportation Security Index (TSI). Findings indicate that nearly half of veterans (48%) experienced some level of transportation insecurity, and 24% experienced high insecurity. Insecurity was more common among women, Black veterans, veterans with annual incomes at or below $45,999, and veterans with disability ratings of 60% or higher. These results highlight the need for adaptive and accessible transportation interventions tailored to veterans with substantial health limitations in this region. Future research using larger, more diverse samples and multi-site rural designs is needed to further examine demographic and regional variation in transportation insecurity among rural veterans.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590291126018887/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590291126018887/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S2590291126018887/pdf",
+   "https://doi.org/10.1016/j.ssaho.2026.104319",
+   "https://doi.org/10.2139/ssrn.6484868"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "transportation insecurity",
+   "rural veterans",
+   "rural transport",
+   "disability rating",
+   "income",
+   "racial minorities",
+   "women veterans",
+   "young veterans"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7254886997",
+  "doi": "10.4081/cardio.2026.128",
+  "title": "A 20-year analysis of demographic and regional trends in ischemic heart disease among young adults in the United States (1999-2020)",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Global Cardiology",
+  "issn": "29752728",
+  "publisher": "PAGEPress (Italy)",
+  "authors": [
+   "Muhammad Muneeb Ur Rehman",
+   "Muhammad Abdul Tawab",
+   "Safi Ullah Khan",
+   "Ahmed Jamal Mustafa",
+   "Nicholas Chew"
+  ],
+  "abstract": "Globally, the incidence of ischemic heart disease (IHD) among young adults is increasing due to the rising prevalence of modifiable risk factors. However, there is a lack of data on IHD-related mortality trends among this population. This study aimed to analyze regional, temporal, and demographic trends in IHD-related mortality among young adults in the United States. Death certificate data from the Centers for Disease Control and Prevention Wide Ranging Online Data for Epidemiologic Research database were evaluated from 1999 to 2020 for IHD-related mortality in adults 15 to 44 years of age. Age-adjusted mortality rates (AAMRs) per 100,000 persons and annual percent change (APC) were calculated and were sub-grouped by year, sex, race/ethnicity, geographic region, and urban-rural status. Between 1999 and 2020, 216,353 IHD-related deaths occurred among adults aged 15 to 44 years. The overall AAMR decreased from 9.31 in 1999 to 8.41 in 2020. The AAMR increased from 1999 to 2003 (APC: 1.6; 95% CI: 0.4 to 3.7), followed by a decrease from 2003 to 2010 (APC: -2.8; 95% CI: -4.5 to -2.2), a period of stability from 2010 to 2018 (APC: -1.3; 95% CI: -2.1 to 0.2), and a significant increase from 2018 to 2020 (APC: 6.9; 95% CI: 2.8 to 9.1). Younger men had consistently higher overall AAMRs than younger women (12.43 vs 4.41). Non-Hispanic (NH) American Indian/Alaska Native adults had the highest AAMR (13.34), followed by NH Black (13.23), NH White (8.86), Hispanic (4.35), and NH Asian/Pacific Islander adults (3.64). AAMRs were highest in the South (10.14) and nonmetropolitan areas (12.95 vs metropolitan: 7.66). States in the top 90th percentile included Mississippi, Arkansas, West Virginia, Kentucky, and Oklahoma. Following periods of decline and stability, IHD-related mortality in U.S. adults aged 15 to 44 years has significantly increased since 2018. The highest AAMRs were observed among young men, NH American Indian or Alaska Native individuals, and among populations living in the Southern and nonmetropolitan United States. Targeted interventions are needed to address modifiable risk factors and reduce the IHD mortality burden in these vulnerable young populations.",
+  "oa_url": "https://www.globalcardiology.info/site/article/download/128/291",
+  "pdf_url": "https://www.globalcardiology.info/site/article/download/128/291",
+  "pdf_urls": [
+   "https://www.globalcardiology.info/site/article/download/128/291",
+   "https://doi.org/10.4081/cardio.2026.128"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "ischemic heart disease",
+   "young adults",
+   "mortality trends",
+   "age-adjusted mortality rates",
+   "sex differences",
+   "racial and ethnic disparities",
+   "American Indians and Alaska Natives",
+   "Black people"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7254912993",
+  "doi": "10.3389/fgwh.2026.1919397",
+  "title": "Factors associated with recorded delivery outside health facilities, and maternal and neonatal complications in rural Burkina Faso: a secondary analysis of routine facility data",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Frontiers in Global Women's Health",
+  "issn": "26735059",
+  "publisher": "Frontiers Media",
+  "authors": [
+   "Joel D. Bognini",
+   "Nafissatou Julie Donnatienne Ilboudo",
+   "Biébo Bihoun",
+   "Toussaint Rouamba",
+   "Valérie Briand",
+   "Kassoum Kayentao",
+   "Halidou Tinto"
+  ],
+  "abstract": "Background Maternal and neonatal mortality remain a major barrier to achieving the Sustainable Development Goals. The burden is worsened by births that occur outside of health facilities (HF) and without skilled assistance. In Sub-Saharan Africa, maternal and perinatal mortality are common, and home deliveries could contribute to this. This persistent problem is driven by socioeconomic and healthcare factors. This study aimed to determine the prevalence of deliveries outside of HF and their associated factors in rural Burkina Faso. Methods This was a secondary routine data analysis from the INTEGRATION trial, conducted in 20 peripheral HF of the Boussé Health District. Data was collected from delivery registers from January 2020 to April 2024. The primary outcome was the proportion of deliveries outside of HF. Statistical analysis was performed using multilevel Poisson regression with robust variance to estimate prevalence ratios, accounting for clustering. Factors associated with deliveries outside of HF and their related adverse outcomes were identified with confounding variables selected a priori. Results Among 12,047 deliveries with a known place of delivery recorded across 20 participating facilities in Boussé, 243 (2.01%) were recorded as outside HF. The prevalence ratio (aPR) of deliveries outside of HF was higher among women with fewer than four antenatal care (ANC) visits (aPR = 2.40; 95% CI [1.77–3.22]), as well as among multiparous (aPR = 1.94; 95% CI [1.45–3.14]), and secundiparous (aPR = 1.56; 95% CI [1.05–2.51]) women. Furthermore, maternal complications were more frequent following deliveries outside of HF (aPR = 4.05; 95% CI [2.46–6.6]), among women aged under 21 years (aPR = 1.62; 95% CI [1.25–2.10]) and lower among multiparous women (aPR = 0.74; 95% CI [0.55–0.99]). Low birth weight more than doubled the prevalence of newborn complications (aPR = 2.27; 95% CI [1.23–4.16]). Conclusion In this study outside of HF deliveries were associated with parity (≥2) and fewer than four ANC visits. Maternal complications were associated with age under 21 and outside of HF delivery, while low birth weight drove newborn complications. Public health interventions must strengthen ANC awareness among secundiparous and multiparous women to ensure compliance.",
+  "oa_url": "https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2026.1919397/pdf",
+  "pdf_url": "https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2026.1919397/pdf",
+  "pdf_urls": [
+   "https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2026.1919397/pdf",
+   "https://doi.org/10.3389/fgwh.2026.1919397"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "home birth",
+   "home delivery",
+   "maternal complications",
+   "neonatal complications",
+   "low birth weight",
+   "antenatal care visits",
+   "parity",
+   "rural Burkina Faso"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7254914333",
+  "doi": "10.4081/cardio.2026.124",
+  "title": "Demographics and regional trends of amyloidosis-related mortality in the United States from 1999 to 2021",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Global Cardiology",
+  "issn": "29752728",
+  "publisher": "PAGEPress (Italy)",
+  "authors": [
+   "Ishaque Hameed",
+   "Neha Saleem Paryani",
+   "Zahra Quettawala Mufaddal",
+   "Ali Akbar Mithani",
+   "Mustafa Ahmed Rashid"
+  ],
+  "abstract": "Amyloidosis is an emerging health concern with significant disparities in demographic subsets that may exist. In this study, we assessed trends in mortality related to amyloidosis among adults ≥ 25 years of age in the United States from 1999 to 2021. Trends in amyloidosisrelated mortality were identified by analyzing the data from Centers for Disease Control and Prevention WideRanging Online Data for Epidemiologic Research (CDC WONDER) database, where amyloidosis was listed as an underlying or contributing cause of death between 19992021. Crude and ageadjusted mortality rates (AAMR) per 1,000,000 population were determined. Between 1999 and 2021, 40,256 deaths occurred related to amyloidosis, with 91.6% of deaths occurring in adults ≥ 55 years of age. Overall AAMR almost doubled from 7.6 (95%CI, 7.2 to 8) in 1999 to 14.6 (95% CI, 14.1 to 15.1) in 2021. Men and nonHispanic (NH) Black adults had a 2fold higher overall mortality rate than women and NH White adults. Urban dwellers had higher AAMRs compared to rural dwellers, with widening of the gaps recently due to a 1.7fold rise in mortality rate each year among urban adults (overall AAMR urban: 8.7 vs rural: 7.4). States in the 90th percentile (District of Columbia, Vermont, Minnesota, Massachusetts, Washington and Rhode Island) had approximately 3fold higher AAMR compared to those in the bottom 10th percentile. Amyloidosisrelated mortality has increased overall in the United States from 1999 to 2021 most likely due to increased disease awareness and diagnosis. Several demographic and geographic disparities have persisted which require further investigations and actions.",
+  "oa_url": "https://www.globalcardiology.info/site/article/download/124/287",
+  "pdf_url": "https://www.globalcardiology.info/site/article/download/124/287",
+  "pdf_urls": [
+   "https://www.globalcardiology.info/site/article/download/124/287",
+   "https://doi.org/10.4081/cardio.2026.124"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "amyloidosis",
+   "mortality trends",
+   "age-adjusted mortality rates",
+   "sex disparities",
+   "racial disparities",
+   "urban-rural disparities",
+   "regional disparities",
+   "United States"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7254874281",
+  "doi": "10.4103/aam.aam_790_26",
+  "title": "A Retrospective Study Evaluating Multiple Myeloma Disparities in Urban versus Rural Mortality in the United States using the Centers for Disease Control and Prevention’s Wide-ranging Online Data for Epidemiologic Research Database",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Annals of African Medicine",
+  "issn": "09755764",
+  "publisher": "Medknow",
+  "authors": [
+   "Venkata Tummalagunta",
+   "Sai Susmitha Chidipothu",
+   "R.R. Rathod",
+   "Sneha Singh",
+   "Sakshi Atulbhai Sojitra",
+   "Jacques de Vos"
+  ],
+  "abstract": "Introduction: Urban–rural disparity in mortality refers to the discrepancy in the rate of death among urban and rural populations. A variety of factors could be responsible for causing this disparity, such as access to health care, poverty, as well as environmental and lifestyle factors. Understanding these urban–rural differences could help indicate areas with shortfalls. It could direct public health policies and specific interventions. Methodology: A retrospective study was conducted using the Centers for Disease Control and Prevention’s Wide-ranging Online Data for Epidemiologic Research (CDC-WONDER) database. Data were extracted on 20 August 2024, using the ICD-10 code for “Multiple myeloma and malignant plasma cell neoplasm” (C90). Data were divided between urban and rural deaths, based on the 2013 urbanization classification. Variables analyzed were age, gender, and race. Results: Rural mortality was higher overall, with a fairly constant trend of disparity between rural and urban mortality. Mortality rates differed significantly for those aged 65 and older, across both genders, and in those identifying as American Indian or Alaska Native, Black or African American, and White. Conclusions: This study highlights the significant disparity in rural and urban mortality in patients with multiple myeloma, especially in older age groups, both genders, and in those identifying as American Indian or Alaska Native, Black or African American, and White.",
+  "oa_url": "https://doi.org/10.4103/aam.aam_790_26",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.4103/aam.aam_790_26"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "multiple myeloma",
+   "urban-rural disparities",
+   "mortality disparities",
+   "rural mortality",
+   "racial disparities",
+   "age differences",
+   "sex differences",
+   "American Indians and Alaska Natives"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7254908708",
+  "doi": "10.1177/21676968261520378",
+  "title": "Psychiatric Service Utilization Among Emerging Adults in Alberta: A Longitudinal Study Before and After COVID-19",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Emerging Adulthood",
+  "issn": "21676968",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Jacquelyn Paquet",
+   "Katharine Hibbard",
+   "Pamela Brett-MacLean"
+  ],
+  "abstract": "Introduction Emerging adults experience high psychiatric burden. This study examines psychiatric presentation trends among this demographic in Alberta, Canada (2017-2022) across pandemic phases. Methods This population-based study analyzed 1,181,237 physician-coded psychiatric encounters across outpatient, ED and inpatient settings. GLM and ANOVA evaluated diagnostic categories across pandemic phases, sex, and urban-rural locations. Results Despite raw volume shifts – anxiety rose (+20.53%), while eating disorders fell (−50.49%) during the pandemic - pandemic phase was not a significant predictor of diagnostic distribution (p = .715). Utilization was driven by setting (p < .001) and sex (p < .001). Females (64.86% of encounters) and urban cohorts predominantly accessed outpatient care for internalizing conditions. Conversely, rural cohorts relied on EDs for acute distress, including substance use and NSSI. Conclusion Relative diagnostic distribution remained stable. Sex-based patterns and rural reliance on emergency care highlight the need for geographically equitable gender-responsive outpatient infrastructure.",
+  "oa_url": "https://doi.org/10.1177/21676968261520378",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1177/21676968261520378"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "psychiatric service utilization",
+   "emerging adults",
+   "COVID-19 pandemic",
+   "anxiety disorders",
+   "eating disorders",
+   "emergency department utilization",
+   "outpatient psychiatric care",
+   "urban-rural differences"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7254908765",
+  "doi": "10.36948/ijfmr.2026.v08i06.95015",
+  "title": "Changing Dimensions of OBC Political Leadership in Rural Karnataka: A Study of Panchayati Raj Institutions",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Dr Basavaraj Benakanahalli Political Science"
+  ],
+  "abstract": "Through the Panchayati Raj Institutions (PRIs), the current study investigates the evolving aspects of Other Backward Classes (OBC) political leadership in rural Karnataka. OBC communities now have more opportunity to participate in grassroots governance and have more political representation because to the Constitutionalisation of Panchayati Raj and reservation legislation. The study focuses on the shifting socioeconomic characteristics of OBC representatives, their involvement in politics, their leadership experience, their role in decision-making, and the main obstacles to their efficient operation. The impact of education, employment, economic status, gender, political experience, and social background on the rise of OBC leadership is also examined. Both primary and secondary data will be used in the study, which will employ a descriptive and analytical research approach. While secondary data will be gathered from government reports, Panchayat records, official documents, and pertinent scholarly literature, primary data will be gathered from chosen OBC representatives using a structured interview schedule. It is anticipated that the study would shed light on the evolution of OBC political leadership and its role in Karnataka's rural governance, social inclusion, and grassroots democracy.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95015",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.95015"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "Other Backward Classes",
+   "political leadership",
+   "Panchayati Raj Institutions",
+   "rural governance",
+   "reservation policy",
+   "political representation",
+   "grassroots democracy",
+   "social inclusion"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7254879143",
+  "doi": "10.36948/ijfmr.2026.v08i06.95110",
+  "title": "Reskilling Youth for an AI-Enabled Workplace: The Role of Skill India in Pune Division",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "International Journal For Multidisciplinary Research",
+  "issn": "25822160",
+  "publisher": "",
+  "authors": [
+   "Nitin Pradhan",
+   "Anil Pruthviraj Dongre"
+  ],
+  "abstract": "Some employers are changing the skills they look for in job applicants because of advancements in artificial intelligence (World Economic Forum, 2025). This project described some youth development activities in Pune Division in relation to Skill India, a national program, and the Maharashtra State Skill Development Society. One hundred twelve people, mostly from Kolhapur and Pune districts, completed a survey to provide the information for this description. Various statistics were calculated on the data, including percentages, means, and Cronbach's alpha. Some nonparametric tests were also done, including Wilcoxon signed rank, McNemar's, chi-square, and Spearman rank correlation. On average, participants increased their rating of their skill level from 1.25 to 2.54 on a 0 to 4 scale (p < .001). Sixty-two and a half percent of participants increased their rating. Participants also gave high marks to the training they received (mean = 4.02 on a 1 to 5 scale) and to the extent the training empowered them (mean = 3.96 on a 1 to 5 scale), and these two ratings were positively correlated (rho = .61, p < .001). Prior to the training, 5.4% of the 112 participants were employed and at the time of the survey 32.1% were employed. An additional 54.5% were continuing their education. Of those who were employed after the training, a greater percentage were male (50.0%) as compared to female (17.7%) and lived in a rural (54.2%) as opposed to an urban (7.5%) area. Two of the obstacles participants identified related to getting to and from the training, and not knowing what assistance was available to them. Since we have no information on participants' knowledge of AI, we don't know if they were able to use it. Most participants didn't think there were many obstacles to taking part in the training. It may be worthwhile to provide some information and assistance to participants, in particular women and youth in urban areas, on various technologies, including AI, to see if it would increase their chances of finding employment after the training. Since the participants in this study were not chosen at random, the results cannot be applied to the population of the Division.",
+  "oa_url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95110",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.36948/ijfmr.2026.v08i06.95110"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "retraining",
+   "youth development",
+   "Skill India",
+   "artificial intelligence",
+   "vocational education",
+   "employability",
+   "skill development programs",
+   "barriers to training"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7254904024",
+  "doi": "10.1177/0734242x261519554",
+  "title": "Evaluating thrifting resilience and clothing sales trends during COVID-19 using point-of-sale data analysis",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Waste Management & Research The Journal for a Sustainable Circular Economy",
+  "issn": "10963669",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Amy Richter",
+   "Sabine Weber",
+   "Calvin Lakhan",
+   "Sharmin Jahan Mim",
+   "Kelvin Tsun Wai Ng"
+  ],
+  "abstract": "COVID-19 significantly impacted waste generation. Thrift shops are a vital node in sustainable transitions for clothing and home-product reuse, extending their lifespan. Socio-psychological models are commonly used to understand attitudes towards thrifting, particularly during COVID-19. This study aims to: (i) assess, interpret and analyse temporal point-of-sale (POS) data from six thrift shops in Saskatchewan, Canada and (ii) examine average monthly and total sales of women's, men's, and children's clothes. Secondhand revenue intensity, a measure of total sales as a ratio of population, were $110-$200/person in rural thrift shops, and $1.08-$26.88/person in urban thrift shops. Shops were negatively affected by the pandemic; however, rebounds in average monthly sales of up to 12% were observed. During the pandemic, total sales in rural thrift shops decreased between 11.4% and 13.9%, compared to 23.5-37.0% in urban thrift shops, whereas average monthly sales of women's clothing (the largest sales category) increased by up to 24.3% from pre- to late-pandemic. Analysis using real POS data in thrift stores avoids typical limitations such as sampling bias and self-reporting inaccuracies of a survey study and helps delineate the most authentic thrifting behaviours.",
+  "oa_url": "https://doi.org/10.1177/0734242x261519554",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1177/0734242x261519554"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "thrifting",
+   "thrift stores",
+   "COVID-19 pandemic impact",
+   "point-of-sale data",
+   "clothing reuse",
+   "sustainable consumption",
+   "clothing waste"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7254912533",
+  "doi": "10.1177/17407745261511962",
+  "title": "Recruitment and engagement strategies to promote cardiovascular clinical trial enrollment among underrepresented populations: A discrete choice experiment",
+  "date": "2026-12-28",
+  "year": "2026",
+  "journal": "Clinical Trials",
+  "issn": "17407745",
+  "publisher": "SAGE Publishing",
+  "authors": [
+   "Rachel Kohn",
+   "S. Castro",
+   "Maayra Butt",
+   "Casey Whitman",
+   "Emma Britez Ferrante",
+   "Jasmine A. Silvestri",
+   "Tamar A Klaiman",
+   "Adina Lieberman",
+   "Alexander C. Fanaroff",
+   "Modele O. Ogunniyi",
+   "Neal W. Dickert",
+   "Scott D. Halpern"
+  ],
+  "abstract": "BACKGROUND/AIMS: In addition to experiencing worse cardiovascular care and outcomes, many populations, particularly people who identify as Black, Hispanic/Latino, women, and/or living in rural areas, are underrepresented in cardiovascular randomized clinical trials. We aimed to identify recruitment and engagement strategies (i.e., default enrollment, recruiter role, participant incentives) that make offers of participation more acceptable among underrepresented populations in cardiovascular randomized clinical trials. METHODS: We utilized a full-factorial discrete choice experiment (a quantitative method to reveal preferences rather than ask individuals to state them) to test associations of recruitment and engagement strategies with hypothetical trial enrollment among adults who identified as Black, Hispanic/Latino, women, and/or living in rural areas. Discrete choice experiment attributes included recruitment method (opt-in vs opt-out enrollment), recruiter role (longitudinal physician vs physician researcher vs non-physician research staff), and participant incentives (no money vs $150 cash vs $150 gift card vs $150 debit card). Participants were recruited with physical flyers in the Philadelphia, Atlanta, and Washington, D.C. metro areas, and received 12 forced-choice tasks on the Qualtrics platform. For each task, participants were presented with two hypothetical cardiovascular randomized clinical trials and selected which they were more likely to enroll in. We fit logistic mixed-effects models to determine associations of recruitment and engagement strategies with potential enrollment, with attributes as fixed effects and task numbers as random effects, adjusted for region (R version 4.3.0). We performed analyses overall and by individual subgroup. RESULTS: A total of 346 participants completed surveys (173 [50%] who identified as Black, 43 [12%] as Hispanic/Latino, 200 [58%] as women, 106 [31%] as living in rural areas, 61 [18%] as none of these). Overall, participants preferred to enroll in studies utilizing opt-in recruitment (55% vs 45% for opt-out), approach by a physician they followed with longitudinally (64% vs 48% for physician researcher, 39% for research staff), and $150 cash incentive (75% vs 10% for nid=\"sectiono money, 54% for gift card, 70% for debit card). Effect estimates were similar across subgroups. CONCLUSION: Selected recruitment and engagement strategies may make offers of participation more acceptable to underrepresented populations. This may improve overall participation in cardiovascular randomized clinical trials, and preferentially increase the proportion of underrepresented populations, thereby improving representativeness without requiring group-specific strategies. Engagement through an established physician and cash incentives could be applied by cardiovascular trialists to improve enrollment and representativeness; however, future work is needed to test our findings in the context of actual prospective studies.",
+  "oa_url": "https://doi.org/10.1177/17407745261511962",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1177/17407745261511962"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "clinical trial recruitment",
+   "participant engagement",
+   "underrepresented groups",
+   "cardiovascular clinical trials",
+   "participant incentives",
+   "Black participants",
+   "women",
+   "rural population"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
   "id": "W7254837822",
   "doi": "10.3389/fsufs.2026.2044205",
   "title": "Governing circular bioeconomy transitions: stakeholder collaboration, implementation capacity and competing biomass uses",
@@ -826,6 +2104,49 @@
   "found_at": "2026-12-28",
   "summary_id": null,
   "relevance": 61
+ },
+ {
+  "id": "W7254867756",
+  "doi": "10.3390/su0004741347",
+  "title": "Linking Smallholders to Modern Agriculture for Sustainable Rural Livelihoods: Income Evidence from 1674 Grain- and Oilseed-Producing Smallholder Households in China",
+  "date": "2026-12-27",
+  "year": "2026",
+  "journal": "Sustainability",
+  "issn": "20711050",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Jiayi Xu",
+   "Zhao Liu"
+  ],
+  "abstract": "Linking smallholders to modern agriculture is an institutional arrangement for building a productive, inclusive and sustainable agricultural sector, and whether its benefits reach smallholders is central to rural sustainability. Using the 2020 China Rural Revitalization Survey and 1674 grain- and oilseed-producing smallholder households, we assess economic dimensions of rural sustainability through conditional associations between linkage, net income per capita, income composition and intermediate outcomes. Linked households report net income per capita 16.7% higher, an association partly robust to selection on observables and not causal. Modes diverge: cooperative membership (22.0%) and enterprise linkage (19.1%, significant only at the 10% level) are positive; e-commerce shows a large estimate (70.4%) based on 46 households (2.7%); purchased services reach 72.6% with no detectable conditional difference. The difference appears in wage and property income rather than farm operating income, partly by construction; linkage is associated with credit-line access and digital-skills training but not higher borrowing, and green-practice adoption is mixed. Estimates are larger for smaller, more part-time and younger-headed households and decline across income quantiles, but tests are mostly insignificant. These findings qualify the sustainability case for linkage: participation alone is not evidence of inclusive income gains.",
+  "oa_url": "https://www.mdpi.com/2071-1050/19/1/196/pdf",
+  "pdf_url": "https://www.mdpi.com/2071-1050/19/1/196/pdf",
+  "pdf_urls": [
+   "https://www.mdpi.com/2071-1050/19/1/196/pdf",
+   "https://doi.org/10.3390/su0004741347"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "modern agriculture",
+   "rural sustainability",
+   "income structure",
+   "agricultural cooperatives",
+   "e-commerce",
+   "access to credit",
+   "digital skills training",
+   "rural revitalization"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif",
+   "Adopsi teknologi & pertanian digital",
+   "Pembangunan pedesaan & kebijakan pertanian"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2026-12-30",
+  "summary_id": null,
+  "relevance": 60
  },
  {
   "id": "W7254850873",
