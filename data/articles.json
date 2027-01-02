@@ -206,6 +206,140 @@
   "relevance": 43
  },
  {
+  "id": "W7255410439",
+  "doi": "10.4038/jas.v22i1.11716",
+  "title": "Stakeholder Analysis for Lowland Local Garlic Development in Majalengka Regency, Indonesia",
+  "date": "2027-01-01",
+  "year": "2027",
+  "journal": "Journal of Agricultural Sciences – Sri Lanka",
+  "issn": "13919318",
+  "publisher": "Sabaragamuwa University, Faculty of Agricultural Sciences",
+  "authors": [
+   "Yayat Hidayat",
+   "Dinar",
+   "Yopi Saleh",
+   "Bayu Suwitono",
+   "Alfayanti Alfayanti"
+  ],
+  "abstract": "Purpose: One of the reasons for Indonesia’s significant reliance on garlic imports is the lack of indigenous production and farmers’ failure to adopt locally available varieties. This study examined the role, influence, and relationships among actors in the evolution of lowland-adapted native garlic varieties in the Majalengka Regency. Research Method: The Matrix of Alliance and Conflict: Tactics, Objectives, and Recommendations (MACTOR) method was used for stakeholder analysis, which included actor identification, influence mapping, and analysis of convergence, divergence, and ambivalence between actors concerning nine strategic objectives. Data were gathered using surveys, focus group discussions (FGDs), and in-depth interviews with nine key actors. Findings and Values: According to the findings, the Food Security, Agriculture, and Fisheries Office (DKP3), the Agricultural Extension Center (BPP), and farmer groups are the system’s primary actors. Meanwhile, non-governmental organizations (NGOs) demonstrated the highest ambivalence level, indicating both low direct involvement and high latent strategic potential. Institutional coordination hurdles, particularly those linked to variety legalization, farmer institutional improvement, and market access, remain significant concerns. The analysis also shows that BPP has the highest mobilization score, reflecting strong influence across strategic objectives. The high level of divergence and ambivalence among players highlights the importance of adaptive communication tactics and cross-sector collaboration. These findings imply the need for a formalized stakeholders collaboration mechanism and strengthened seed legality frameworks to support sustainable local garlic development. This study maps the roles and relationships between stakeholders in the development of lowland local garlic varieties.",
+  "oa_url": "https://doi.org/10.4038/jas.v22i1.11716",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.4038/jas.v22i1.11716"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "stakeholder analysis",
+   "garlic production",
+   "MACTOR",
+   "institutional coordination",
+   "farmer groups",
+   "agricultural extension",
+   "non-governmental organizations",
+   "market access"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani",
+   "Kelembagaan petani & tindakan kolektif",
+   "Ketahanan pangan rumah tangga",
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 64
+ },
+ {
+  "id": "W7255430410",
+  "doi": "10.4038/jas.v22i1.11770",
+  "title": "Assessment of Wheat Postharvest Loss along Value Chain of Selected Areas in Bangladesh",
+  "date": "2027-01-01",
+  "year": "2027",
+  "journal": "Journal of Agricultural Sciences – Sri Lanka",
+  "issn": "13919318",
+  "publisher": "Sabaragamuwa University, Faculty of Agricultural Sciences",
+  "authors": [
+   "MA Awal",
+   "Atish Barua",
+   "Pronab Kumar Paul Partha",
+   "Aditi Saha Pio",
+   "Md. Kamrul Hassan",
+   "Mohammad Amirul Islam"
+  ],
+  "abstract": "Purpose: Wheat is the second most important cereal in Bangladesh, yet domestic production meets only about one-fifth of national demand. Reducing postharvest loss (PHL) is therefore a direct way to raise wheat availability. This study quantified wheat PHL at each node of the value chain and identified where losses are concentrated. Research Method: A survey was conducted in two major wheat areas, Ishwardi (Pabna) and Gopalpur (Dinajpur), covering 50 farmers, 50 middlemen and 12 automatic flour mills. Losses were estimated with the self-reported and category methods of Delgado et al. (2017), which capture both quantity and quality loss. Questionnaires were reviewed by experts and pre-tested, and interviews were conducted with Sub-Assistant Agriculture Officers. Findings and Values: Cumulative PHL from producer to miller was 13.76% in Ishwardi and 15.84% in Gopalpur. The producer level accounted for most of this loss: 10.56% in Ishwardi and 11.35% in Gopalpur, about three-quarters of the chain total. Losses were 1.22% and 1.09% at the middleman level, and 1.98% and 3.40% at the miller level. Storage was the largest single source at the producer level (5.86% and 6.04%, over half of farm loss), because no farmer used airtight or treated storage. At the miller level, most loss in Gopalpur occurred in storage before processing. The category method gave higher estimates than the self-reported method, indicating that quality loss is under-reported when only lost weight is recalled. To our knowledge, this is the first study to quantify wheat PHL across producer, middleman and miller levels in Bangladesh using both quantity and quality measures. It shows that farm storage is the priority point for intervention and supports investment in airtight storage and training for farmers and millers.",
+  "oa_url": "https://doi.org/10.4038/jas.v22i1.11770",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.4038/jas.v22i1.11770"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "wheat value chain",
+   "grain storage losses",
+   "quality loss",
+   "flour mills",
+   "intermediaries",
+   "airtight storage",
+   "Bangladesh"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7255417620",
+  "doi": "10.4038/jas.v22i1.11865",
+  "title": "Genetic Purity Assessment of Ghanaian White Yam (Dioscorea rotundata) Landraces using DArT Single Nucleotide Polymorphism(SNP) Markers",
+  "date": "2027-01-01",
+  "year": "2027",
+  "journal": "Journal of Agricultural Sciences – Sri Lanka",
+  "issn": "13919318",
+  "publisher": "Sabaragamuwa University, Faculty of Agricultural Sciences",
+  "authors": [
+   "L. N. A. Batsa",
+   "A. N. Bosompem",
+   "Francis Anti Amoako",
+   "Esther Afoley Annang",
+   "Belinda Akomeah",
+   "Antonia Yarney Tetteh",
+   "Ruth Naa Ashiokai Prempeh",
+   "Marian Dorcas Quain"
+  ],
+  "abstract": "Purpose: Assessing the integrity of high-purity white yam landraces using Diversity Array Technology (DArT) single nucleotide polymorphisms is key to ensuring breeders, farmers, consumers, and exporters have access to high-purity, high-quality yams. Research Method: Eighteen yam samples from three yam landraces, Pona, Labreko and Dente, sourced from the tissue culture screen house (Council for Scientific and Industrial Research- Crops Research Institute (CSIR- CRI) and two farmers’ fields (in Salaga and Ejura-Sekeyredumase), were studied. Genomic DNA was isolated using the CTAB method, and DArT single nucleotide polymorphisms were used to assess the genetic purity of the yam samples. HiSeq2000 (Illumina, USA), a next-generation sequencing platform, was used to detect single nucleotide polymorphisms and SilicoDArT markers. The sequence data analysis was performed using DarTsoft14, an automated genotypic data analysis program. Findings and Values: Of the 6,670 single nucleotide polymorphisms obtained as raw data from DArTSeq, only 569 were used for further analysis after filtering. Polymorphic Information Content ranged from 0.150 to 0.187 (average = 0.17), while Minor Allele Frequency ranged from 0.099 to 0.144 (average = 0.13). UPGMA cluster analysis and PCoA grouped the samples into two primary clusters regardless of geographic origin. Pona (P1TC and P2TC) and Dente (D1TC and D2TC) were identified as genetically pure landraces. These genetically pure landraces provide valuable resources for crop improvement, biodiversity conservation, quality seed yam production through tissue culture, and ultimately enhancing Ghana’s food security and yam exports.",
+  "oa_url": "https://doi.org/10.4038/jas.v22i1.11865",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.4038/jas.v22i1.11865"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "Dioscorea rotundata",
+   "genetic purity",
+   "landraces",
+   "ponA",
+   "genetic diversity",
+   "germplasm conservation",
+   "Ghana"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
   "id": "W7248848827",
   "doi": "10.1039/d6na00910g",
   "title": "A triazine-functionalized chitosan/rice husk-IRMOF-3 nanocomposite as a sustainable bio-adsorbent for amoxicillin removal",
@@ -329,6 +463,1227 @@
   "found_at": "2026-11-21",
   "summary_id": null,
   "relevance": 21
+ },
+ {
+  "id": "W7255406122",
+  "doi": "10.1002/pan3.70518",
+  "title": "Biodiversity experiences and occupational roles shape support for macaque (Macaca nemestrina) conservation in Malaysian oil palm landscapes",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "People and Nature",
+  "issn": "25758314",
+  "publisher": "Wiley",
+  "authors": [
+   "Rachel Rui Ying Oh",
+   "Nurul Iza Adrina Mohd Rameli",
+   "Shakinah Ravindran",
+   "Miriam Simon",
+   "Anna Holzner",
+   "Martin F. Quaas",
+   "Hasber Salim",
+   "Nadine Ruppert",
+   "Anja Widdig"
+  ],
+  "abstract": "The global expansion of oil palm (Elaeis guineensis) has reshaped tropical landscapes into complex socio‐ecological systems where biodiversity conservation, agricultural production and human decision‐making are tightly intertwined. While the ecological impacts of oil palm cultivation are well documented, critical gaps remain in understanding how social and institutional dynamics influence wildlife persistence and support of biodiversity‐friendly practices. In particular, the conditions under which wildlife species are recognised as contributors to ecosystem services and can support production landscapes remain poorly understood. Here, we examine these dynamics through the case of the endangered southern pig‐tailed macaque (Macaca nemestrina), a forest‐dependent primate capable of suppressing rodents in oil palm plantations. We administered a survey across Malaysian plantations to capture variation in rat management strategies, individual perceptions and direct experiences with macaques, and conservation intention, within plantation governance hierarchies. We show that macaque occurrence is strongly associated with the presence of adjacent primary forest, highlighting forest conservation as a necessary condition for species persistence, while plantation size and sustainability certification have no significant effects. Direct encounters with macaques are linked to more positive perceptions, but willingness to support macaque conservation is stratified by organisational role, where those with operational authority, but with lesser direct encounters, exhibit the highest levels of support. Our findings reveal that conservation outcomes in oil palm landscapes are co‐determined by ecological, social and institutional factors. We propose an integrated framework linking habitat conservation, economic valuation and role‐specific engagement to align biodiversity conservation with agricultural sustainability priorities. Read the free Plain Language Summary for this article on the Journal blog.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70518",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70518",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pan3.70518",
+   "https://doi.org/10.1002/pan3.70518"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "Macaca nemestrina",
+   "oil palm plantations",
+   "rodent control",
+   "primary forest conservation",
+   "organizational roles",
+   "human-wildlife encounters",
+   "ecosystem services",
+   "sustainability certification"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7255406279",
+  "doi": "10.26596/wn.2026174139-153",
+  "title": "Iodine deficiency in sub-Saharan Africa: causes, consequences and intervention strategies",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "World Nutrition",
+  "issn": "20419775",
+  "publisher": "World Public Health Nutrition Association",
+  "authors": [
+   "Germaine S. Nkengfack Nembongwe",
+   "André Izacar Gaël Bita"
+  ],
+  "abstract": "Background: Iodine deficiency is recognized worldwide as a public health problem among about 100 million people in sub-Saharan Africa. Objective: To synthesize available evidence on the epidemiology, determinants, health consequences, and control strategies for iodine deficiency in sub-Saharan Africa, and to identify gaps for future research and policy. Methods: This narrative review identified human studies published between 1995 and 2025 in English, German, or French across PubMed, Medline, Google Scholar, and ResearchGate. Predefined keywords were used to identify, screen, and synthesize relevant studies. The 22 studies included were assigned to causes (16), consequences (10), and interventions (16), with redundancy within each domain. We identified themes and sub-themes within each domain. No pre-exclusion study designs were applied. We used qualitative thematic analysis by extracting data from the included studies into a table. Results: Iodine deficiency is caused by low dietary intake, soil iodine depletion, and/or inadequate thyroid hormone production, sometimes exacerbated by high consumption of goitrogenic foods, particularly bitter cassava. The main consequences are goiter, brain damage, hypothyroidism, cretinism, and reproductive failure. The most widely used and cost-effective intervention is iodized salt. The universal salt iodization (USI) strategy calls for all salt used in agriculture, food processing, catering, and households to be iodized. Other strategies include water fortification, supplementation, and education. When USI effectiveness and sustainability are undermined by losses throughout the supply chain, inadequate monitoring, and/or insufficient public awareness, complementary strategies, such as supplementation for pregnant women, are necessary. Population sensitization to the use of iodized salt is necessary in settings where non-iodized salt is available. Despite efforts to control iodine deficiency, its prevalence in Sub-Saharan Africa remains elevated.",
+  "oa_url": "https://doi.org/10.26596/wn.2026174139-153",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.26596/wn.2026174139-153"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "iodine deficiency",
+   "sub-Saharan Africa",
+   "universal salt iodization",
+   "iodized salt",
+   "goiter",
+   "goitrogenic foods",
+   "bitter cassava",
+   "hypothyroidism"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai",
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7255372482",
+  "doi": "10.1371/journal.pone.0361541",
+  "title": "Evaluating an open-source R programming training program for agricultural researchers in Ethiopia",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "PLoS ONE",
+  "issn": "19326203",
+  "publisher": "Public Library of Science",
+  "authors": [
+   "Aemiro Bezabih Woldeyohannes"
+  ],
+  "abstract": "Open-source software such as R is increasingly important for global knowledge production, yet researchers in low- and middle-income countries (LMICs) often face infrastructural barriers and limited context-specific training. This study evaluates an intensive R programming initiative delivered to 255 agricultural researchers and university instructors in Ethiopia across 11 workshops (2022–2024) using a mixed-methods design integrating qualitative co-occurrence network and post-workshop survey analyses. Qualitative co-occurrence mapping identified an infrastructure-pedagogy gap in which perceived pedagogical utility co-occurred with power instability and connectivity volatility. Quantitatively, survey respondents (n = 201; 79% response rate) reported high overall satisfaction (Median = 4.0; IQR = 1.0). Exploratory factor analysis and parallel analysis supported a three-factor solution explaining 61.0% of cumulative variance: Perceived Technical Proficiency (MR1: SS = 1.81, 22.7%), Instructional Delivery (MR2: SS = 1.68, 21.0%), and Perceived Outcomes and Application (MR3: SS = 1.39, 17.4%). Non-parametric tests indicated no statistically significant differences across gender or institutional affiliation (Mann–Whitney U) or across education levels (Kruskal–Wallis H), whereas prior R programming experience was associated with higher perceived proficiency and satisfaction (Mann–Whitney U, d = −0.63). Integrating these strands showed that qualitative pacing, syntax, and infrastructure challenges contextualized quantitative subgroup disparities and floor/ceiling patterns. Because self-reported survey data lacked pre–post assessments, objective performance or a control group, these findings reflect perceived utility and satisfaction rather than verified skill acquisition. Informed by both strands, future initiatives should adopt a Three-Tiered Scaffolding Framework combining skill-differentiated learning tracks, sustained follow-up, and offline-compatible resources to support long-term technical autonomy.",
+  "oa_url": "https://doi.org/10.1371/journal.pone.0361541",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1371/journal.pone.0361541"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "open source software",
+   "agricultural scientists",
+   "low- and middle-income countries",
+   "research infrastructure",
+   "power instability",
+   "internet access",
+   "training satisfaction",
+   "Ethiopia"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 30
+ },
+ {
+  "id": "W7255403036",
+  "doi": "10.18203/2394-6040.ijcmph20265025",
+  "title": "Assessment of socio-demographic determinants of health in rural areas: a field study across 33 villages of Aligarh district, Uttar Pradesh",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Sada Akhtar",
+   "Parvez Khan",
+   "Radhey S. Verma",
+   "M. Zahid Ansari",
+   "Abdul Raheem",
+   "Farha Ahmad"
+  ],
+  "abstract": "Background: Socio-demographic factors such as caste, education, occupation, diet, and addiction play a decisive role in shaping health outcomes and healthcare utilization. In India, scheduled castes continue to experience structural disadvantages that adversely affect their health status, particularly in rural settings. These inequalities are strongly explained by the framework of social determinants of health. Methods: A community-based cross-sectional, survey-based study was conducted through health camps organized in 33 villages of Aligarh district from 05 November 2018 to 25 October 2025 by Regional Research Institute of Unani Medicine (RRIUM). Data were collected from 60,553 individuals using a pre-designed structured questionnaire. Variables included age, gender, caste, marital status, education, temperament, dietary habits, addiction, religion, and occupation and analyzed using descriptive statistics and presented as frequencies and percentages, in accordance with standard epidemiological methods. Results: The majority of participants belonged to the economically productive age group and were married. Educational attainment was generally low, with a substantial proportion being illiterate or educated only up to primary levels. Most participants were engaged in unskilled or agriculture-related occupations. A high prevalence of addictions, particularly tobacco use, was observed, reflecting known patterns among socioeconomically disadvantaged groups. Dietary diversity was limited, potentially increasing vulnerability to nutritional deficiencies and chronic diseases. Conclusions: The study reveals significant socio-demographic and health-related vulnerabilities among the scheduled caste population of rural Aligarh district. Addressing social determinants such as education, occupation, diet, and addiction is essential for reducing health inequities and improving overall community health outcomes.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265025",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265025"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "social determinants of health",
+   "Scheduled Castes",
+   "rural health",
+   "Aligarh district",
+   "Uttar Pradesh",
+   "tobacco use",
+   "addiction",
+   "dietary diversity"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender",
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 29
+ },
+ {
+  "id": "W7255372425",
+  "doi": "10.1002/nop2.71153",
+  "title": "Developing a Conceptual Framework for Person‐Centred Family Planning Services Using mHealth Applications",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Nursing Open",
+  "issn": "20541058",
+  "publisher": "Wiley",
+  "authors": [
+   "Love Bukola Ayamolowo",
+   "Nadine N. Rall",
+   "Sindiwe James"
+  ],
+  "abstract": "AIM: To develop a conceptual framework for strengthening person-centred family planning (FP) services through mobile health (mHealth) applications in rural southwestern Nigeria. DESIGN: Concurrent mixed-methods design. METHODS: Quantitative data were obtained from 388 postpartum women and men using a questionnaire, while qualitative data were through semi-structured interviews with 14 midwives as part of the parent mixed-methods study. Findings from the parent study were reviewed, extracted, compared and triangulated, then grouped into concepts and synthesised into themes. These concepts and relationships were organised into six practice-oriented elements: agent, recipient, context, procedure, dynamics and terminus to develop the conceptual framework. RESULTS: Five interrelated themes were synthesised from the parent mixed-methods findings: individual and behavioural factors, provider-related factors, health system factors, mHealth readiness and implementation support. Individual and behavioural factors encompassed knowledge, misconceptions, sociocultural influences, partner involvement in FP. Provider-related factors included provider competence, communication, counselling and attitudes. Health system factors comprised infrastructure, resources, staffing, commodities, leadership and policy support. mHealth readiness encompassed digital literacy, mobile-phone access, infrastructure, acceptability and stakeholder readiness. Implementation support included supportive policies, stakeholder collaboration, resource mobilisation and community participation. These findings informed the conceptual framework, with person-centred care conceptualised as the foundation and mHealth as a complementary strategy for strengthening FP service delivery. CONCLUSION: This study contributes to implementation science by developing a context-specific, theory-informed conceptual framework for strengthening person-centred FP through digitally enabled healthcare delivery. The framework provides a basis for integrating mHealth into primary healthcare systems and offers policy-relevant guidance for improving FP services in rural settings. Future research should assess its feasibility, acceptability, implementation and effectiveness. IMPLICATIONS FOR NURSING PRACTICE: The framework offers guidance for integrating mHealth into person-centred FP practice. Its application requires provider training and digital competency, supportive supervision, reliable infrastructure and contraceptive commodity availability. PATIENT OR PUBLIC CONTRIBUTION: Postpartum women and men contributed quantitative data on factors influencing FP and mHealth use, while midwives provided qualitative perspectives on service delivery, barriers and opportunities for mHealth integration. These perspectives informed framework development.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nop2.71153",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nop2.71153",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nop2.71153",
+   "https://doi.org/10.1002/nop2.71153"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "person-centred care",
+   "family planning services",
+   "mobile health apps",
+   "postpartum women",
+   "midwives",
+   "contraceptive counseling",
+   "digital literacy",
+   "health system factors"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 26
+ },
+ {
+  "id": "W7255409767",
+  "doi": "10.3390/jtaer0004384039",
+  "title": "Research on the Effects of Agricultural E-Commerce on the Interests of Stakeholders in the Industrial Chain",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Journal of theoretical and applied electronic commerce research",
+  "issn": "07181876",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Lijie WANG",
+   "Yafen Hu",
+   "笑宇 高",
+   "Jianjun Lu"
+  ],
+  "abstract": "Agricultural e-commerce has emerged as a critical catalyst for rural economic development, though a persistent paradox remains regarding how digital commercialization redistributes value among stakeholders within the agricultural supply chain. This study addresses this gap from an intermediary perspective by developing a theoretical framework to evaluate the impact of agricultural e-commerce on stakeholder interests. We empirically validate this model using Chinese provincial panel data. The findings reveal a nuanced dual effect. First, agricultural e-commerce enhances producer profits, intermediary profits, and overall agricultural industry chain surplus. The brand of special agricultural product advantage zones has enhanced the positive impact of agricultural e-commerce on producer profits. Second, an inverted U-shaped relationship exists between agricultural e-commerce and the share of producer profits, indicating that the producer surplus share initially increases and subsequently declines, whereas the moderating effects of Geographical Indication agricultural products, green-certified agricultural products and specialty agricultural product advantage zones alleviate this inverted U-shaped curvature. This study offers a novel empirical perspective on the value distribution paradox in digital agriculture. Furthermore, our findings suggest that leveraging e-commerce for regional development and rural revitalization requires policy interventions that foster e-commerce market competition and cultivate robust regional brands to optimize the equitable gains of the digital economy.",
+  "oa_url": "https://doi.org/10.3390/jtaer0004384039",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/jtaer0004384039"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "agricultural e-commerce",
+   "agricultural supply chain",
+   "manufacturer profit",
+   "inverted U-shaped relationship",
+   "rural revitalization",
+   "regional brands",
+   "digital agriculture"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 24
+ },
+ {
+  "id": "W7255367409",
+  "doi": "10.18203/2394-6040.ijcmph20265021",
+  "title": "Gendered nutrition practices and anaemia during pregnancy among rural women in Tamil Nadu, India",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Kavitha Vadamalraj",
+   "Girijakumari Sarangapani"
+  ],
+  "abstract": "Background: Anaemia during pregnancy remains a major public health challenge in rural India despite ongoing nutrition and antenatal care programmes. Beyond biomedical causes, social and gender-related determinants influencing maternal nutrition require greater attention. This study assessed awareness, causes, gendered household dynamics, and their association with anaemia among pregnant women in rural Tamil Nadu. Methods: A cross-sectional analytical study was conducted among 300 pregnant women attending three rural Primary Health Centres in Coimbatore district. Data were collected using a pre-tested structured questionnaire covering socio-demographic characteristics, anaemia awareness, nutrition practices, counselling exposure, and gender-related decision-making factors. Haemoglobin values from antenatal records were classified per WHO criteria. Multivariate logistic regression identified determinants of anaemia. Results: Among anaemic women, 98.5% of cases were attributable to nutritional causes, while non-nutritional causes accounted for only 1.5%. Although 98% had heard of anaemia, knowledge of maternal (54.3%) and fetal (52%) consequences was limited. Over half (57.6%) reported eating last, and only 29% had autonomy in food purchase decisions; 69.3% lacked financial control. Anaemia was significantly associated with low maternal education (AOR=2.10), low awareness (AOR=2.45), lack of nutrition counselling (AOR=1.92), limited decision-making power (AOR=2.78), and low household income (AOR=3.05) (p<0.05). Biological and antenatal care–related factors were not significant. Conclusions: Anaemia in rural Tamil Nadu is predominantly nutritional but strongly shaped by social and gender-related determinants. Gender-sensitive, family-centred interventions and strengthened behaviour-focused antenatal counselling are essential to improve maternal nutrition and reduce anaemia.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265021",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265021"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "maternal nutrition",
+   "rural women",
+   "dietary decision-making",
+   "nutrition counseling",
+   "maternal education",
+   "household income",
+   "gender-sensitive interventions",
+   "Tamil Nadu"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7255371785",
+  "doi": "10.18203/2394-6040.ijcmph20265101",
+  "title": "Mental health of LGBTQ individuals in India: a socio-structural analysis of inequities and barriers",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Anjali Sancha",
+   "Yangchen Dolma"
+  ],
+  "abstract": "LGBTQ individuals in India experience stigma, discrimination, and social marginalisation despite legal changes including the 2018 decriminalisation of consensual same-sex partnership and the 2014 acknowledgement of transgender people as a third gender. The Transgender Person (Protection of Rights) Act’s proposed 2026 changes, which would change self- perceived gender identity clauses and create new certification standards, prompted much debate on top of existing difficulties. These gaps limit their access to culturally appropriate mental health treatment and increase their risk of poor mental health. This narrative review examined the prevalence and trends of mental health issues and the effects of stigma, discrimination, social exclusion, and barriers to healthcare on psychological well- being in LGBTQ people in India. Keywords such as LGBTQ populations, mental health outcomes, and India were searched in PubMed/MEDLINE, Scopus, Web of Science, and Google Scholar. Research shows that LGBTQ people in India experience greater rates of psychological distress, depression, anxiety, and suicidal thoughts, self-harm, and substance addiction than the overall population. Social acceptability, anti-discrimination safeguards and fair healthcare remain unequal despite LGBTQ rights legislation advancements. Transgender women and gay men are better studied than lesbians and bisexuals. Most studies focus on males who have sex with men and transgender women, although lesbian, bisexual, transmasculine, intersex, adolescent and rural LGBTQ communities are understudied. Anti- discrimination laws, inclusive mental health policies, culturally competent gender-inclusive healthcare services, family and community support programs and more research on underrepresented populations are needed to overcome these gaps.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265101",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265101"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "LGBTQ mental health",
+   "India",
+   "stigma",
+   "discrimination",
+   "social marginalization",
+   "transgender rights",
+   "barriers to care",
+   "psychological distress"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7160661982",
+  "doi": "10.1016/j.agsy.2026.105125",
+  "title": "Scaling data crowdsourcing for food system intelligence: A decade of learning and progressive adaptation",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Agricultural Systems",
+  "issn": "0308521X",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Julius B. Adewopo",
+   "Rhys Manners",
+   "Jacob van Etten",
+   "Bo Pieter Johannes Andrée"
+  ],
+  "abstract": "",
+  "oa_url": "https://doi.org/10.2139/ssrn.6736041",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.2139/ssrn.6736041"
+  ],
+  "oa_status": "green",
+  "cited_by": 0,
+  "keywords": [
+   "crowdsourcing",
+   "participatory sensing",
+   "data equity",
+   "data quality",
+   "data governance",
+   "scaling framework"
+  ],
+  "topics": [
+   "Adopsi teknologi & pertanian digital"
+  ],
+  "priority_journal": true,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7167928978",
+  "doi": "10.1016/j.cities.2026.107999",
+  "title": "There is a human face behind the numbers",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Cities",
+  "issn": "02642751",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Nicole Paganini",
+   "Alexander Mewes",
+   "Nomonde Buthelezi",
+   "Sanelisiwe Nyaba",
+   "Gareth Haysom",
+   "Thembeka Sikobi",
+   "Jes Weigelt"
+  ],
+  "abstract": "This paper examines persistent household food insecurity in Cape Town, South Africa, in the context of overlapping crises. Drawing on two rounds of household survey data collected in 2023 and 2024 across six low-income communities, the study finds consistently high levels of food insecurity, affecting 87% of surveyed households in 2023 and 86% in 2024. Employment, household composition, household size, gender-based violence, and the use of community kitchens were significantly associated with moderate or severe food insecurity. The study applies a data feminist framework to examine how these statistical patterns are experienced and interpreted within the communities in which the research took place. Locally recruited enumerators, community researchers, and residents participated in collective processes of data interpretation, complemented by Theatre of the Oppressed as a participatory and embodied research method. These processes brought attention to dimensions of food insecurity that are difficult to capture through household indicators, including shame, violence, gendered care responsibilities, precarious food-related labour, and collective strategies for securing food. The paper contributes to debates on feminist knowledge production and urban food insecurity by demonstrating how quantitative, participatory, and embodied forms of inquiry can produce a more situated understanding of hunger and structural vulnerability. It argues that data feminist practice depends on how data are produced, interpreted, and given meaning, and on whose knowledge is recognised within these processes.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264275126012321/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264275126012321/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0264275126012321/pdf",
+   "https://doi.org/10.1016/j.cities.2026.107999",
+   "https://doi.org/10.2139/ssrn.7096052"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "household food insecurity",
+   "low-income communities",
+   "Cape Town",
+   "data feminism",
+   "Theatre of the Oppressed",
+   "female-headed households",
+   "precarious employment",
+   "household size"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 22
+ },
+ {
+  "id": "W7255407843",
+  "doi": "10.1016/j.nxnano.2026.101029",
+  "title": "Microwave-assisted synthesis and response surface optimization of oil palm empty fruit bunch-derived N-doped carbon quantum dots for Cr³⁺ fluorescence sensing",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Next Nanotechnology",
+  "issn": "29498295",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Muhammad Hasan",
+   "Basuki Wirjosentono",
+   "Mochamad Chalid",
+   "Yenny Meliana",
+   "Ishak Bin Ahmad",
+   "Muhammad Nazar",
+   "Nadiatul Firda",
+   "Arlina Prima Putri",
+   "Tamrin Tamrin"
+  ],
+  "abstract": "Study investigates the microwave-assisted synthesis of nitrogen-doped carbon quantum dots (N-CQDs) derived from oil palm empty fruit bunch (EFB) using L -aspartic acid as a nitrogen precursor. A Box–Behnken design coupled with response surface methodology (RSM) was employed to evaluate the effects of precursor concentration, microwave irradiation time, and nominal microwave power on six physicochemical responses. Among these responses, quantum yield (QY) and photoluminescence (PL) intensity exhibited statistically significant regression models and were selected for numerical optimization. The N-CQDs prepared under the selected synthesis conditions (0.278 g/100 mL L -aspartic acid, 7.97 min cumulative microwave irradiation, and 200 W) exhibited a QY of 16.51%, excitation-dependent photoluminescence, and a mean particle diameter of 5.06 ± 1.69 nm. Spectroscopic characterization indicated the presence of oxygen- and nitrogen-containing chemical functionalities. The resulting N-CQD dispersion exhibited preferential fluorescence quenching toward Cr³⁺ among the investigated metal ions under the tested conditions. Concentration-dependent fluorescence attenuation was observed over the Cr³⁺ concentration range of 5–100 ppm, with an apparent Stern–Volmer constant of 5.72 × 10⁻³ ppm⁻¹. Preliminary recovery experiments in spiked tap and river water samples yielded recoveries of 93.4–103.7%. These findings demonstrate the feasibility of integrating agricultural waste valorization, rapid microwave-assisted synthesis, and statistical evaluation of synthesis parameters to develop fluorescent carbonaceous materials for Cr³⁺ sensing. Further analytical validation is required to establish their applicability at environmentally relevant concentrations.",
+  "oa_url": "https://doi.org/10.1016/j.nxnano.2026.101029",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1016/j.nxnano.2026.101029"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "nitrogen-doped carbon dots",
+   "empty fruit bunch",
+   "microwave-assisted synthesis",
+   "L-aspartic acid",
+   "fluorescence quenching",
+   "Stern-Volmer constant",
+   "Box-Behnken design",
+   "response surface methodology"
+  ],
+  "topics": [
+   "Kelapa sawit"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 19
+ },
+ {
+  "id": "W7255384041",
+  "doi": "10.1111/nrm.70052",
+  "title": "The Impact of Climate Variation on the Transmission Dynamics of Wheat Yellow Rust With Farming Awareness: A Mathematical Modeling Approach",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Natural Resource Modeling",
+  "issn": "08908575",
+  "publisher": "Wiley",
+  "authors": [
+   "Abayneh Kebede Fantaye",
+   "Mohammed Yiha Dawed",
+   "Kassahun Getnet Mekonen"
+  ],
+  "abstract": "Wheat is essential to the world's food security, but its cultivation is seriously threatened by wheat yellow rust (WYR), a biotrophic fungal infection. The frequency and severity of WYR can be affected by climate fluctuations, and farmer knowledge is needed for putting sustainable disease prevention methods into practice. This study presents a non‐autonomous mathematical model for studying the impact of climate variability on the dynamics of WYR, which incorporates farmer awareness. After formulating the mathematical model, we began analyzing its qualitative aspects including the numerical simulation. Seasonal factors are thought to reflect long‐term climatic changes. The threshold value (the basic reproduction number), influences the behavior of the model equilibria in extinction as well as uniform persistence. The global asymptotic stability of the WYR‐free periodic solution is maintained when a basic reproduction number is lower than unity. The WYR spreads uniformly when the basic reproduction number is more than one, and the model has at least one positive periodic solution. The model's parameters are fitted using actual data from Melga Woreda in Sidama Regional State, Ethiopia, using the least squares method. Numerical simulations using the MATLAB solver ode45 were used to validate the analytical results using the predicted model parameters. Our study's main conclusion is that the WYR disease may be eradicated from wheat fields by using both preventative fungicides properly.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nrm.70052",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nrm.70052",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nrm.70052",
+   "https://doi.org/10.1111/nrm.70052"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "Puccinia striiformis f. sp. tritici",
+   "climate variability",
+   "farmer awareness",
+   "disease transmission dynamics",
+   "basic reproduction number",
+   "periodic solutions",
+   "global asymptotic stability",
+   "disease-free equilibrium"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 18
+ },
+ {
+  "id": "W7255368085",
+  "doi": "10.18203/2394-6040.ijcmph20265078",
+  "title": "Safe streets, young minds: assessing road safety knowledge, attitudes and practices among adolescents in Dehradun district",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Kajal",
+   "Neha Verma"
+  ],
+  "abstract": "Background: Road traffic accident (RTAs) is a major public health problem. Every hour of every day, forty adolescents die as a result of road traffic crashes. The objective of the study was to determine the level of knowledge, attitude and practice of road safety among school going adolescents and to assess the determinants and behavioural patterns that affect road safety compliance among adolescents. Methods: This was a cross-sectional study conducted among 105 adolescents using structured and pretested questionnaire. Simple random sampling technique was applied to government and private schools from urban and rural area of selected block. Data analysis was done using chi-square test and descriptive statistics. Results: Approximately 95.2% of participants were categorized as knowledgeable (Mean=0.95±0.21), 41% of participants with a \"poor\" attitude score (Mean=0.59±0.49) and (52.4%) falls into the \"poor\" practice category (Mean=0.47±0.50). Conclusions: Enhance road safety education, enforce strict regulations, deploy targeted behavior-change campaigns, engage parent-community networks, reshape risk perceptions, design gender-specific interventions, and institutionalize longitudinal research to protect adolescent drivers and pedestrians.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265078",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265078"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "road safety",
+   "adolescents",
+   "traffic accidents",
+   "road safety knowledge",
+   "road safety attitudes",
+   "road safety practices",
+   "school-age adolescents",
+   "Dehradun district"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7255430866",
+  "doi": "10.18203/2394-6040.ijcmph20265042",
+  "title": "Prevalence of depression among elderly in Pali village, Haryana: a cross-sectional study",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Khushboo Nassa",
+   "Pooja Goyal",
+   "Anshuman Bhatt",
+   "Sruthi M. Vijayan",
+   "Himanshu Shekhar",
+   "Risa Vernette Nengminza Sangma",
+   "Suman Raushan"
+  ],
+  "abstract": "Background: Depression in the geriatric population remains an under-recognized and insufficiently addressed public health concern. Older adults are especially vulnerable, as they face a combination of physical ailments and psychological challenges. Methods: A cross-sectional study was conducted to determine the prevalence of depression among elderly in the Pali village of Haryana. A semi-structured and pretested schedule was used to collect information on socio-demographic variables like age, gender, education, religion, occupation, socioeconomic status, marital status and type of family from 387 participants. Patient Health Questionnaire–9 (PHQ-9) was used to assesses degree of depression severity among rural elderly. Analysis was done using SPSS Vs 25. Results: The prevalence of depression among elderly was found to be 54%. Sociodemographic characteristics such as age, education and socioeconomic status were found to be significantly associated with depression. Variables such as age and type of family emerged as significant independent predictors of depression in logistic regression analysis. 45.7% had minimal depression, 34.4% had mild depression while severe depression was present only in 1.8% of the participants. Conclusions: High burden of depression among the elderly underscores the need for targeted mental health interventions and community-based support in rural settings.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265042",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265042"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "depression",
+   "older adults",
+   "prevalence",
+   "rural elderly",
+   "sociodemographic risk factors",
+   "family structure",
+   "socioeconomic status",
+   "depression severity"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 17
+ },
+ {
+  "id": "W7255401312",
+  "doi": "10.26596/wn.2026174168-183",
+  "title": "Potassium-enriched salt substitutes and universal salt iodisation: evidence, safeguards, and conditions for responsible introduction",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "World Nutrition",
+  "issn": "20419775",
+  "publisher": "World Public Health Nutrition Association",
+  "authors": [
+   "Sankar Rajan"
+  ],
+  "abstract": "Introduction Lower-sodium salt substitutes (LSSs), in which potassium chloride replaces part of the sodium chloride, are conditionally recommended by WHO for adults who use table salt. Many countries that could benefit most also rely on universal salt iodisation (USI) to prevent iodine deficiency. This review asks under what conditions LSSs can be introduced without compromising iodine nutrition. Methods This narrative review synthesises WHO guidance, systematic reviews, randomised trials, modelling studies, implementation research, and policy documents identified through PubMed, Google Scholar, the Cochrane Library, WHO IRIS, and organisational websites to November 2026, with illustrative calculations of achievable sodium reduction. Results LSSs Meta-analyses show blood pressure reductions of about 4.8/2.4 mmHg. In 20,995 high-risk rural Chinese adults, LSSs reduced stroke (rate ratio 0.86), major cardiovascular events and mortality. Modelling suggests large potential benefits where discretionary salt dominates sodium intake, but evidence on mortality (outside of China), real-world uptake, and affordability remains limited. Illustrative scenarios give population sodium reductions from about 16% under trial-like uptake to below 3% at current market penetration. Just under half of LSSs available globally are iodised. Potential pathways of harm to iodine nutrition include non-iodised products (which could reduce iodine intakes), uncertain iodine stability in LSSs, and gaps in standards and monitoring. LSSs have not yet been shown to reduce population iodine status, but no salt substitute trial has measured this. Conclusions LSSs can complement, but not replace, a comprehensive sodium reduction policy. In countries with USI, all LSSs should be iodised to national standards, with iodine content specified for the finished blend. Introduction should be phased, piloted under real market conditions, and accompanied by integrated monitoring of sodium, potassium and iodine status, including in women of reproductive age, so that neither cardiovascular prevention nor iodine nutrition is pursued at the expense of the other.",
+  "oa_url": "https://doi.org/10.26596/wn.2026174168-183",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.26596/wn.2026174168-183"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 1,
+  "keywords": [
+   "potassium chloride",
+   "iodine deficiency",
+   "sodium reduction",
+   "blood pressure",
+   "stroke prevention",
+   "cardiovascular disease",
+   "iodine stability",
+   "iodized salt"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255384230",
+  "doi": "10.18203/2394-6040.ijcmph20265058",
+  "title": "Urban–rural differentials and temporal change in overweight/obesity and raised blood glucose among adults in India: a comparative analysis of NFHS-5 and NFHS-6 fact sheet indicators",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Jiban Jyoti Sahoo"
+  ],
+  "abstract": "Background: Overweight/obesity and raised blood glucose are major drivers of cardiometabolic disease, including metabolic dysfunction-associated steatotic liver disease (MASLD), and their burden is rising in India. The National Family Health Survey, sixth round (NFHS-6), released provisional fact sheets in May 2026. Among the sources identified, we did not find a published comparison of NFHS-5 and NFHS-6 national indicators that examined overweight/obesity, raised blood glucose, and underweight together by sex and residence. This analysis was conducted to describe temporal change and urban–rural differences in these indicators among adults in India. Methods: This secondary analysis used publicly available aggregate indicators from the India Key Indicators of the NFHS-6 (2023–24) and NFHS-5 (2019–21) fact sheets. Indicators were overweight/obesity (BMI ≥25.0 kg/m²) and underweight (BMI <18.5 kg/m²) among adults aged 15–49 years, and raised random blood glucose (>140 mg/dl or on medication) among adults aged 15 years and above. Elevated blood pressure among adults aged 15 years and above was included as a contrast indicator. Absolute and relative changes, urban–rural differences and urban–rural ratios were calculated. Ninety-five percent confidence intervals for NFHS-6 estimates were derived from published relative standard errors. Results: Overweight/obesity increased from 24.0% to 30.7% among women and from 22.9% to 27.3% among men. Raised blood glucose increased from 13.5% to 17.8% among women and from 15.6% to 20.9% among men. In NFHS-6, urban prevalence of overweight/obesity was 42.8% among women and 36.3% among men, compared with 25.5% and 23.0% in rural areas. Underweight also increased (women 18.7% to 19.7%; men 16.2% to 19.7%), whereas elevated blood pressure declined in both sexes. Conclusions: Between NFHS-5 and NFHS-6, overweight/obesity and raised blood glucose increased in both sexes, with higher urban prevalence, while underweight persisted at nearly one in five adults. Findings are descriptive and based on provisional aggregate data.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265058",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265058"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "overweight",
+   "obesity",
+   "underweight",
+   "urban-rural differences",
+   "temporal trends",
+   "sex differences",
+   "elevated blood pressure",
+   "cardiometabolic disease"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255394237",
+  "doi": "10.18203/2394-6040.ijcmph20265039",
+  "title": "Impact of conditional cash transfers on institutional delivery: evidence from the Janani Suraksha yojana in Haryana",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Sahil Sahil"
+  ],
+  "abstract": "Background This study examines the impact of the Janani Suraksha Yojana (JSY), a flagship conditional cash transfer program for institutional delivery, on the choice of birth facility among eligible women in Haryana, one of India's “high-performing states.” Methods: A difference-in-differences (DID) analysis was conducted across three phases (3 to 5) of the National Family Health Survey (NFHS), with a sample of 11529 births spanning 2005-06, 2015-16 and 2019-21. Robustness checks included linear probability and probit models, omission of covariates, scale change (log-odds), correction for misclassification bias by child’s month, Oster’s selection on unobservables (Oster δ=4.76) and entropy balancing. Results: After adjusting for the covariates, the results show a significant difference of 16.5 percentage points (95% CI: 10.2-22.8) between eligible and non-eligible women in the institutional delivery rates. The effect, however, was smaller with the entropy-balanced estimate (9.7 points), indicating that the improvement was restricted to better-off and urban-eligible women, thereby demonstrating ceiling-compression problems. The impact of the policy gradually improved, with more positive effect scores rising, from 14.5 points in the immediate post-program phase to 19.2 points in later phases. Conclusions: The JSY has increased institutional delivery in Haryana, but its benefits have not been equally effective in reaching all women, with benefits concentrated among better-off urban women. Strategies to implement should focus on structural barriers that hinder marginalised rural populations from accessing universal health services, thereby improving fairness.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265039",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265039"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "Janani Suraksha Yojana",
+   "conditional cash transfers",
+   "institutional delivery",
+   "maternal health policy",
+   "ceiling effect",
+   "selection on unobservables",
+   "entropy balancing",
+   "urban-rural differences"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255412714",
+  "doi": "10.26596/wn.202617447-57",
+  "title": "Exploring barriers and opportunities for promoting animal source foods consumption: Evidence from formative research in Nkayi district, Zimbabwe",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "World Nutrition",
+  "issn": "20419775",
+  "publisher": "World Public Health Nutrition Association",
+  "authors": [
+   "A. Ndlovu",
+   "Tonderayi Mathew Matsungo",
+   "Prosper Chopera",
+   "Simbarashe Sibanda",
+   "Pamela Munjoma",
+   "Nobuhle Sharon Lungu"
+  ],
+  "abstract": "Background: Animal-source foods (ASFs) are valuable for maternal and child nutrition, yet consumption remains low in many rural communities because of economic, cultural, and seasonal barriers. Objective of the study: This formative study in Nkayi District, specifically Ward 18 and 20, explored knowledge, perceptions, and practices related to ASF consumption and provided evidence to inform a Social and Behaviour Change Communication (SBCC) intervention. Methods: The qualitative study used three focus group discussions, seven key informant interviews, market surveys in three business centres and a stakeholder workshop to co-design a nutrition-sensitive intervention. Participants included 24 caregivers of children aged 6–23 months, 10 small livestock farmers and 25 district stakeholders from government departments and development partners. The researcher and an assistant transcribed detailed discussion and interview notes and independently coded them. The researcher and an assistant resolved coding differences by consensus, and participant quotations supported the thematic analysis. The Medical Research Council of Zimbabwe granted ethical approval (MRCZ/A/3259). Results: Poultry, eggs, goat meat, and cow’s milk were the most commonly produced and consumed ASFs. However, affordability, seasonal variability, and cultural beliefs constrained access and utilisation. Children aged 6-23 months were frequently excluded from egg consumption because of beliefs linking eggs to traditional healing and/or taboos. Likewise, women also faced restrictions during pregnancy related to these taboos. Weak communication channels limited the reach of nutrition education, although Care Groups and volunteers played an important role in promoting ASF alongside water, sanitation and hygiene (WASH) practices. Conclusions: Poultry, eggs, goat meat and cow’s milk were commonly consumed in Nkayi District, but cost, seasonality, cultural beliefs, food taboos and limited access to nutrition information constrained consumption among young children and women. A context-specific SBCC intervention could address cultural and economic barriers through local Care Groups and community volunteers and promote greater consumption of affordable, locally available ASFs.",
+  "oa_url": "https://doi.org/10.26596/wn.202617447-57",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.26596/wn.202617447-57"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "animal source foods",
+   "maternal and child nutrition",
+   "social and behavior change communication",
+   "food taboos",
+   "cultural beliefs",
+   "affordability",
+   "seasonal variation",
+   "nutrition education"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255417791",
+  "doi": "10.18203/2394-6040.ijcmph20265063",
+  "title": "Utilization of Anganwadi services among pregnant women and lactating mothers: a cross-sectional study at a rural field practice area of a government medical college in Maharashtra, India",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Siddiqui Sadiya Ahmed Ali",
+   "Arvind V. Gaikwad",
+   "Smita P. Andurkar",
+   "Gautam B. Sawase",
+   "Chavan Prerna Shyam"
+  ],
+  "abstract": "Background: Integrated Child Development Services (ICDS) Scheme promotes maternal and child health by delivering key services through Anganwadi Centres (AWCs), including supplementary nutrition, immunization, health check‑ups, medical referral services, nutrition and health education and non-formal education. This study aims to assess the utilization of Anganwadi services among pregnant women and lactating mothers in rural area and reasons for non-utilization of Anganwadi services. Methods: A community based cross-sectional study was conducted from April 2024 to September 2024 in Paithan taluka of Aurangabad district in Maharashtra, India. This study included all married pregnant women and lactating mothers (up to 6 months after delivery) residing in areas covered by 7 AWCs present in rural field practice area (Sample Size=200 based on Census method). House to house visits, face to face interviews were conducted using structured, pre-tested and validated questionnaire with consent. Results: Overall, 63.89% of pregnant women and 61.95% of lactating mothers utilized at least one AWC service, whereas 36.11% of pregnant women and 38.05% of lactating mothers did not utilize any services. Awareness regarding Anganwadi services, home visits by Anganwadi Workers (AWWs), and shorter distance between the participant’s residence and the AWC were significantly associated with higher utilization of services. Conclusions: Although the majority of pregnant women and lactating mothers utilized at least one Anganwadi service, non-utilization remains substantial. Strengthening community awareness, ensuring regular home visits, and improving accessibility to AWCs may enhance utilization of ICDS services.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265063",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265063"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "Integrated Child Development Services",
+   "service utilization",
+   "pregnant women",
+   "lactating women",
+   "maternal and child health",
+   "Anganwadi workers",
+   "home visits",
+   "access to services"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255433384",
+  "doi": "10.66344/jpad.v36i4.3550",
+  "title": "Frequency of Anxiety and Depression and Associated Sociodemographic Factors in Patients with Melasma: A Cross-Sectional Study",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Journal of Pakistan Association of Dermatologists",
+  "issn": "15609014",
+  "publisher": "Pakistan Association of Dermatologists",
+  "authors": [
+   "Muhammad Anas Waheed Jami Dr. Zala Ejaz",
+   "Naeem Raza",
+   "Hina Kazim",
+   "Tooba Qaiser",
+   "Hina Kanwal",
+   "Natasha Mahsud"
+  ],
+  "abstract": "Background Melasma is a chronic, relapsing facial hypermelanosis that can impair psychological wellbeing. Pakistani data on anxiety and depression in affected patients remain limited. Objective To determine the frequency of anxiety and depression in patients with melasma and to identify associated sociodemographic factors. Methods Two hundred consecutive patients aged 18-50 years with melasma were enrolled after ethical approval and written informed consent. Severity was graded with the modified Melasma Area and Severity Index (mMASI). Anxiety and depression were screened with the Hospital Anxiety and Depression Scale (HADS); a subscale score of ≥11 defined a case. Associations were tested with the chi-square or Fisher exact test and expressed as unadjusted odds ratios (OR) with 95% confidence intervals (CI); P≤0.05 was considered significant. Results Mean age was 33.8±10.6 years, 164 (82.0%) were women and mean mMASI was 15.3±5.7. Anxiety was present in 38 patients (19.0%; 95% CI 14.2-25.0%) and depression in 23 (11.5%; 95% CI 7.8-16.7%). Both were more frequent in men than in women (anxiety 47.2% vs. 12.8%, OR 6.09, 95% CI 2.74-13.54; depression 33.3% vs. 6.7%, OR 6.95, 95% CI 2.76-17.53) and in graduates, professionals and patients of high socioeconomic status (all p < 0.001). Depression was also associated with rural residence (OR 12.16, 95% CI 4.58-32.27) and marital status (P=0.005). Conclusion About one in five patients with melasma screened positive for anxiety and one in nine for depression. Male sex, higher education, professional occupation and higher socioeconomic status identified subgroups with a greater psychological burden. Routine screening for anxiety and depression in melasma clinics is recommended.",
+  "oa_url": "https://doi.org/10.66344/jpad.v36i4.3550",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.66344/jpad.v36i4.3550"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "melasma",
+   "anxiety",
+   "depression",
+   "sociodemographic factors",
+   "psychological burden",
+   "sex differences",
+   "socioeconomic status",
+   "rural residence"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 15
+ },
+ {
+  "id": "W7255408771",
+  "doi": "10.1080/23322039.2026.2773138",
+  "title": "Green global value chains and structural transformation in Sub-Saharan Africa: the moderating role of political stability",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Cogent Economics & Finance",
+  "issn": "23322039",
+  "publisher": "Cogent OA",
+  "authors": [
+   "Louis-Joël Basneouinde Diendéré",
+   "François Pazisnewende Kaboré"
+  ],
+  "abstract": "This article examines how political stability shapes the relationship between participation in global green value chains (GGVCs) and structural transformation in sub-Saharan Africa. Participation in GGVCs is measured by the share of trade in biodiversity-based (BioTrade) products in total trade. The analysis asks whether participation in GGVCs fosters structural transformation, whether political stability amplifies this effect, and whether this moderation is non-linear. Using panel data from 46 countries over the period 2010–2023, the study employs the Driscoll and Kraay estimation method to address heteroskedasticity, serial correlation and cross-sectional dependence. The results indicate that participation in GGVCs has a positive and significant effect on structural transformation, with stronger gains observed in politically stable countries. This average effect is not uniform: participation in GGVCs raises the shares of agricultural and service value added but lowers the share of industrial value added. A dynamic panel threshold model shows that this amplifying effect holds below a political stability threshold and reverses above it. Policy implications highlight the importance of institutional stability, green infrastructure, fiscal incentives, quality infrastructure for green certification, local processing of biodiversity-based products and regional coordination to foster sustainable and inclusive industrialization.",
+  "oa_url": "https://doi.org/10.1080/23322039.2026.2773138",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1080/23322039.2026.2773138"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "structural change",
+   "political stability",
+   "sub-Saharan Africa",
+   "industrialization",
+   "value added",
+   "green certification",
+   "sustainable industrial development",
+   "institutional stability"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7255417925",
+  "doi": "10.21625/essd.v11i2.1322",
+  "title": "Cultivating Sustainability: Integrating Baltic Sea Algae Products into Green Agricultural Value Chains",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Environmental Science & Sustainable Development",
+  "issn": "23570849",
+  "publisher": "International Experts for Research Enrichment and Knowledge Exchange",
+  "authors": [
+   "Gunta Grīnberga-Zālīte",
+   "Andra Zvirbule",
+   "Inese Skapste"
+  ],
+  "abstract": "Despite different climatic and production conditions across regions, the commitments related to the United Nations Sustainable Development Goals (SDGs) have increased particular interest in sustainable and circular bio-based innovations. This study examines the potential integration of Baltic Sea algae-based biostimulants into green agricultural value chains focusing on SDG 2 (Zero Hunger), SDG 6 (Clean Water and Sanitation), SDG 12 (Responsible Consumption and Production), and SDG 14 (Life Below Water). These goals are reflected in the study through improved agricultural productivity and nutrient-use efficiency, reduction of nutrient losses, circular valorisation of marine biomass, and reduced environmental pressure on the Baltic Sea. The Baltic Sea algae may offer a locally available feedstock for circular, bio-based agricultural inputs, but their integration into marketable fertiliser value chains requires simultaneous consideration of agronomic performance, regulatory compliance, environmental implications, and stakeholder acceptance. This study examines the potential integration of algae-based biostimulants into green agricultural value chains in the Baltic Sea Region. A mixed analytical approach was applied, combining a systematic review of scientific literature, comparative analysis of the EU and selected national regulatory frameworks, and scenario-based quantitative modelling using parameters derived from published studies. The analysis indicates that Regulation (EU) 2019/1009 provides a harmonised market-access framework for CE-marked fertilising products, while national regulatory requirements and constraints related to algae sourcing may still affect product development and cross-border commercialisation. Under the illustrative 1,000 ha scenario, algae-based biostimulant use was associated with a 17.9% yield increase, approximately EUR 179,000 in additional revenue, EUR 45,000 in fertilisation-cost savings, and a reduction of 1,500 kg in nitrogen leakage. The calculated sustainability impact factor was 0.937, indicating that the assessed benefits approached, but did not exceed, the assumed investment threshold. These results should be interpreted as scenario-specific rather than universal field-performance estimates. The study concludes that algae-based biostimulants have potential for green value-chain integration when supported by locally validated field trials, robust environmental assessment, regulatory conformity, and transparent green marketing communication.",
+  "oa_url": "https://doi.org/10.21625/essd.v11i2.1322",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.21625/essd.v11i2.1322"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "nutrient use efficiency",
+   "CE marking",
+   "sustainability impact assessment",
+   "SDG 2 Zero Hunger",
+   "SDG 14 Life Below Water",
+   "Baltic Sea region"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7255369713",
+  "doi": "10.3390/molecules0004800116",
+  "title": "Microparticle ZnO–Chlorophyll Heterojunction Photosensitizer as a Robust Strategy for Solar-Driven Control of Phytopathogenic Bacteria",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Molecules",
+  "issn": "14203049",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Guodong Wang",
+   "Xin Wang",
+   "Hongjie Chen",
+   "Chunqiu Xia",
+   "Mingdong Huang"
+  ],
+  "abstract": "Nanoparticulate ZnO may pose phytotoxicity risks, whereas micrometer-sized ZnO offers a potentially more suitable carrier for agricultural applications but has limited intrinsic antibacterial activity. To address this limitation, zinc sodium chlorophyllin (ZnChl) was loaded onto micrometer-sized ZnO particles. Among the three ZnChl loadings tested, the composite containing 21.75 wt% ZnChl exhibited the highest antibacterial activity, whereas lower and higher loadings resulted in reduced antibacterial performance. The ZnO–ZnChl interface forms a type-II heterojunction that promotes charge separation and boosts reactive oxygen species production, while ZnChl concurrently facilitates Zn2+ release from ZnO—two cooperative pathways underlying the enhanced activity. Under simulated sunlight, the ZnChl–ZnO composite containing 21.75 wt% ZnChl, at a concentration of 8 μg/mL, achieved a killing efficiency of >99% against Xanthomonas perforans and Xanthomonas citri subsp. citri, and >99.99% against Clavibacter michiganensis. In preventive trials on tomato and citrus, the composite outperformed a commercial copper-based formulation in reducing disease incidence. It also exhibited markedly improved photostability and rainfastness relative to free ZnChl. These results establish that tuning photosensitizer loading on ZnO microparticles offers a practical, robust route for solar-driven control of phytopathogenic bacteria.",
+  "oa_url": "https://doi.org/10.3390/molecules0004800116",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/molecules0004800116"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "photosensitizer loading",
+   "type-II heterojunction",
+   "reactive oxygen species",
+   "zinc ion release",
+   "Xanthomonas perforans",
+   "Xanthomonas citri subsp. citri",
+   "Clavibacter michiganensis",
+   "plant pathogenic bacteria"
+  ],
+  "topics": [
+   "Kelembagaan petani & tindakan kolektif"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7255369920",
+  "doi": "10.1002/agf2.70041",
+  "title": "Escherichia coli O157:H7 in Food Safety: Contamination Sources, Pathogenesis, Detection Methods, and Control Strategies—A Comprehensive Review",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "AgriFood: Journal of Agricultural Products for Food",
+  "issn": "30669448",
+  "publisher": "Wiley",
+  "authors": [
+   "Alfi Sophian"
+  ],
+  "abstract": "Escherichia coli O157:H7 remains a premier global foodborne pathogen, causing severe conditions such as hemorrhagic colitis and hemolytic uremic syndrome (HUS). This comprehensive review explores the multifaceted nature of O157:H7, focusing on its contamination pathways, virulence mechanisms, and evolving control strategies. Ruminants, particularly cattle, are the primary reservoirs, with transmission occurring through contaminated meat, fresh produce, and water. The pathogen's virulence is driven by Shiga toxins (Stx1 and Stx2) and the locus of enterocyte effacement (LEE) pathogenicity island, which facilitate intestinal colonization and systemic damage. Rapid and accurate detection is vital for food safety; thus, we evaluate traditional culture methods alongside advanced molecular techniques, such as multiplex PCR, LAMP, and CRISPR‐based biosensors, that offer enhanced sensitivity. Furthermore, the review examines integrated control measures, including pre‐harvest interventions (vaccination and probiotics) and post‐harvest technologies (high‐pressure processing and organic acids). Despite advancements, challenges such as antimicrobial resistance and the emergence of “super‐shedder” cattle persist. This review emphasizes the necessity of a “One Health” approach, integrating genomic surveillance and innovative technologies to mitigate the public health impact of E. coli O157:H7 across the global food supply chain. Despite considerable advances, several critical gaps remain unresolved. First, disparities in the implementation of molecular and biosensor‐based detection methods persist between high‐income and low‐to‐middle‐income countries (LMICs), limiting the real‐world applicability of laboratory‐validated protocols. Second, prevention and control measures—particularly biological control agents such as bacteriophages and competitive exclusion probiotics—demonstrate variable efficacy across diverse agricultural and livestock environments, hindering standardized deployment. Third, the burden of E. coli O157:H7 infection in LMICs remains substantially underreported due to fragmented surveillance infrastructure, confounding global epidemiological estimates. This review integrates evidence across the entire farm‐to‐fork continuum, critically appraises the strengths and limitations of end‐to‐end detection and control technologies, and identifies priority areas for future research aligned with the One Health framework.",
+  "oa_url": "https://doi.org/10.1002/agf2.70041",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1002/agf2.70041"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "Escherichia coli O157:H7",
+   "foodborne pathogens",
+   "food contamination sources",
+   "cattle as reservoir",
+   "Shiga toxin",
+   "LEE pathogenicity island",
+   "virulence mechanisms",
+   "pathogen detection"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 11
+ },
+ {
+  "id": "W7255407883",
+  "doi": "10.1111/1750-3841.71778",
+  "title": "Upcycling Agricultural and Food Industry Side‐Flows Into Nutritious Food Products: A Chemical Risk Assessment Approach",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Journal of Food Science",
+  "issn": "00221147",
+  "publisher": "Wiley",
+  "authors": [
+   "Emma Moberg",
+   "Elvira Molin",
+   "Johan Hultén",
+   "Anneli Julander",
+   "Veronica E. Ohrvik",
+   "Ingrid Strid",
+   "Georgios Giovanoulis"
+  ],
+  "abstract": "Food waste and losses along the supply chain represent major sustainability challenges. In Sweden, substantial volumes of nutrient‐rich agri‐food side streams, including blood, offal, and apple press residues, are diverted from the human food chain to lower‐value applications. This study evaluated the potential for upcycling these underutilized side streams into safe and nutritious food products through comprehensive chemical risk assessment and nutritional profiling. Dioxins and furans, polychlorinated biphenyls (PCBs), plasticizers, per‐ and polyfluoroalkyl substances (PFAS), pharmaceuticals, polycyclic aromatic hydrocarbons (PAHs), trace elements, pesticides, polybrominated diphenyl ethers (PBDEs), and total cyanide were comprehensively characterized using chromatographic mass spectrometry and elemental analysis. Human health risks were assessed using conservative exposure scenarios, established health‐based guidance values, and screening‐level toxicological modeling based on QSAR predictions. Calculated hazard quotients and indices were below 1, while margins of exposure (MOEs) for PAHs exceeded 10 4, indicating a low level of health concern under worst‐case assumptions. Dioxin and PCB concentrations were substantially below EU maximum limits, phthalate risk estimates remained well below levels of concern, and PFAS‐4 exposures were 10–30 times below the tolerable weekly intake. Pharmaceuticals were undetected, estimated intakes of evaluated elements remained within applicable safety limits, and pesticide and cyanide exposures from apple press residues remained below levels of concern. Nutritional profiling showed that blood and kidney were rich in protein, iron, selenium, and vitamins, while apple press residues provided dietary fiber and other nutritionally relevant constituents. Overall, the evaluated batches showed low chemical risk and substantial nutritional potential, supporting their further development as upcycled food ingredients within circular and resource‐efficient food systems.",
+  "oa_url": "https://doi.org/10.1111/1750-3841.71778",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.1111/1750-3841.71778"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "food waste upcycling",
+   "food waste",
+   "chemical risk assessment",
+   "human health risk",
+   "dioxins and furans",
+   "polychlorinated biphenyls",
+   "phthalates",
+   "PFAS"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 11
+ },
+ {
+  "id": "W7255426534",
+  "doi": "10.30892/gtg.694spl55-2009",
+  "title": "ANALYSING THE EFFECTS OF FOREST ECOSYSTEM SERVICES AND POTENTIAL LIVELIHOOD CHALLENGES OF THE BAKARWAL COMMUNITY: A CASE STUDY OF KISHTWAR NATIONAL PARK, JAMMU AND KASHMIR, INDIA",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "GeoJournal of Tourism and Geosites",
+  "issn": "20650817",
+  "publisher": "Editura Universitatii din Oradea",
+  "authors": [
+   "Shahid Jamal",
+   "Soma Sengupta",
+   "Khusro Moin",
+   "Karuna SHREE",
+   "Anjan SEN",
+   "Pankaj Chandan"
+  ],
+  "abstract": "Biodiversity is an integral part of the earth, especially the forest ecosystem. The Himalayan ecosystem is highly diverse and fragile, and plays a pivotal role in promoting ecological security. The relation of Nomadic communities with forest resources goes far beyond demand fulfilment, with the former worshiping nature in its purest form. Geoparks are geographical areas that empower indigenous communities, and one such geopark is Kishtwar National Park of Jammu & Kashmir, India. This study aims to identify and analyse forest ecosystem services and livelihood challenges faced by the park's Bakarwals. It is based on field investigations conducted at Kishtwar National Park of Jammu & Kashmir, India, from 2021-24, along with secondary sources to obtain the desired outcomes. An in-depth study of the park helped in unravelling its true picture, showcasing a shift in the location of pasturelands and ecosystem services. Pasturelands and ecosystem services, which were earlier grown close to the nomads’ settlements, have now shifted to higher altitudes in the park. This is driven by climate change and anthropogenic disturbances, such as temperature rise, unseasonal snowfall, rainfall, conversion of pasturelands into agricultural lands, construction, population explosion, and infrastructure advancement in low-lying areas. This is complemented by the rising human-wildlife conflicts in the region, and government intervention is needed to solve the livelihood challenges of Bakarwals in the park. m. This paper studies the effects of forest ecosystem service and potential livelihood challenges of the Bakarwal community in Kishtwar National Park. Case Study and Primary survey. The Himalayan ecosystem is highly diverse and fragile, and plays a pivotal role in promoting ecological security as it encompasses forest resources, springs, rivulets, and rivers. Geoparks are unified geographical areas that empower indigenous communities to develop partnerships with the common goals of conservation, protection, and inclusive development. One such geopark is Kishtwar National Park of Jammu & Kashmir, India, where the Bakarwal community rears livestock fulfil their materialistic demands. The purpose of the study is to identify the environmental, economic, and sociological effects of Kishtwar National Park on the Bakarwal community. Key challenges in raising livestock in the park like human-wildlife conflicts, natural hazards, wool crisis, spread of diseases, and climate change have forced the Bakarwals to migrate early from grazing grounds due to shortage of pastures for their livestock.",
+  "oa_url": "https://doi.org/10.30892/gtg.694spl55-2009",
+  "pdf_url": "https://doi.org/10.30892/gtg.694spl55-2009",
+  "pdf_urls": [
+   "https://doi.org/10.30892/gtg.694spl55-2009"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "forest ecosystem services",
+   "nomadic pastoralism",
+   "animal husbandry",
+   "human-wildlife conflict",
+   "climate change impacts",
+   "geoparks",
+   "indigenous peoples",
+   "livelihood challenges"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 6
+ },
+ {
+  "id": "W7255396593",
+  "doi": "10.3390/foods0004757677",
+  "title": "Mushroom and Mushroom-Derived Foods in Addressing Food Insecurity: A Review of Nutrition, Processing, and Food Safety",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "Foods",
+  "issn": "23048158",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Angelo Iraguha Mugisha Cyili",
+   "Abdus Sobhan",
+   "Frank Mrema",
+   "Muhammad Abubakar",
+   "Malik Wells",
+   "Gbemisola Ayanniyi"
+  ],
+  "abstract": "Food insecurity is a global multidimensional challenge where food quantity, nutritional quality, safety, and stability collectively shape human health and well-being. Mushrooms are nutrient-dense foods that can be grown on lignocellulosic agricultural residues. Drying and processing mushrooms into powders could extend shelf life and aid their incorporation into nutritional foods. This review explores the potential of mushrooms and mushroom-derived foods to mitigate food insecurity by highlighting their nutritional value, processing technologies (i.e., drying and baking), circular production, and food safety. Also, it explores how mushroom cultivation converts lignocellulosic agricultural residues into value-added by-products in food and agricultural systems. The challenges of mushroom cultivation and mushroom-derived food production are numerous. In this review, we analyzed microbial, mycotoxin, and chemical hazards along with their value-chain barriers across harvesting, processing, and storage. We assessed how processing conditions and mushroom ingredient incorporation levels in foods may influence nutrient retention and food safety. Mushroom powder integration levels in bakery products were discussed to establish their effects on product quality and consumer accessibility. In addition, this review provides some perspectives on their potential opportunities and challenges in future applications of mushroom-derived food ingredients. Safe, acceptable, and affordable mushroom-derived foods could support nutrition, reduce food losses, and strengthen livelihoods.",
+  "oa_url": "https://doi.org/10.3390/foods0004757677",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/foods0004757677"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "mushrooms",
+   "food insecurity",
+   "lignocellulosic agricultural residues",
+   "mushroom cultivation",
+   "mushroom powder",
+   "drying",
+   "baking",
+   "shelf life extension"
+  ],
+  "topics": [
+   "Pemasaran, rantai pasok & rantai nilai"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 0
+ },
+ {
+  "id": "W7255397318",
+  "doi": "10.18203/2394-6040.ijcmph20265096",
+  "title": "Cholera prevention among children under five years in Yemen: a scoping review and implications for community health education and nursing",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Moussa Ahmed Ahmed Derhem"
+  ],
+  "abstract": "Cholera remains a major public health threat in Yemen, where conflict, displacement, food insecurity, malnutrition, and damaged water, sanitation, and hygiene (WASH) infrastructure sustain transmission. Children under five years depend on caregivers for safe water, food, hygiene, and care-seeking and are at high risk of rapid dehydration. This scoping review mapped evidence on cholera prevention in children under five years and its implications for community health education and nursing. The review followed Joanna Briggs Institute methodology and PRISMA-ScR guidelines. Electronic databases including PubMed/MEDLINE, Scopus, Google Scholar, the WHO, WHO EMRO, and UNICEF repositories were searched for English-language publications between 2017 and 2026. Twenty-seven studies were included: 12 directly focused on children under five years, one was partially direct, eight provided indirect evidence, and six were contextual. Most child-focused studies examined childhood diarrhoea or acute watery diarrhoea rather than cholera. Risks included unsafe water, inadequate sanitation and hygiene, malnutrition, displacement, and limited care access. Caregiver knowledge and practices on water treatment, handwashing, food safety, oral rehydration salts, and dehydration recognition were often inadequate. Prevention strategies included oral cholera vaccination, sustained WASH interventions, early detection, and integrated management of dehydration and malnutrition. This review concludes that cholera prevention among children under five years requires practical, culturally appropriate caregiver education linked to WASH services, oral cholera vaccination, nutrition support, surveillance, and timely treatment. Community health nurses and trained volunteers can support safe household practices, early dehydration recognition, and timely care-seeking, particularly in displacement-affected communities. Child-specific intervention research with cholera-relevant outcomes is needed.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265096",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265096"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "cholera prevention",
+   "children under five",
+   "Yemen",
+   "community health education",
+   "community nursing",
+   "water, sanitation and hygiene",
+   "childhood diarrhea",
+   "acute watery diarrhea"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 0
+ },
+ {
+  "id": "W7255403127",
+  "doi": "10.18203/2394-6040.ijcmph20265015",
+  "title": "Longitudinal health service utilisation in a marginalised occupational population: a 24-month retrospective study of an estate-based healthcare system in Bangladesh",
+  "date": "2026-12-31",
+  "year": "2026",
+  "journal": "International Journal of Community Medicine and Public Health",
+  "issn": "23946032",
+  "publisher": "Medip Academy",
+  "authors": [
+   "Fahim Firoz Shakib",
+   "Shumya Khandaker",
+   "Molay Kumar Roy",
+   "Rais Ahmad Bhat",
+   "Fatema Jannat"
+  ],
+  "abstract": "Background: Marginalized tea-garden workers in Bangladesh depend heavily on estate-based healthcare, yet facility-level longitudinal data on service demand remain sparse. This study characterized 24-month patterns of healthcare utilization, disease presentations, medicine expenditure, external referrals, and occupational sick-leave burden in an estate health system. Methods: A retrospective longitudinal study analyzed 24 consecutive months (May 2023–April 2025) of routine institutional returns from an estate hospital and two satellite dispensaries in northeastern Bangladesh. Variables included patient visits, disease episodes, therapeutic medicine expenditures, external referrals, and certified leave. Descriptive, trend, correlation, and between-year analyses were conducted. Results: Over 24 months, 44,492 patient visits (workers 62.1%, dependents 23.0%, non-workers 14.9%) and 44,468 disease episodes were documented. Monthly visits increased from year 1 (mean 1,807.5) to year 2 (1,900.2; p=0.013). Fever was the leading condition (20,435; 46.0%), exhibiting seasonal variation and an upward trend, followed by stable hypertension (7,311; 16.4%) and musculoskeletal pain (4,751; 10.7%). Medicine expenditure totaled BDT 460,534.24, led by antibiotics (30.1%); monthly medicine spending correlated negatively with patient volume (r=-0.461, p=0.027). External referrals totaled 4,678 (10.5% of visits). Certified sick leave comprised 15,394 episodes (44,135 mandays) costing BDT 7,698,631.58. Conclusions: Estate-based routine records reveal a substantial, multi-dimensional healthcare and economic burden among marginalized tea workers. High antibiotic expenditure, stable chronic hypertension workload, concentrated referral patterns, and considerable sick-leave costs emphasize the urgent need for structured antimicrobial stewardship, chronic-care pathways, and strengthened occupational health-information systems.",
+  "oa_url": "https://doi.org/10.18203/2394-6040.ijcmph20265015",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.18203/2394-6040.ijcmph20265015"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "tea plantation workers",
+   "health care utilization",
+   "antibiotic expenditure",
+   "sick leave costs",
+   "hypertension",
+   "musculoskeletal pain",
+   "fever",
+   "occupational health"
+  ],
+  "topics": [
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 0
  },
  {
   "id": "W7255247262",
@@ -778,6 +2133,372 @@
   "found_at": "2026-11-22",
   "summary_id": null,
   "relevance": 21
+ },
+ {
+  "id": "W7255428300",
+  "doi": "10.1080/14735903.2026.2752474",
+  "title": "Gender and climate-smart agriculture: case study reflections from Southern Africa",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Agricultural Sustainability",
+  "issn": "14735903",
+  "publisher": "Taylor & Francis",
+  "authors": [
+   "Cathy Rozel Farnworth",
+   "Monica Fisher",
+   "Adane Hirpa Tufa",
+   "Munyaradzi Junia Mutenje",
+   "Sujata Ganguly",
+   "Brian Njoroge"
+  ],
+  "abstract": "Climate change is intensifying weather volatility in southern Africa, while gender inequalities limit women’s access to climate-smart agriculture (CSA). Many CSA initiatives are delivered as gender-neutral, one-size-fits-all advisories that overlook realities of farming households. This article explores how CSA delivery can be gender-accommodative and gender-transformative through case studies in Malawi, Zambia, and Zimbabwe. The article synthesises evidence from mixed-methods research, drawing on household surveys, focus group discussions, in-depth interviews, a randomised controlled trial, and digital platform monitoring data. Case 1 examines CSA adoption across household typologies using Malawian and regional datasets on conservation agriculture, showing how variations across and within households in land, labour, and decision-making power shape adoption. Case 2 presents Atubandike, a co-designed voice-based extension platform guided by the Reach–Benefit–Empower–Transform (RBET) framework, which expands women’s access to CSA and strengthens their decision-making power in Zambia. Case 3 analyses gender-responsive technology bundles linking climate information services with integrated agriculture–aquaculture practices in Zambia to enhance women’s adaptive capacity. Together, these cases demonstrate pathways for gender-inclusive CSA scaling through typology-aware targeting, RBET-guided digital extension, and gender-responsive technology bundling. Findings suggest that scaling gender-inclusive CSA requires approaches that respond to household heterogeneity, invest in social infrastructure, and coordinate complementary services across institutions.",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14735903.2026.2752474?needAccess=true",
+  "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/14735903.2026.2752474?needAccess=true",
+  "pdf_urls": [
+   "https://www.tandfonline.com/doi/pdf/10.1080/14735903.2026.2752474?needAccess=true",
+   "https://doi.org/10.1080/14735903.2026.2752474"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "climate-smart agriculture",
+   "gender",
+   "women farmers",
+   "conservation agriculture",
+   "technology adoption",
+   "household types",
+   "women's decision-making power",
+   "agricultural extension"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 38
+ },
+ {
+  "id": "W7255385140",
+  "doi": "10.48175/ijarsct-42229",
+  "title": "Minimum Support Price, Paddy Procurement and Agricultural Household Livelihoods in Andhra Pradesh: An Integrated Descriptive Analysis of Price Support, Farm Structure and Income Diversification",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Sudhakara Rao Bezawada"
+  ],
+  "abstract": "Minimum Support Price (MSP) and public procurement are important instruments of India's agricultural price-support policy. However, their effectiveness in improving agricultural household livelihoods depends not merely on the announced support price but also on procurement accessibility, marketed surplus, production costs and the diversification of household income. This study examines the relationship between agricultural price support and household livelihoods in Andhra Pradesh through a descriptive analysis of paddy MSP, cost of cultivation, operational landholding structure, public procurement and agricultural household income. The study uses secondary data from the Commission for Agricultural Costs and Prices, the Ministry of Agriculture and Farmers Welfare, the Agriculture Census 2015–16, the National Statistical Office's 77th Round Situation Assessment Survey and parliamentary records of paddy procurement. The common-grade paddy MSP for Kharif Marketing Season 2025–26 was ₹2,369 per quintal against a projected A2+FL cost of ₹1,579, representing an official return of approximately 50 per cent. Marginal and small operational holdings together constituted approximately 88.59 per cent of operational holdings in Andhra Pradesh. Parliamentary records report 59.09 lakh metric tonnes of paddy procurement during 2025–26, compared with 38.22 lakh metric tonnes in 2024–25. Average monthly agricultural household income was ₹10,480 during July 2018–June 2019, with wages representing the largest component. The analysis demonstrates that MSP should be understood as one component of a broader agricultural livelihood system rather than as an independent determinant of household income. Its contribution depends on the interaction between price support, procurement institutions, production economics and market access. The predominance of marginal and small holdings makes accessible procurement infrastructure and collective marketing particularly relevant. The study concludes that improving procurement transparency, facilitating farmer aggregation and promoting diversified rural employment are important complementary measures.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42229",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42229",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42229"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "minimum support price",
+   "agricultural price support",
+   "income diversification",
+   "cost of cultivation",
+   "farm income",
+   "procurement transparency",
+   "collective marketing",
+   "rural employment"
+  ],
+  "topics": [
+   "Akses & informasi pasar petani"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 32
+ },
+ {
+  "id": "W7255193603",
+  "doi": "10.1016/j.geoforum.2026.104965",
+  "title": "Returned youth as governance: mobility, education and spatial inequality in rural China",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Geoforum",
+  "issn": "00167185",
+  "publisher": "Elsevier BV",
+  "authors": [
+   "Xibei Wang"
+  ],
+  "abstract": "This article examines how ‘returnee entrepreneur’ ( fanxiang chuangyezhe ) and ‘returned youth’ ( fanxiang qingnian ) became categories for governing rural return in China through what I call ‘returnee entrepreneurship discourse’, and how educated returnees negotiate these categories. It combines longitudinal analysis of over 20,000 texts on rural return with ethnographic research conducted in 2018–2019 across 15 towns and villages in Fujian, Jiangxi and Guangdong, including interviews with 38 returnees, 21 of them tertiary-educated. The analysis traces a discursive shift from managing rural labour to promoting entrepreneurial return, a spatial fix that redirects educated labour from blocked urban trajectories. However, ‘returned youth’ remains ambiguous, attaching less to education than to work that fits with rural development priorities. Across different career paths, returnees sought achievement and control over their futures that livelihood security alone could not fulfil. Although education no longer guarantees upward mobility, it continues to discipline returnees’ aspirations and shape how they judge their own worth. Return was also gendered: men used entrepreneurship to recover masculine standing, while women’s educational leverage depended on reproductive expectations. The article conceptualises ‘measured aspiration’ as the physical, imaginative and narrative work of keeping a future thinkable. By unpacking the political construction of returnee titles and showing that precarity extends beyond livelihood security, the article contributes to debates on return migration and youth precarity.",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0016718526004331/pdf",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0016718526004331/pdf",
+  "pdf_urls": [
+   "https://www.sciencedirect.com/science/article/pii/S0016718526004331/pdf",
+   "https://doi.org/10.1016/j.geoforum.2026.104965"
+  ],
+  "oa_status": "hybrid",
+  "cited_by": 0,
+  "keywords": [
+   "youth mobility",
+   "rural governance",
+   "regional disparities",
+   "rural education",
+   "rural China"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 26
+ },
+ {
+  "id": "W7255229633",
+  "doi": "10.20372/dcidj.949",
+  "title": "Parental Acceptance of Autism Spectrum Disorder in India: Rural–Urban Disparities and Demographic Correlates",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Disability, CBR & Inclusive Development",
+  "issn": "22115242",
+  "publisher": "VU e-Publishing",
+  "authors": [
+   "Sridanvi Kasiviswanathan",
+   "Priyadharshini Nagaraj",
+   "Harshitha Sundaravadivel Rengasamy",
+   "Bhuvaneswari Kumaar",
+   "A. Lourdu Mary",
+   "Sundaresan Ramachandran",
+   "Saransh Jain"
+  ],
+  "abstract": "Aim: To compare parental acceptance of autism spectrum disorder (ASD) among rural and urban parents in South India and to examine demographic associations. Methods: This comparative cross-sectional study included 120 parents of children with ASD (60 rural, 60 urban) recruited from special education centres and autism intervention services in South India. Parents completed an Acceptance of Autism questionnaire (20 items across 7 domains: emotional control and acceptance, self-concept and parenting confidence, stress management, perspective on the child's strengths and weaknesses, adaptation to daily life, frustration and expectations, and reactions to criticism) using a 5-point Likert scale (1=strongly agree to 5=strongly disagree). Lower AAQ scores indicate higher acceptance. Descriptive statistics and inferential analyses (independent t-tests and Mann–Whitney U tests) were performed to compare parental acceptance levels in rural and urban settings, and correlations were examined between overall acceptance scores and key demographic variables. Results: Urban parents demonstrated significantly lower AAQ scores across all seven domains, with the largest rural–urban difference observed in the stress management domain, followed by the self-concept and parenting confidence domains. Lower AAQ scores were associated with urban residence, higher socioeconomic status and education, professional occupation, and longer therapy duration. Parental age, gender, family structure, child age, and age at diagnosis were not significantly associated with overall AAQ scores. Conclusion and Implications: Rural–urban differences in parental acceptance were observed among families already accessing services, with rural parents showing higher AAQ scores and therefore lower acceptance than urban parents. These differences may be related to variations in service access, support systems, awareness programs, and community resources; however, these factors were not directly measured in this study. Rural service planning should integrate family counseling, stress management, and parent-empowerment support with referral and follow-up through community- and district-level systems. Findings should not be generalized to families outside formal service networks.",
+  "oa_url": "https://dcidj.uog.edu.et/index.php/up-j-dcbrid/article/view/949",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://dcidj.uog.edu.et/index.php/up-j-dcbrid/article/view/949",
+   "https://dcidj.uog.edu.et/index.php/up-j-dcbrid/article/download/949/621",
+   "https://doi.org/10.20372/dcidj.949"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "autism spectrum disorder",
+   "parental acceptance",
+   "urban-rural differences",
+   "demographic correlates"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 24
+ },
+ {
+  "id": "W7255390679",
+  "doi": "10.48175/ijarsct-42202",
+  "title": "Sustainable Agriculture, Food Security and Natural Resource Management in India: Perspectives from Andhra Pradesh",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "N John Sukumar",
+   "B. Subha"
+  ],
+  "abstract": "Agricultural development in India is often assessed through changes in output and yield. These measures are important, but they do not reveal whether farmers earn adequate returns, whether households can obtain nutritious food, or whether the natural resources supporting production are being maintained. This paper examines the links between sustainable agriculture, food security and natural resource management, with particular reference to Andhra Pradesh. It uses a descriptive and analytical method based on official secondary data, including the Economic Survey of India 2025–26, the Andhra Pradesh Socio-Economic Survey 2024–25 and crop production estimates of the Ministry of Agriculture and Farmers Welfare. The state-level evidence covers foodgrain production, land use, community-managed natural farming, horticulture, micro-irrigation and support to tenant cultivators. The figures show a rise in foodgrain output in Andhra Pradesh between 2023–24 and 2024–25, alongside an expansion in cultivated area. They also indicate the scale of state initiatives in natural farming and horticulture. These developments are promising, but aggregate data alone do not establish their impact on productivity or farm income. The paper argues that agricultural policy should assess output together with net returns, resource-use efficiency, nutritional outcomes and the distribution of benefits. Sustainable agriculture is best understood as an investment in the productive capacity of rural economies and in the natural assets on which future food security depends.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42202",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42202",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42202"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "sustainable agriculture",
+   "food security",
+   "natural resource management",
+   "Andhra Pradesh",
+   "food grain production",
+   "land use",
+   "natural farming",
+   "horticulture"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 23
+ },
+ {
+  "id": "W7255372348",
+  "doi": "10.48175/ijarsct-42205",
+  "title": "Valorization of Fruit and Vegetable Peel Wastes as Sustainable Substrates for Edible Mushroom Cultivation: A Review on Environmental Sustainability, Pollution Control and Waste Management",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "Gaddala Prasanna",
+   "Bharath Kumar Ravuru"
+  ],
+  "abstract": "Fruit and vegetable peels are a large fraction of municipal organic waste. Landfilling them generates methane and leachate that contaminate soil and water, while conventional mushroom substrates such as wheat straw face competing uses and regional shortages. This review examines the evidence for using peels as substrates for edible mushroom cultivation, emphasizing Pleurotus species, whose lignocellulolytic enzymes convert low-value residues into edible biomass. The evidence is dominated by Otieno et al. (2022): P. eryngii on pineapple peel gave the highest yield (87.2 ± 2.4 g/100 g dry substrate) and biological efficiency (94.2 ± 3.5%), whereas P. ostreatus on orange peel gave the lowest (53.1 ± 1.8 g/100 g; 69 ± 4.3%). Phenolic content varied strongly with species and substrate, and antioxidant (DPPH) activity was generally higher than in wheat-straw controls. Reviews by Kumla et al. (2020) and Mann and Sooch (2022) support the circular-economy relevance of the approach. Peels appear promising under controlled conditions, but pollution-mitigation, nutritional and economic benefits remain unquantified. Priorities include nutritional and food-safety characterization, substrate optimization, scale-up trials and life-cycle assessment.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42205",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42205",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42205"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "mushroom cultivation substrate",
+   "edible mushrooms",
+   "Pleurotus eryngii",
+   "Pleurotus ostreatus",
+   "pineapple peel",
+   "orange peel",
+   "lignocellulolytic enzymes",
+   "biological efficiency"
+  ],
+  "topics": [
+   "Komoditas: pisang, nanas, padi rawa"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 21
+ },
+ {
+  "id": "W7255382721",
+  "doi": "10.3390/ijerph0004639324",
+  "title": "Beyond Affordability: Immigration and Food Insecurity in Newfoundland and Labrador",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Environmental Research and Public Health",
+  "issn": "16604601",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "authors": [
+   "Maria Bigorra-Mir",
+   "Deborah Foster",
+   "Karen Davison"
+  ],
+  "abstract": "Although Newfoundland and Labrador (NL) experiences some of the highest rates of food insecurity in Canada, there remains a critical gap in research regarding its immigrant population—particularly non-permanent residents. This mixed-methods study examined food insecurity among immigrants in NL and its underlying structural drivers by combining an online survey (n = 64; USDA Six-Item Food Security Module) with semi-structured interviews (n = 14). Among the respondents who completed the food security module, 63.2% (95% CI 49.3–75.6%) experienced food insecurity. Household income, educational attainment, and immigration status were significantly associated with food insecurity (p = 0.001, p = 0.005, and p = 0.01, respectively). Notably, food insecurity estimates were highest among bachelor’s degree graduates and international students (≥86.7%), which may reflect barriers to translating foreign credentials and work experience into adequate income. Interview data described how financial constraints, lack of awareness about available resources during the initial months after arrival, and limited access to culturally preferred foods significantly undermined participants’ emotional well-being and sense of belonging during interviews. These findings indicate that immigrant food insecurity in NL is reflective of structural and policy-level conditions rather than individual behaviours. Addressing this requires reforms in economic integration, public transit, healthcare eligibility, and culturally responsive food policies.",
+  "oa_url": "https://doi.org/10.3390/ijerph0004639324",
+  "pdf_url": "",
+  "pdf_urls": [
+   "https://doi.org/10.3390/ijerph0004639324"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "food insecurity",
+   "immigrants",
+   "nonpermanent residents",
+   "Newfoundland and Labrador",
+   "international students",
+   "household income",
+   "educational attainment",
+   "structural factors"
+  ],
+  "topics": [
+   "Ketahanan pangan rumah tangga"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 14
+ },
+ {
+  "id": "W7255381918",
+  "doi": "10.1002/ccr3.74171",
+  "title": "Metagenomic Next‐Generation Sequencing‐Supported Clinical Diagnosis of Fulminant Japanese Spotted Fever Presenting as Septic Shock and Cardiac Arrest in an Elderly Patient: A Case Report",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "Clinical Case Reports",
+  "issn": "20500904",
+  "publisher": "Wiley",
+  "authors": [
+   "Junjie Hua",
+   "Bin Deng"
+  ],
+  "abstract": "Japanese spotted fever (JSF), caused by Rickettsia japonica, may progress rapidly to life‐threatening systemic disease, and early recognition can be difficult when characteristic cutaneous findings are absent. An 88‐year‐old female farmer presented with a 5‐day history of fever, chills, cough, and progressive fatigue, without a documented generalized rash at admission. She rapidly developed septic shock followed by cardiac arrest requiring cardiopulmonary resuscitation, endotracheal intubation, mechanical ventilation, and intensive care support. Probe‐capture metagenomic next‐generation sequencing (mNGS) of blood collected during the critical phase detected 3674 species‐specific reads assigned to R. japonica, with 99% reported confidence and approximately 9.29% genomic coverage. Because targeted PCR and paired acute/convalescent serology were not performed, these molecular findings supported a clinically compatible diagnosis of JSF but did not provide independent microbiological confirmation. After the mNGS result became available on November 3, piperacillin/tazobactam was discontinued and doxycycline was initiated as the principal antirickettsial therapy; moxifloxacin was administered empirically during critical illness. The platelet count subsequently recovered and procalcitonin decreased during ongoing intensive care, but these changes cannot be attributed solely to the antimicrobial regimen. The patient was transferred on hospital day 12 while still mechanically ventilated. Follow‐up information indicated that she was subsequently extubated and discharged after further treatment at the receiving hospital; exact dates and long‐term functional outcome were unavailable. This case highlights the value of serial skin examination and early molecular testing in severe unexplained sepsis, while emphasizing that mNGS findings should be interpreted alongside clinical and epidemiological evidence when independent microbiological confirmation is unavailable.",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ccr3.74171",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ccr3.74171",
+  "pdf_urls": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ccr3.74171",
+   "https://doi.org/10.1002/ccr3.74171"
+  ],
+  "oa_status": "gold",
+  "cited_by": 0,
+  "keywords": [
+   "Japanese spotted fever",
+   "Rickettsia japonica",
+   "septic shock",
+   "cardiac arrest",
+   "metagenomic next-generation sequencing",
+   "molecular diagnosis",
+   "doxycycline",
+   "moxifloxacin"
+  ],
+  "topics": [
+   "Pemberdayaan petani & gender"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 6
+ },
+ {
+  "id": "W7255432538",
+  "doi": "10.48175/ijarsct-42224",
+  "title": "Climate Change and Possible Solutions: Challenges, Mitigation Strategies and Sustainable Development",
+  "date": "2026-12-30",
+  "year": "2026",
+  "journal": "International Journal of Advanced Research in Science, Communication and Technology",
+  "issn": "25819429",
+  "publisher": "Shivkrupa Publication's",
+  "authors": [
+   "I. Vakula",
+   "J. Madhavi"
+  ],
+  "abstract": "Climate change is a critical environmental challenge that affects the planet. The primary consequences of climate change include rising global temperatures, irregular rainfall patterns, frequent droughts, floods, heat waves, melting glaciers, and biodiversity loss. Human activities, such as the combustion of fossil fuels, deforestation, rapid industrialization, and unsustainable agricultural practices, have markedly increased greenhouse gas emissions, thereby contributing to global warming. These alterations negatively influence agriculture, water resources, ecosystems, human health, and socioeconomic development. This study aimed to elucidate the principal causes and impacts of climate change while exploring practical solutions for its mitigation. It underscores the significance of renewable energy sources, afforestation, energy conservation, sustainable agriculture, rainwater harvesting, waste management, and carbon footprint reduction. Furthermore, the study highlights the role of educational institutions and community involvement in fostering environmental awareness and promoting sustainable lifestyles. Initiatives such as green campus projects, plantation programs, environmental education, and student-led research activities can substantially contribute to climate action. The study concludes that addressing climate change necessitates coordinated efforts from individuals, communities, educational institutions, and governments to achieve a sustainable and climate-resilient future.",
+  "oa_url": "https://doi.org/10.48175/ijarsct-42224",
+  "pdf_url": "https://doi.org/10.48175/ijarsct-42224",
+  "pdf_urls": [
+   "https://doi.org/10.48175/ijarsct-42224"
+  ],
+  "oa_status": "diamond",
+  "cited_by": 0,
+  "keywords": [
+   "climate change",
+   "climate change mitigation",
+   "greenhouse gas emissions",
+   "global warming",
+   "renewable energy",
+   "afforestation",
+   "energy conservation",
+   "sustainable agriculture"
+  ],
+  "topics": [
+   "Tenaga kerja & produktivitas perkebunan"
+  ],
+  "priority_journal": false,
+  "language": "en",
+  "found_at": "2027-01-02",
+  "summary_id": null,
+  "relevance": 6
  },
  {
   "id": "W7255262035",
